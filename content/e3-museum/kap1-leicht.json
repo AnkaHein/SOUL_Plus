@@ -1,0 +1,113 @@
+{
+ "kap": 1,
+ "stufe": "leicht",
+ "titel": "Night Guard Handbook",
+ "auftrag": "Lies das Handbuch für Nachtwächter.",
+ "woerter": 64,
+ "material": [
+  {
+   "kopf": "Night Guard Handbook",
+   "art": "buch",
+   "saetze": [
+    [
+     "Your shift starts at 8 pm and ends at 6 am.",
+     "Walk through all three halls every hour.",
+     "Never touch the objects.",
+     "Write everything in the log book.",
+     "Do not feed Whiskers, the museum cat.",
+     "Call Ms Patel if you see something strange."
+    ],
+    [
+     "The Roman coin is in Hall 1.",
+     "The dinosaur claw is in Hall 2.",
+     "The blue vase is in Hall 3."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “Your shift ends at 6 pm.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 1,
+   "hilfe1": "Read the first sentence.",
+   "hl": [
+    0
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Where is the blue vase?",
+   "optionen": [
+    "In the log book",
+    "In Hall 3",
+    "In Hall 1"
+   ],
+   "richtig": 1,
+   "hilfe1": "Look at the last sentence.",
+   "hl": [
+    8
+   ],
+   "spur": false,
+   "rtyp": "Schnellsuche"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What do you do if you see something strange?",
+   "optionen": [
+    "Call Ms Patel",
+    "Feed Whiskers",
+    "Touch the objects"
+   ],
+   "richtig": 0,
+   "hilfe1": "Find the word “strange”.",
+   "hl": [
+    5
+   ],
+   "spur": false,
+   "rtyp": "Schnellsuche"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Fill the gaps.",
+   "text": "Your shift starts ___ 8 pm. Walk ___ all three halls. Never ___ the objects.",
+   "luecken": [
+    {
+     "optionen": [
+      "at",
+      "by",
+      "of"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "for",
+      "under",
+      "through"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "touches",
+      "touch",
+      "touched"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Read the handbook again.",
+   "hilfe2": "Which word fits?",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}

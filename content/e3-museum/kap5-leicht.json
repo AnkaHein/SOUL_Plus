@@ -1,0 +1,197 @@
+{
+ "kap": 5,
+ "stufe": "leicht",
+ "titel": "The Audio Guide",
+ "auftrag": "Höre dem Audioguide zu und folge dem Weg durch das Museum.",
+ "woerter": 61,
+ "material": [
+  {
+   "kopf": "Audio guide, track 1",
+   "art": "text",
+   "saetze": [
+    [
+     "Welcome to the City Museum!",
+     "Start at the entrance.",
+     "Go left to Hall 1.",
+     "You can see the Roman coin.",
+     "Then go to Hall 2.",
+     "Here you find the dinosaur claw.",
+     "Next, go to Hall 3.",
+     "It has the blue vase.",
+     "Behind Hall 3, there is a green door.",
+     "This is the storage room.",
+     "Please walk slowly and enjoy your visit!"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "karte",
+   "frage": "Tap the room behind the green door.",
+   "orte": [
+    {
+     "id": "eingang",
+     "sym": "tor",
+     "x": 50,
+     "y": 62,
+     "label": "Entrance"
+    },
+    {
+     "id": "halle1",
+     "sym": "haus",
+     "x": 20,
+     "y": 40,
+     "label": "Hall 1"
+    },
+    {
+     "id": "halle2",
+     "sym": "haus",
+     "x": 50,
+     "y": 28,
+     "label": "Hall 2"
+    },
+    {
+     "id": "halle3",
+     "sym": "haus",
+     "x": 80,
+     "y": 40,
+     "label": "Hall 3"
+    },
+    {
+     "id": "lager",
+     "sym": "stein",
+     "x": 88,
+     "y": 12,
+     "label": "Storage room"
+    },
+    {
+     "id": "buero",
+     "sym": "pavillon",
+     "x": 18,
+     "y": 12,
+     "label": "Office"
+    },
+    {
+     "id": "shop",
+     "sym": "kiosk",
+     "x": 16,
+     "y": 62,
+     "label": "Shop"
+    },
+    {
+     "id": "cafe",
+     "sym": "beet",
+     "x": 84,
+     "y": 62,
+     "label": "Café"
+    }
+   ],
+   "wege": [
+    [
+     "eingang",
+     "halle1"
+    ],
+    [
+     "halle1",
+     "halle2"
+    ],
+    [
+     "halle2",
+     "halle3"
+    ],
+    [
+     "halle3",
+     "lager"
+    ],
+    [
+     "halle1",
+     "buero"
+    ],
+    [
+     "eingang",
+     "shop"
+    ],
+    [
+     "eingang",
+     "cafe"
+    ]
+   ],
+   "richtig": "lager",
+   "hilfe1": "Follow the way: entrance, Hall 1, Hall 2, Hall 3.",
+   "hilfe2": "Which room is behind Hall 3?",
+   "hl": [
+    8
+   ],
+   "spur": false,
+   "rtyp": "Karte nach Text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Where can you see the dinosaur claw?",
+   "optionen": [
+    "In Hall 2",
+    "In the storage room",
+    "In Hall 1"
+   ],
+   "richtig": 0,
+   "hilfe1": "Find the word “dinosaur”.",
+   "hl": [
+    5
+   ],
+   "spur": false,
+   "rtyp": "Schnellsuche"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The Roman coin is in Hall 3.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 1,
+   "hilfe1": "Which hall has the coin?",
+   "hl": [
+    3
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Fill the gaps.",
+   "text": "Start ___ the entrance. Go ___ to Hall 1. Behind Hall 3, there ___ a green door.",
+   "luecken": [
+    {
+     "optionen": [
+      "at",
+      "by",
+      "of"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "leaf",
+      "lift",
+      "left"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "am",
+      "is",
+      "are"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Read the track again.",
+   "hilfe2": "Which word fits?",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}

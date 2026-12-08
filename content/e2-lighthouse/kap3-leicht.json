@@ -1,0 +1,193 @@
+{
+ "kap": 3,
+ "stufe": "leicht",
+ "titel": "The Old Map",
+ "auftrag": "Lies die Wegbeschreibung und finde das Haus mit der roten Tür.",
+ "woerter": 62,
+ "material": [
+  {
+   "kopf": "Morwenna’s note",
+   "art": "brief",
+   "saetze": [
+    [
+     "Hi Charlie!",
+     "Gran says you found the diary.",
+     "Tom wrote “under the red door”.",
+     "I know a red door in the village.",
+     "Here is my old map.",
+     "Please read the way.",
+     "Come early on Sunday!"
+    ],
+    [
+     "Morwenna"
+    ]
+   ],
+   "person": "Morwenna"
+  },
+  {
+   "kopf": "Directions",
+   "art": "zettel",
+   "saetze": [
+    [
+     "Start at the lighthouse.",
+     "Walk down to the café.",
+     "Then walk to the harbour.",
+     "The boathouse is next to the harbour.",
+     "It has a red door."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "karte",
+   "frage": "Tap the building with the red door.",
+   "orte": [
+    {
+     "id": "leuchtturm",
+     "sym": "stein",
+     "x": 84,
+     "y": 14,
+     "label": "Lighthouse"
+    },
+    {
+     "id": "kirche",
+     "sym": "haus",
+     "x": 48,
+     "y": 12,
+     "label": "Church"
+    },
+    {
+     "id": "wald",
+     "sym": "baum",
+     "x": 16,
+     "y": 14,
+     "label": "Woods"
+    },
+    {
+     "id": "cafe",
+     "sym": "kiosk",
+     "x": 66,
+     "y": 34,
+     "label": "Café"
+    },
+    {
+     "id": "laden",
+     "sym": "haus",
+     "x": 30,
+     "y": 36,
+     "label": "Shop"
+    },
+    {
+     "id": "hafen",
+     "sym": "teich",
+     "x": 48,
+     "y": 56,
+     "label": "Harbour"
+    },
+    {
+     "id": "bootshaus",
+     "sym": "tor",
+     "x": 70,
+     "y": 58,
+     "label": "Boathouse"
+    },
+    {
+     "id": "huette",
+     "sym": "bank",
+     "x": 90,
+     "y": 52,
+     "label": "Beach hut"
+    }
+   ],
+   "wege": [
+    [
+     "leuchtturm",
+     "cafe"
+    ],
+    [
+     "cafe",
+     "hafen"
+    ],
+    [
+     "hafen",
+     "bootshaus"
+    ],
+    [
+     "bootshaus",
+     "huette"
+    ],
+    [
+     "cafe",
+     "kirche"
+    ],
+    [
+     "kirche",
+     "wald"
+    ],
+    [
+     "laden",
+     "hafen"
+    ],
+    [
+     "laden",
+     "kirche"
+    ]
+   ],
+   "richtig": "bootshaus",
+   "hilfe1": "Follow the way with your finger.",
+   "hilfe2": "Start at the lighthouse. Which place comes next?",
+   "hl": [
+    12
+   ],
+   "spur": false,
+   "rtyp": "Karte nach Text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Where does the way start?",
+   "optionen": [
+    "At the shop",
+    "At the church",
+    "At the lighthouse"
+   ],
+   "richtig": 2,
+   "hilfe1": "Read the first sentence.",
+   "hl": [
+    8
+   ],
+   "spur": false,
+   "rtyp": "Wer, was, wann"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The boathouse is next to the harbour.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 0,
+   "hilfe1": "Read the fourth sentence.",
+   "hl": [
+    11
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Put the words in the right order.",
+   "items": [
+    "The boathouse",
+    "has",
+    "a",
+    "red door"
+   ],
+   "art": "satz",
+   "hilfe1": "Start with “The boathouse”.",
+   "spur": true,
+   "rtyp": "Wortstellung"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Info Labels",
+ "auftrag": "Vergleiche die echten Infotafeln mit den heutigen.",
+ "woerter": 116,
+ "material": [
+  {
+   "kopf": "Ms Patel’s note",
+   "art": "brief",
+   "saetze": [
+    [
+     "Dear guards, we have new labels for the three objects.",
+     "Please look at them carefully tonight and compare them with the museum book.",
+     "Small numbers can tell big stories.",
+     "Thank you!"
+    ],
+    [
+     "Ms Patel"
+    ]
+   ],
+   "person": "Ms Patel"
+  },
+  {
+   "kopf": "Original label (museum book)",
+   "art": "aushang",
+   "saetze": [
+    [
+     "ROMAN COIN.",
+     "Made of silver in Rome.",
+     "Age: about 1,900 years.",
+     "Weight: 3 grams.",
+     "Found in Kent in 1952.",
+     "VELOCIRAPTOR CLAW.",
+     "Age: 75 million years.",
+     "Length: 8 cm.",
+     "Found in Mongolia in 1998."
+    ]
+   ]
+  },
+  {
+   "kopf": "Label on the case today",
+   "art": "aushang",
+   "saetze": [
+    [
+     "ROMAN COIN.",
+     "Made of silver in Rome.",
+     "Age: about 1,900 years.",
+     "Weight: 4 grams.",
+     "Found in Kent in 1925.",
+     "VELOCIRAPTOR CLAW.",
+     "Age: 70 million years.",
+     "Length: 8 cm.",
+     "Found in Mongolia in 1989."
+    ]
+   ]
+  },
+  {
+   "kopf": "Whiskers says",
+   "art": "zettel",
+   "saetze": [
+    [
+     "Meow!",
+     "Some numbers on the new labels are wrong.",
+     "Maybe the objects are not the same, too."
+    ]
+   ],
+   "person": "Whiskers"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "mehrfach",
+   "frage": "Which details are different on the two coin labels?",
+   "optionen": [
+    "The age",
+    "The place where it was found",
+    "The year when it was found",
+    "The weight"
+   ],
+   "richtig": [
+    2,
+    3
+   ],
+   "hilfe1": "Compare the coin labels line by line.",
+   "hilfe2": "Two numbers are different.",
+   "hl": [
+    8,
+    17
+   ],
+   "spur": false,
+   "rtyp": "Details vergleichen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Which detail is the same on both claw labels?",
+   "optionen": [
+    "The year when it was found",
+    "The age",
+    "The length"
+   ],
+   "richtig": 2,
+   "hilfe1": "Compare the claw labels.",
+   "spur": false,
+   "rtyp": "Details vergleichen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The claw was found in Mongolia in 1998, says the museum book.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 0,
+   "hilfe1": "Find the museum book.",
+   "hl": [
+    13
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What do the changed labels probably mean?",
+   "optionen": [
+    "The museum bought new objects.",
+    "Somebody changed the objects or the labels.",
+    "The coin got heavier in the night."
+   ],
+   "richtig": 1,
+   "hilfe1": "Why would numbers change by themselves?",
+   "hilfe2": "Think of Whiskers’ last sentence.",
+   "hl": [
+    25
+   ],
+   "spur": false,
+   "rtyp": "Zwischen den Zeilen"
+  },
+  {
+   "typ": "fehler",
+   "frage": "There are four mistakes in this label. Find them.",
+   "text": "The claw [[are|is|be]] 75 million years old. It [[was find|was found|was founded]] in Mongolia. Scientists [[says|say|saying]] that it [[belong|belongs|belonged]] to a small dinosaur.",
+   "hilfe1": "Look at the verbs.",
+   "hilfe2": "Singular or plural? Present or past?",
+   "spur": true,
+   "rtyp": "Spot the mistakes"
+  }
+ ]
+}

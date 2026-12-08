@@ -1,0 +1,156 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Diary, 1923",
+ "auftrag": "Lies das Tagebuch von Tom Penrose.",
+ "woerter": 120,
+ "material": [
+  {
+   "kopf": "Tom Penrose’s diary",
+   "art": "tagebuch",
+   "saetze": [
+    [
+     "3 March 1923"
+    ],
+    [
+     "There was a big storm last night.",
+     "The lamp worked all night, and I did not sleep at all."
+    ],
+    [
+     "10 March 1923"
+    ],
+    [
+     "A fishing boat came very close to the rocks.",
+     "Our light showed the way, and the captain waved to me from the deck."
+    ],
+    [
+     "1 June 1923"
+    ],
+    [
+     "The tower is 54 years old today.",
+     "It was built in 1869, and it is still strong."
+    ],
+    [
+     "14 November 1923"
+    ],
+    [
+     "Today we closed the old tower, because a new light is on the cliff now.",
+     "I took the big glass lens out of the lamp.",
+     "It is the heart of our tower.",
+     "I put it in a safe place, under the red door.",
+     "Only a child will find it."
+    ]
+   ],
+   "person": "Tom"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Put Tom’s days in the right order.",
+   "items": [
+    "The storm",
+    "The fishing boat",
+    "The tower’s birthday",
+    "The closing of the tower"
+   ],
+   "hilfe1": "Look at the dates.",
+   "hilfe2": "March, March, June, November.",
+   "hl": [
+    1,
+    4,
+    7,
+    10
+   ],
+   "spur": false,
+   "rtyp": "Zeitleiste"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Why did they close the old tower?",
+   "optionen": [
+    "The boat hit the rocks.",
+    "A new light was on the cliff.",
+    "The storm broke the lamp."
+   ],
+   "richtig": 1,
+   "hilfe1": "Find the last entry.",
+   "hilfe2": "Look for “because”.",
+   "hl": [
+    10
+   ],
+   "spur": false,
+   "rtyp": "Wer, was, wann"
+  },
+  {
+   "typ": "markieren",
+   "frage": "Which sentences tell you where the lens is? Mark them.",
+   "richtig": [
+    13
+   ],
+   "hilfe1": "Look at the last entry.",
+   "hilfe2": "Find the words “safe place”.",
+   "spur": false,
+   "rtyp": "Beweis markieren"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Who will find the lens, Tom thinks?",
+   "optionen": [
+    "A fisherman",
+    "The captain",
+    "A child"
+   ],
+   "richtig": 2,
+   "hilfe1": "The last sentence is short.",
+   "hl": [
+    14
+   ],
+   "spur": false,
+   "rtyp": "Zwischen den Zeilen"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Choose the past forms.",
+   "text": "There ___ a big storm. The lamp ___ all night. I ___ the lens out of the lamp. We ___ the tower.",
+   "luecken": [
+    {
+     "optionen": [
+      "is",
+      "was",
+      "be"
+     ],
+     "richtig": 1
+    },
+    {
+     "optionen": [
+      "worked",
+      "work",
+      "works"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "take",
+      "takes",
+      "took"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "close",
+      "closed",
+      "closes"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Tom wrote this a hundred years ago.",
+   "hilfe2": "Which word shows the past?",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}

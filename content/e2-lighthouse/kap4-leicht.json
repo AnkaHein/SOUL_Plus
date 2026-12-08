@@ -1,0 +1,123 @@
+{
+ "kap": 4,
+ "stufe": "leicht",
+ "titel": "Village Notice Board",
+ "auftrag": "Lies die Aushänge am Hafen.",
+ "woerter": 65,
+ "material": [
+  {
+   "kopf": "Fish Market",
+   "art": "aushang",
+   "saetze": [
+    [
+     "Every Friday at 7 o’clock.",
+     "At the harbour.",
+     "Fresh fish for everybody!"
+    ]
+   ]
+  },
+  {
+   "kopf": "Boat Trips",
+   "art": "aushang",
+   "saetze": [
+    [
+     "See the seals!",
+     "Tuesday and Saturday at 10 o’clock.",
+     "Ask for Ellie."
+    ]
+   ]
+  },
+  {
+   "kopf": "Tower for Sale",
+   "art": "aushang",
+   "saetze": [
+    [
+     "Mr Crane, estate agent.",
+     "The old tower is from 1950.",
+     "It is not important for the village."
+    ]
+   ]
+  },
+  {
+   "kopf": "Village Meeting",
+   "art": "aushang",
+   "saetze": [
+    [
+     "Wednesday at 7 o’clock in the church hall.",
+     "Save our tower!",
+     "Everybody is welcome."
+    ]
+   ]
+  },
+  {
+   "kopf": "Lost Cat",
+   "art": "aushang",
+   "saetze": [
+    [
+     "One grey cat called Smudge.",
+     "Please tell the post office."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "When is the fish market?",
+   "optionen": [
+    "Every Wednesday at 7 o’clock",
+    "Every Friday at 7 o’clock",
+    "Every Tuesday at 10 o’clock"
+   ],
+   "richtig": 1,
+   "hilfe1": "Find the notice “Fish Market”.",
+   "hl": [
+    0
+   ],
+   "spur": false,
+   "rtyp": "Schnellsuche"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Who should you ask about the boat trips?",
+   "optionen": [
+    "The fishermen",
+    "Mr Crane",
+    "Ellie"
+   ],
+   "richtig": 2,
+   "hilfe1": "Find the notice “Boat Trips”.",
+   "hl": [
+    5
+   ],
+   "spur": false,
+   "rtyp": "Schnellsuche"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What are seals?",
+   "optionen": [
+    "Animals that live in the sea",
+    "Boats for tourists",
+    "Shops at the harbour"
+   ],
+   "richtig": 0,
+   "hilfe1": "You can see them on a boat trip.",
+   "hilfe2": "Think about the sea.",
+   "hl": [
+    3
+   ],
+   "spur": false,
+   "rtyp": "Wort erschließen"
+  },
+  {
+   "typ": "fehler",
+   "frage": "There are three mistakes in this notice. Find them.",
+   "text": "The fish market [[are|is|be]] every Friday. The boat trips [[starts|start|starting]] at ten. Mr Crane [[sell|sells|selling]] the tower.",
+   "hilfe1": "Look at the verbs.",
+   "hilfe2": "He, she, it needs an -s.",
+   "spur": true,
+   "rtyp": "Spot the mistakes"
+  }
+ ]
+}

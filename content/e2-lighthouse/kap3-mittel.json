@@ -1,0 +1,213 @@
+{
+ "kap": 3,
+ "stufe": "mittel",
+ "titel": "The Old Map",
+ "auftrag": "Lies die Wegbeschreibung und finde das Haus mit der roten Tür.",
+ "woerter": 115,
+ "material": [
+  {
+   "kopf": "Morwenna’s note",
+   "art": "brief",
+   "saetze": [
+    [
+     "Hi Charlie!",
+     "Gran says you found Tom’s diary.",
+     "He wrote that the lens is under the red door.",
+     "I know a red door in our village, but I am not sure which one it is.",
+     "Here is my old map.",
+     "Please read the directions slowly and tell me where to go.",
+     "Come early on Sunday, because Ellie wants to help us too!"
+    ],
+    [
+     "Morwenna"
+    ]
+   ],
+   "person": "Morwenna"
+  },
+  {
+   "kopf": "Directions",
+   "art": "zettel",
+   "saetze": [
+    [
+     "Start at the lighthouse.",
+     "Take the cliff path to the café.",
+     "From the café, walk along Fish Street to the harbour.",
+     "Do not go to the shop.",
+     "At the harbour, turn right.",
+     "The first building on the right is the boathouse.",
+     "It has a red door.",
+     "The beach hut is behind it."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "karte",
+   "frage": "Tap the building with the red door.",
+   "orte": [
+    {
+     "id": "leuchtturm",
+     "sym": "stein",
+     "x": 84,
+     "y": 14,
+     "label": "Lighthouse"
+    },
+    {
+     "id": "kirche",
+     "sym": "haus",
+     "x": 48,
+     "y": 12,
+     "label": "Church"
+    },
+    {
+     "id": "wald",
+     "sym": "baum",
+     "x": 16,
+     "y": 14,
+     "label": "Woods"
+    },
+    {
+     "id": "cafe",
+     "sym": "kiosk",
+     "x": 66,
+     "y": 34,
+     "label": "Café"
+    },
+    {
+     "id": "laden",
+     "sym": "haus",
+     "x": 30,
+     "y": 36,
+     "label": "Shop"
+    },
+    {
+     "id": "hafen",
+     "sym": "teich",
+     "x": 48,
+     "y": 56,
+     "label": "Harbour"
+    },
+    {
+     "id": "bootshaus",
+     "sym": "tor",
+     "x": 70,
+     "y": 58,
+     "label": "Boathouse"
+    },
+    {
+     "id": "huette",
+     "sym": "bank",
+     "x": 90,
+     "y": 52,
+     "label": "Beach hut"
+    }
+   ],
+   "wege": [
+    [
+     "leuchtturm",
+     "cafe"
+    ],
+    [
+     "cafe",
+     "hafen"
+    ],
+    [
+     "hafen",
+     "bootshaus"
+    ],
+    [
+     "bootshaus",
+     "huette"
+    ],
+    [
+     "cafe",
+     "kirche"
+    ],
+    [
+     "kirche",
+     "wald"
+    ],
+    [
+     "laden",
+     "hafen"
+    ],
+    [
+     "laden",
+     "kirche"
+    ]
+   ],
+   "richtig": "bootshaus",
+   "hilfe1": "Follow the way: lighthouse, café, harbour.",
+   "hilfe2": "At the harbour, turn right. Which building comes first?",
+   "hl": [
+    13
+   ],
+   "spur": false,
+   "rtyp": "Karte nach Text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Where does Fish Street go?",
+   "optionen": [
+    "From the café to the harbour",
+    "From the lighthouse to the beach",
+    "From the shop to the church"
+   ],
+   "richtig": 0,
+   "hilfe1": "Find “Fish Street”.",
+   "hl": [
+    10
+   ],
+   "spur": false,
+   "rtyp": "Wer, was, wann"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “You must go to the shop first.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 1,
+   "hilfe1": "Read the third sentence.",
+   "hl": [
+    11
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Which building is behind the boathouse?",
+   "optionen": [
+    "The church",
+    "The beach hut",
+    "The café"
+   ],
+   "richtig": 1,
+   "hilfe1": "Look at the last sentence.",
+   "hl": [
+    15
+   ],
+   "spur": false,
+   "rtyp": "Wer, was, wann"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Put the words in the right order.",
+   "items": [
+    "The first building",
+    "on the right",
+    "is",
+    "the boathouse"
+   ],
+   "art": "satz",
+   "hilfe1": "Where does the subject stand?",
+   "hilfe2": "Start with “The first building”.",
+   "spur": true,
+   "rtyp": "Wortstellung"
+  }
+ ]
+}

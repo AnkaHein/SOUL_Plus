@@ -1,0 +1,106 @@
+{
+ "kap": 6,
+ "stufe": "leicht",
+ "titel": "The Lens",
+ "auftrag": "Lies den Zeitungsbericht.",
+ "woerter": 61,
+ "material": [
+  {
+   "kopf": "The Porthmorrow Echo",
+   "art": "zeitung",
+   "saetze": [
+    [
+     "THE LIGHT SHINES AGAIN"
+    ],
+    [
+     "On Sunday, three children found a wooden box under the boathouse floor.",
+     "In the box was the big lens of the old tower.",
+     "On Wednesday, the village said: “We keep our tower!” On Saturday at eight o’clock in the evening, the light shone again over the sea.",
+     "Everybody cheered, and Gully the seagull flew around the tower."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Put the events in the right order.",
+   "items": [
+    "Children find the lens",
+    "The village keeps the tower",
+    "The light shines again"
+   ],
+   "hilfe1": "Look at the days: Sunday, Wednesday, Saturday.",
+   "hl": [
+    1,
+    3
+   ],
+   "spur": false,
+   "rtyp": "Zeitleiste"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What is the best summary?",
+   "optionen": [
+    "Three children found the lens, and the tower’s light shines again.",
+    "A seagull found a box in the sea.",
+    "Mr Crane sold the tower to the village."
+   ],
+   "richtig": 0,
+   "hilfe1": "What is the most important news?",
+   "spur": false,
+   "rtyp": "Beste Zusammenfassung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The lens was under the church.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 1,
+   "hilfe1": "Where did the children find the box?",
+   "hl": [
+    1
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Choose the past forms.",
+   "text": "The children ___ a wooden box. The light ___ again. Everybody ___ .",
+   "luecken": [
+    {
+     "optionen": [
+      "found",
+      "find",
+      "finds"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "shine",
+      "shines",
+      "shone"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "cheer",
+      "cheered",
+      "cheers"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "The newspaper reports about the past.",
+   "hilfe2": "Which verb form shows the past?",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}

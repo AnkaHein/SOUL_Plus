@@ -8,7 +8,9 @@
  },
  "englisch": {
   "bausteine": [
-   "e1-agent-academy"
+   "e1-agent-academy",
+   "e2-lighthouse",
+   "e3-museum"
   ]
  },
  "mathe": {

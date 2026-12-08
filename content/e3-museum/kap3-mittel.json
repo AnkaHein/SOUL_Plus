@@ -1,0 +1,213 @@
+{
+ "kap": 3,
+ "stufe": "mittel",
+ "titel": "The Security Log",
+ "auftrag": "Lies das Sicherheitsprotokoll vom Freitag.",
+ "woerter": 128,
+ "material": [
+  {
+   "kopf": "Ms Patel’s note",
+   "art": "brief",
+   "saetze": [
+    [
+     "Dear guards, here is the log from last Friday.",
+     "Somebody was in the museum at night, and one object is gone.",
+     "Please read the times carefully and listen to what people say."
+    ],
+    [
+     "Ms Patel"
+    ]
+   ],
+   "person": "Ms Patel"
+  },
+  {
+   "kopf": "Security Log – Friday",
+   "art": "protokoll",
+   "saetze": [
+    [
+     "20:00 Mr Okafor starts the night shift."
+    ],
+    [
+     "21:15 Victor Lane, the new exhibition designer, leaves the museum."
+    ],
+    [
+     "22:00 Ms Patel locks her office and goes home."
+    ],
+    [
+     "23:00 Mr Okafor checks Hall 2.",
+     "Everything is fine."
+    ],
+    [
+     "23:30 The door of Hall 3 opens.",
+     "Badge: Lane."
+    ],
+    [
+     "23:45 The alarm is switched off for two minutes."
+    ],
+    [
+     "00:15 Mr Okafor finds an empty case in Hall 1."
+    ]
+   ]
+  },
+  {
+   "kopf": "Victor Lane says",
+   "art": "zettel",
+   "saetze": [
+    [
+     "I went home at 21:15 and I did not come back.",
+     "I was sleeping at 23:30."
+    ]
+   ],
+   "person": "Victor Lane"
+  },
+  {
+   "kopf": "Mr Okafor says",
+   "art": "zettel",
+   "saetze": [
+    [
+     "At 23:30 I was drinking tea in the guard room.",
+     "I did not see anybody."
+    ]
+   ],
+   "person": "Mr Okafor"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Put the events in the right order.",
+   "items": [
+    "The shift starts",
+    "Victor Lane leaves",
+    "Mr Okafor checks Hall 2",
+    "The alarm goes off for two minutes",
+    "An empty case is found"
+   ],
+   "hilfe1": "Look at the times.",
+   "hl": [
+    4,
+    5,
+    7,
+    11,
+    12
+   ],
+   "spur": false,
+   "rtyp": "Zeitleiste"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Who says what?",
+   "personen": [
+    {
+     "name": "Mr Okafor",
+     "img": "assets/figuren/okafor.webp"
+    },
+    {
+     "name": "Ms Patel",
+     "img": "assets/figuren/patel.webp"
+    },
+    {
+     "name": "Victor Lane",
+     "img": "assets/figuren/lane.webp"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "I locked my office and went home.",
+     "richtig": 1
+    },
+    {
+     "text": "I went home at 22:00.",
+     "richtig": 1
+    },
+    {
+     "text": "I was drinking tea in the guard room.",
+     "richtig": 0
+    },
+    {
+     "text": "I did not come back.",
+     "richtig": 2
+    },
+    {
+     "text": "I was sleeping at 23:30.",
+     "richtig": 2
+    },
+    {
+     "text": "I did not see anybody.",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Look at the names on the notes.",
+   "hilfe2": "Who went home at 22:00 in the log?",
+   "spur": false,
+   "rtyp": "Wer sagt was?"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What does the log show about Victor Lane?",
+   "optionen": [
+    "His badge was used after he said he left.",
+    "He was in the guard room.",
+    "He locked Ms Patel’s office."
+   ],
+   "richtig": 0,
+   "hilfe1": "Compare the times in the log with what he says.",
+   "hl": [
+    9
+   ],
+   "spur": false,
+   "rtyp": "Zwischen den Zeilen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The alarm was switched off for ten minutes.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 1,
+   "hilfe1": "Find 23:45.",
+   "hl": [
+    11
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Fill the gaps with the right form.",
+   "text": "At 23:30, Mr Okafor ___ tea. Victor Lane says he ___ . While the door ___ , the alarm was off.",
+   "luecken": [
+    {
+     "optionen": [
+      "drank",
+      "was drinking",
+      "drinks"
+     ],
+     "richtig": 1
+    },
+    {
+     "optionen": [
+      "was sleeping",
+      "slept",
+      "sleeps"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "opened",
+      "opens",
+      "was opening"
+     ],
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "The sentences tell what was happening at a moment in the past.",
+   "hilfe2": "Look for “was” + a verb with -ing.",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}

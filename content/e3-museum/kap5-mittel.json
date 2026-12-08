@@ -1,0 +1,208 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "The Audio Guide",
+ "auftrag": "Höre dem Audioguide zu und folge dem Weg durch das Museum.",
+ "woerter": 94,
+ "material": [
+  {
+   "kopf": "Audio guide, track 1",
+   "art": "text",
+   "saetze": [
+    [
+     "Welcome to the City Museum!",
+     "Please start at the entrance and walk to the left.",
+     "In Hall 1, you can admire the Roman coin, which is almost 1,900 years old.",
+     "Now walk down the corridor to Hall 2.",
+     "Here you find the dinosaur claw, which belonged to a small, fast hunter."
+    ],
+    [
+     "When you have seen it, continue to Hall 3, where our beautiful blue vase stands.",
+     "Behind Hall 3, there is a green door.",
+     "It is not open to visitors, because it leads to the storage room.",
+     "Whiskers, our cat, likes to sleep there."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "karte",
+   "frage": "Tap the room that is not open to visitors.",
+   "orte": [
+    {
+     "id": "eingang",
+     "sym": "tor",
+     "x": 50,
+     "y": 62,
+     "label": "Entrance"
+    },
+    {
+     "id": "halle1",
+     "sym": "haus",
+     "x": 20,
+     "y": 40,
+     "label": "Hall 1"
+    },
+    {
+     "id": "halle2",
+     "sym": "haus",
+     "x": 50,
+     "y": 28,
+     "label": "Hall 2"
+    },
+    {
+     "id": "halle3",
+     "sym": "haus",
+     "x": 80,
+     "y": 40,
+     "label": "Hall 3"
+    },
+    {
+     "id": "lager",
+     "sym": "stein",
+     "x": 88,
+     "y": 12,
+     "label": "Storage room"
+    },
+    {
+     "id": "buero",
+     "sym": "pavillon",
+     "x": 18,
+     "y": 12,
+     "label": "Office"
+    },
+    {
+     "id": "shop",
+     "sym": "kiosk",
+     "x": 16,
+     "y": 62,
+     "label": "Shop"
+    },
+    {
+     "id": "cafe",
+     "sym": "beet",
+     "x": 84,
+     "y": 62,
+     "label": "Café"
+    }
+   ],
+   "wege": [
+    [
+     "eingang",
+     "halle1"
+    ],
+    [
+     "halle1",
+     "halle2"
+    ],
+    [
+     "halle2",
+     "halle3"
+    ],
+    [
+     "halle3",
+     "lager"
+    ],
+    [
+     "halle1",
+     "buero"
+    ],
+    [
+     "eingang",
+     "shop"
+    ],
+    [
+     "eingang",
+     "cafe"
+    ]
+   ],
+   "richtig": "lager",
+   "hilfe1": "Follow the way: entrance, Hall 1, Hall 2, Hall 3.",
+   "hilfe2": "Which room is behind the green door?",
+   "hl": [
+    7
+   ],
+   "spur": false,
+   "rtyp": "Karte nach Text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What did the dinosaur probably do?",
+   "optionen": [
+    "It hunted other animals.",
+    "It swam in the sea.",
+    "It slept in a cave."
+   ],
+   "richtig": 0,
+   "hilfe1": "Read the sentence about the claw.",
+   "hilfe2": "What does “hunter” mean?",
+   "hl": [
+    4
+   ],
+   "spur": false,
+   "rtyp": "Wort erschließen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The storage room is open to visitors.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 1,
+   "hilfe1": "Find the green door.",
+   "hl": [
+    7
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "markieren",
+   "frage": "Which sentences tell you how old the coin is?",
+   "richtig": [
+    2
+   ],
+   "hilfe1": "Find the Roman coin.",
+   "spur": false,
+   "rtyp": "Beweis markieren"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Fill the gaps.",
+   "text": "The dinosaur claw ___ to a small hunter. Our blue vase ___ in Hall 3. The storage room ___ not open to visitors.",
+   "luecken": [
+    {
+     "optionen": [
+      "belong",
+      "belonged",
+      "belongs"
+     ],
+     "richtig": 1
+    },
+    {
+     "optionen": [
+      "stands",
+      "stand",
+      "standing"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "are",
+      "am",
+      "is"
+     ],
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Does the verb match the subject?",
+   "hilfe2": "Which form fits?",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "The Fisherman’s Story",
+ "auftrag": "Lies das Gespräch mit dem alten Fischer Jory.",
+ "woerter": 97,
+ "material": [
+  {
+   "kopf": "At the harbour",
+   "art": "text",
+   "saetze": [
+    [
+     "Ellie: Jory, did you know Tom Penrose?"
+    ],
+    [
+     "Jory: Of course!",
+     "We fished together every morning for twenty years.",
+     "On the night of the big storm, he carried a heavy box down to the boathouse."
+    ],
+    [
+     "Morwenna: A heavy box?",
+     "What was in it?"
+    ],
+    [
+     "Jory: He never told me.",
+     "He only said, “The light will shine again when a child finds the glass.”"
+    ],
+    [
+     "Ellie: And has anybody asked about the boathouse lately?"
+    ],
+    [
+     "Jory: Mr Crane came three times last week.",
+     "He told me that the tower was built in 1950.",
+     "But my grandfather saw its first light in 1869!"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Who says what?",
+   "personen": [
+    {
+     "name": "Jory",
+     "img": "assets/figuren/jory.webp"
+    },
+    {
+     "name": "Ellie",
+     "img": "assets/figuren/ellie.webp"
+    },
+    {
+     "name": "Morwenna",
+     "img": "assets/figuren/morwenna.webp"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Did you know Tom Penrose?",
+     "richtig": 1
+    },
+    {
+     "text": "What was in it?",
+     "richtig": 2
+    },
+    {
+     "text": "He carried a heavy box to the boathouse.",
+     "richtig": 0
+    },
+    {
+     "text": "My grandfather saw its first light in 1869.",
+     "richtig": 0
+    },
+    {
+     "text": "Has anybody asked about the boathouse lately?",
+     "richtig": 1
+    },
+    {
+     "text": "We fished together for twenty years.",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Look at the names before the colon.",
+   "hilfe2": "Questions often come from the children.",
+   "spur": false,
+   "rtyp": "Wer sagt was?"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Jory and Mr Crane say different things. About what?",
+   "optionen": [
+    "The size of the boathouse",
+    "The year of the tower",
+    "The time of the storm"
+   ],
+   "richtig": 1,
+   "hilfe1": "Find the sentences with years.",
+   "hl": [
+    10,
+    11
+   ],
+   "spur": false,
+   "rtyp": "Widerspruch finden"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What does “the glass” probably mean in Tom’s sentence?",
+   "optionen": [
+    "A window of the boathouse",
+    "A glass of water",
+    "The lens of the lighthouse"
+   ],
+   "richtig": 2,
+   "hilfe1": "Remember Tom’s diary.",
+   "hilfe2": "What did Tom hide?",
+   "hl": [
+    7
+   ],
+   "spur": false,
+   "rtyp": "Wort erschließen"
+  },
+  {
+   "typ": "markieren",
+   "frage": "Which sentence shows that Tom hid something in the boathouse?",
+   "richtig": [
+    3
+   ],
+   "hilfe1": "Find what Tom carried.",
+   "spur": false,
+   "rtyp": "Beweis markieren"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Choose the past forms.",
+   "text": "Jory ___ with Tom every morning. Tom ___ a heavy box to the boathouse. Jory’s grandfather ___ the first light in 1869.",
+   "luecken": [
+    {
+     "optionen": [
+      "fish",
+      "fished",
+      "fishes"
+     ],
+     "richtig": 1
+    },
+    {
+     "optionen": [
+      "carried",
+      "carries",
+      "carry"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "sees",
+      "see",
+      "saw"
+     ],
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "The story is about the past.",
+   "hilfe2": "Which verb form shows the past?",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}
