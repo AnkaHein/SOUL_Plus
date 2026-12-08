@@ -19,7 +19,13 @@ async function J(path) {
   if (!r.ok) throw new Error('Datei fehlt: ' + path);
   const j = await r.json(); S.cache[path] = j; return j;
 }
-const bpath = id => `content/${id[0] === 'l' ? 'lern' : id[0] === 'e' ? 'englisch' : 'deutsch'}/${id}/`;
+const bpath = id => `content/${id[0] === 'l' ? 'lern' : id[0] === 'e' ? 'englisch' : id[0] === 'm' ? 'mathe' : 'deutsch'}/${id}/`;
+const LBL = bz => Object.assign({ kap: 'Kapitel', kaps: 'Kapiteln', spur: 'Spurensicherung', rat: 'Rätsel' }, (bz && bz.labels) || {});
+function loesungEl(bz, neu) {
+  if (!bz.loesungswort) return null;
+  return h('div', null, h('p', { class: 'loesungtitel' }, 'Das Lösungswort'),
+    h('div', { class: 'loesung' }, [...bz.loesungswort].map((ch, i) => { const c = bz.kapitel[i], d = c && S.P.kapDone[bz.id + '/' + c.nr]; return h('b', { class: (d ? '' : 'leer') + (d && neu === c.nr ? ' neu' : '') }, d ? ch : '?'); })));
+}
 async function Bz(id) { const j = await J(bpath(id) + 'baustein.json'); return j; }
 
 /* ---------- Darstellung ---------- */
@@ -31,11 +37,15 @@ function fachVars(f) {
 function setBg(name) {
   S.bgName = name || S.bgName;
   const n = S.bgName, fr = document.getElementById('frame');
-  const m = /^([dle]\d)-/.exec(n || '');
+  const m = /^([dlem]\d)-/.exec(n || '');
   const portrait = innerHeight > innerWidth;
   if (m && fr) {
     fr.classList.add('themed'); document.body.dataset.theme = m[1];
-    fr.style.setProperty('--framebg', m[1][0] === 'l' ? 'linear-gradient(#f1f8f5,#e4f1ec)' : `url("${new URL(`assets/bg/${n}-${portrait ? 'p' : 'l'}.webp`, document.baseURI).href}")`);
+    const burl = new URL(`assets/bg/${n}-${portrait ? 'p' : 'l'}.webp`, document.baseURI).href;
+    if (m[1][0] === 'm') { // Mathe: erst ein Farbverlauf, das Bild wird eingesetzt, sobald es da ist
+      fr.style.setProperty('--framebg', 'linear-gradient(#0b2740,#2c6f94)');
+      const im = new Image(); im.onload = () => { if (S.bgName === n) fr.style.setProperty('--framebg', `url("${burl}")`); }; im.src = burl;
+    } else fr.style.setProperty('--framebg', m[1][0] === 'l' ? 'linear-gradient(#f1f8f5,#e4f1ec)' : `url("${burl}")`);
   } else if (fr) {
     fr.classList.remove('themed'); delete document.body.dataset.theme; fr.style.removeProperty('--framebg');
   }
@@ -215,7 +225,7 @@ SCREENS.fach = async function () {
     const done = b.kapitel.filter(c => S.P.kapDone[b.id + '/' + c.nr]).length, pct = done / b.kapitel.length * 100;
     return h('button', { class: 'bk', type: 'button', onclick: () => go('baustein', { b: b.id }) },
       img(b.kachel, b.titel), h('div', { class: 't' }, h('h3', null, b.titel), h('p', null, b.untertitel),
-        h('p', null, `${done} von ${b.kapitel.length} Kapiteln`), h('div', { class: 'bar' }, h('i', { style: { width: pct + '%', background: 'var(--fach)' } }))));
+        h('p', null, `${done} von ${b.kapitel.length} ${LBL(b).kaps}`), h('div', { class: 'bar' }, h('i', { style: { width: pct + '%', background: 'var(--fach)' } }))));
   })));
   return out;
 };
@@ -229,11 +239,11 @@ SCREENS.baustein = async function () {
     const cls = 'stat ' + (i % 2 ? 'r' : 'l') + (locked ? ' locked' : '') + (done ? ' done' : '') + (c.nr === nextK ? ' next' : '');
     return h('button', {
       class: cls, type: 'button',
-      onclick: () => locked ? toast(`Schließe zuerst Kapitel ${c.nr - 1} ab, die Geschichte geht dort weiter.`) : openKapitel(b.id, c.nr)
+      onclick: () => locked ? toast(`Schließe zuerst ${LBL(b).kap} ${c.nr - 1} ab, die Geschichte geht dort weiter.`) : openKapitel(b.id, c.nr)
     },
       h('div', { class: 'node' }, img(c.bild, '', '', h('span', null, c.nr)),
         h('i', { class: 'nr' }, c.nr), h('span', { class: 'st' }, done ? '✅' : locked ? '🔒' : c.nr === nextK ? '▶️' : '')),
-      h('div', { class: 'slab' }, h('h3', null, `Kapitel ${c.nr}: ${c.titel}`), h('p', null, c.teaser)));
+      h('div', { class: 'slab' }, h('h3', null, `${LBL(b).kap} ${c.nr}: ${c.titel}`), h('p', null, c.teaser)));
   });
   const svgEl = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); svgEl.setAttribute('class', 'spursvg'); svgEl.setAttribute('aria-hidden', 'true');
   const spur = h('div', { class: 'spur' }, svgEl, kaps);
@@ -258,7 +268,7 @@ SCREENS.baustein = async function () {
     h('div', null, h('b', null, f.name), h('small', null, f.rolle))));
   return [topbar({ back: () => go('fach', { fach: b.fach }), noStufe: b.fach === 'lern' }),
   h('div', { class: 'hero' }, h('h1', null, b.titel), h('p', null, b.untertitel)),
-  h('div', { class: 'card glass', style: { marginBottom: '16px' } }, h('p', { style: { margin: 0 } }, b.einleitung), h('div', { class: 'team' }, team)),
+  h('div', { class: 'card glass', style: { marginBottom: '16px' } }, h('p', { style: { margin: 0 } }, b.einleitung), h('div', { class: 'team' }, team), loesungEl(b)),
   spur];
 };
 
@@ -277,13 +287,14 @@ async function openKapitel(bid, k) {
 }
 
 /* ---------- Rätselansicht ---------- */
+function qf(t) { const L = String(t).split('\n'); return h('div', { class: 'frage' }, L[0], ...L.slice(1).map(x => h('div', { class: 'tipp' }, x))); }
 SCREENS.raetsel = function () {
   const R = S.run; if (!R) return SCREENS.start();
   const { bz, data } = R, kap = bz.kapitel[R.k - 1];
   Voice.lang = bz.sprache === 'en' ? 'en' : 'de';
   setBg(bz.kurz + '-raetsel'); fachVars(bz.fach);
   const e = S.P.einst;
-  R.mat = Material(data.material, bz.figuren, [0.75, 0.9, 1.1][e.tempo] || 0.9, e.vorlesen !== false && R.stufe === 'leicht' && bz.fach !== 'lern');
+  R.mat = Material(data.material, bz.figuren, [0.75, 0.9, 1.1][e.tempo] || 0.9, e.vorlesen !== false && R.stufe === 'leicht' && bz.fach !== 'lern' && bz.fach !== 'mathe');
   const dots = h('div', { class: 'dots' });
   const puzzleBox = h('div', { class: 'card' });
   const tierWrap = h('div', { class: 'tier' });
@@ -342,7 +353,7 @@ SCREENS.raetsel = function () {
     };
     ui = PZ[p.typ](p, ctx); R.ui = ui; R.ctx = ctx;
     const meta = h('div', { class: 'meta' },
-      h('span', { class: 'badge' + (p.spur ? ' spur' : '') }, p.spur ? 'Spurensicherung' : `Rätsel ${i + 1} von ${data.raetsel.length}`),
+      h('span', { class: 'badge' + (p.spur ? ' spur' : '') }, p.spur ? LBL(bz).spur : `${LBL(bz).rat} ${i + 1} von ${data.raetsel.length}`),
       h('span', null, p.rtyp || ''), alreadyDone ? h('span', null, '· schon gelöst, keine Punkte') : null);
     function mistake(msg) {
       if (over) return true;
@@ -374,7 +385,7 @@ SCREENS.raetsel = function () {
       fb.replaceChildren(msg);
       if (checkBtn) checkBtn.remove();
       const last = i === data.raetsel.length - 1;
-      actions.append(h('button', { class: 'btn big', type: 'button', onclick: () => last ? finishChapter() : showPuzzle(i + 1) }, last ? 'Kapitel abschließen' : 'Weiter ▶'));
+      actions.append(h('button', { class: 'btn big', type: 'button', onclick: () => last ? finishChapter() : showPuzzle(i + 1) }, last ? LBL(bz).kap + ' abschließen' : 'Weiter ▶'));
       drawTier(); $app.querySelector('.rpuzzle') && actions.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
     if (!ui.auto) {
@@ -386,7 +397,7 @@ SCREENS.raetsel = function () {
       actions.append(checkBtn);
     }
     puzzleBox.className = 'card rpuzzle';
-    puzzleBox.replaceChildren(meta, h('div', { class: 'frage' }, p.frage), ui.el, actions, fb);
+    puzzleBox.replaceChildren(meta, qf(p.frage), ui.el, actions, fb);
     R.checkBtn = () => checkBtn;
     R.actions = actions;
     R.finishNow = finish;
@@ -407,9 +418,9 @@ SCREENS.raetsel = function () {
 
   showPuzzle(R.idx);
   return [
-    h('div', { class: 'topbar' }, h('button', { class: 'back', type: 'button', onclick: () => go('baustein', { b: R.b }) }, '← Kapitel'),
+    h('div', { class: 'topbar' }, h('button', { class: 'back', type: 'button', onclick: () => go('baustein', { b: R.b }) }, '← ' + LBL(bz).kap),
       h('div', { class: 'seg ro' }, h('button', { class: 'on', type: 'button' }, R.stufe)), h('span', { class: 'spacer' }), punktePill()),
-    h('div', { class: 'rhead' }, h('h2', null, `Kapitel ${R.k}: ${kap.titel}`), dots),
+    h('div', { class: 'rhead' }, h('h2', null, `${LBL(bz).kap} ${R.k}: ${kap.titel}`), dots),
     h('div', { class: 'rlayout' + ((data.material || []).length ? '' : ' solo') }, (data.material || []).length ? matCard : null, puzzleBox),
     tierWrap];
 };
@@ -421,19 +432,20 @@ SCREENS.geschafft = function () {
   const hasNext = R.k < bz.kapitel.length;
   const baustein = P.bausteinBonus > 0;
   return [topbar({ back: () => go('baustein', { b: R.b }), noStufe: true }),
-  h('div', { class: 'geschafft' }, h('h1', null, baustein ? 'Baustein geschafft! 🏆' : 'Kapitel geschafft! ⭐')),
+  h('div', { class: 'geschafft' }, h('h1', null, baustein ? 'Baustein geschafft! 🏆' : LBL(bz).kap + ' geschafft! ⭐')),
   h('div', { class: 'card' },
-    h('h2', null, `Kapitel ${R.k}: ${kap.titel}`),
+    h('h2', null, `${LBL(bz).kap} ${R.k}: ${kap.titel}`),
     kap.ende ? h('p', null, kap.ende) : null,
+    loesungEl(bz, R.k),
     baustein ? h('div', { class: 'fb ok' }, h('b', null, bz.abschluss.titel), h('div', null, bz.abschluss.text)) : null,
     h('div', { class: 'stats' },
       h('div', { class: 'stat' }, h('b', null, '+' + P.earned), 'Rätselpunkte'),
-      P.bonus ? h('div', { class: 'stat' }, h('b', null, '+' + P.bonus), 'Kapitel-Bonus') : null,
+      P.bonus ? h('div', { class: 'stat' }, h('b', null, '+' + P.bonus), LBL(bz).kap + '-Bonus') : null,
       P.bausteinBonus ? h('div', { class: 'stat' }, h('b', null, '+' + P.bausteinBonus), 'Baustein-Bonus') : null,
       h('div', { class: 'stat' }, h('b', null, S.P.punkte), 'Punkte gesamt')),
     neu.length ? h('div', { class: 'fb ok' }, '🎉 Neu freigeschaltet: ' + neu.map(g => g.name).join(', ')) : null,
     h('div', { class: 'btnrow' },
-      hasNext ? h('button', { class: 'btn big', onclick: () => openKapitel(R.b, R.k + 1) }, `Weiter mit Kapitel ${R.k + 1} ▶`) : null,
+      hasNext ? h('button', { class: 'btn big', onclick: () => openKapitel(R.b, R.k + 1) }, `Weiter mit ${LBL(bz).kap} ${R.k + 1} ▶`) : null,
       h('button', { class: 'btn sec', onclick: () => go('baustein', { b: R.b }) }, 'Zur Übersicht'),
       neu.length ? h('button', { class: 'btn sec', onclick: () => go('lounge') }, '🎮 Spielelounge') : null))];
 };
@@ -446,14 +458,24 @@ SCREENS.lounge = function () {
   progressToNext(),
   h('div', { class: 'games' }, gs.map(g => h('div', { class: 'game' + (g.offen ? '' : ' locked') },
     h('div', { class: 'gi' }, g.offen ? g.icon : '🔒'), h('h3', null, g.name), h('p', { class: 'small' }, g.text),
-    g.offen ? h('button', { class: 'btn', onclick: () => modal([h('h2', null, g.name), h('p', null, 'Dieses Spiel wird im nächsten Bauabschnitt eingebaut.'), h('div', { class: 'btnrow' }, h('button', { class: 'btn', onclick: closeModal }, 'OK'))]) }, 'Spielen')
+    g.offen ? (typeof Spiele[g.id] === 'function' ? h('button', { class: 'btn', onclick: () => go('spiel', { id: g.id }) }, 'Spielen') : h('p', null, h('b', null, 'Kommt bald'), h('br'), h('span', { class: 'small' }, 'Dieses Spiel ist freigeschaltet und wird noch gebaut.')))
       : h('p', null, h('b', null, `Ab ${g.schwelle} Punkten`), h('br'), h('span', { class: 'small' }, `noch ${g.schwelle - S.P.punkte} Punkte`)))))];
+};
+
+SCREENS.spiel = function () {
+  const g = Punkte.spieleStatus(S.P).find(x => x.id === S.params.id);
+  if (!g || !g.offen || typeof Spiele[g.id] !== 'function') return go('lounge');
+  setBg((S.lastB || 'd1') + '-spiel'); fachVars('lern');
+  const box = h('div', { class: 'spielbox' });
+  Spiele[g.id](box);
+  return [topbar({ back: () => go('lounge'), noStufe: true }),
+  h('div', { class: 'card spielcard' }, h('h2', null, g.icon + ' ' + g.name), box)];
 };
 
 SCREENS.stand = async function () {
   setBg('start'); fachVars('lern');
   const fa = await J('content/faecher.json');
-  const ids = (fa.deutsch && fa.deutsch.bausteine) || [];
+  const ids = ['deutsch', 'englisch', 'mathe'].flatMap(f => (fa[f] && fa[f].bausteine) || []);
   const bs = await Promise.all(ids.map(Bz));
   const kd = Object.keys(S.P.kapDone).length, gs = Punkte.spieleStatus(S.P);
   return [topbar({ back: () => go('start'), noStufe: true }),
@@ -464,7 +486,7 @@ SCREENS.stand = async function () {
       h('div', { class: 'stat' }, h('b', null, kd), 'Kapitel geschafft'),
       h('div', { class: 'stat' }, h('b', null, Object.keys(S.P.bausteinDone).length), 'Bausteine geschafft'),
       h('div', { class: 'stat' }, h('b', null, gs.filter(g => g.offen).length + '/' + gs.length), 'Spiele frei')),
-    h('h3', null, 'Deutsch'),
+    h('h3', null, 'Meine Bausteine'),
     bs.map(b => { const d = b.kapitel.filter(c => S.P.kapDone[b.id + '/' + c.nr]).length; return h('div', { style: { margin: '8px 0' } }, h('b', null, b.titel), ` · ${d}/${b.kapitel.length}`, h('div', { class: 'bar', style: { background: '#e4e8e7' } }, h('i', { style: { width: d / b.kapitel.length * 100 + '%', background: '#E97063' } }))); }),
     h('h3', null, 'Freigeschaltete Spiele'),
     h('p', null, gs.filter(g => g.offen).map(g => g.icon + ' ' + g.name).join(' · ') || 'Noch keins, sammle Punkte!'))];
