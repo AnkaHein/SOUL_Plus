@@ -1,0 +1,78 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Zahlen-Käfige",
+ "auftrag": "Zahlen klug verteilen.",
+ "woerter": 31,
+ "material": [
+  {
+   "kopf": "Nachricht von Lia",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im Zahlenlager hat jemand die Etiketten durcheinandergebracht.",
+     "In jedem Käfig stehen mehrere Zahlen.",
+     "Keine Zahl kommt im selben Käfig zweimal vor.",
+     "Mit den Hinweisen kannst du herausfinden, welche Zahl wo steht."
+    ]
+   ],
+   "person": "lia"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl steht in Feld B? Im Käfig stehen 3 verschiedene Zahlen von 1 bis 9.\nA ist doppelt so groß wie B.\nA und C ergeben zusammen 7.\nB ist gerade.",
+   "richtig": 2,
+   "anzeige": "[A]  [B]  [C]",
+   "hilfe1": "Fange mit dem Hinweis an, der die meisten Zahlen ausschließt.",
+   "hilfe2": "Probiere für ein Feld eine Zahl aus und prüfe sie an jedem Hinweis.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl steht in Feld C? Im Käfig stehen 3 verschiedene Zahlen von 1 bis 9.\nC ist um 6 größer als A.\nA ist ungerade.\nA und B ergeben zusammen 3.",
+   "richtig": 7,
+   "anzeige": "[A]  [B]  [C]",
+   "hilfe1": "Fange mit dem Hinweis an, der die meisten Zahlen ausschließt.",
+   "hilfe2": "Probiere für ein Feld eine Zahl aus und prüfe sie an jedem Hinweis.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl steht in Feld B? Im Käfig stehen 3 verschiedene Zahlen von 1 bis 9.\nA ist ungerade.\nA ist größer als C.\nA ist um 4 größer als B.\nA und C ergeben zusammen 15.",
+   "richtig": 5,
+   "anzeige": "[A]  [B]  [C]",
+   "hilfe1": "Fange mit dem Hinweis an, der die meisten Zahlen ausschließt.",
+   "hilfe2": "Probiere für ein Feld eine Zahl aus und prüfe sie an jedem Hinweis.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein Käfig hat drei Felder mit verschiedenen Zahlen von 1 bis 9. Die Zahlen ergeben zusammen 6. Welche Zahlen stehen im Käfig?",
+   "optionen": [
+    "1, 2 und 3",
+    "2, 2 und 2",
+    "1, 1 und 4",
+    "1, 2 und 4"
+   ],
+   "richtig": 0,
+   "hilfe1": "Welche kleinen Zahlen ergeben zusammen 6, ohne dass eine doppelt vorkommt?",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele verschiedene Dreiergruppen aus den Zahlen 1 bis 9 ergeben zusammen 15? (Gleiche Zahlen gibt es nicht, die Reihenfolge ist egal.)",
+   "richtig": 8,
+   "hilfe1": "Ordne die Gruppen: Beginne mit der 1, dann mit der 2 und so weiter.",
+   "hilfe2": "Die erste Gruppe ist 1 + 5 + 9.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Die Gruppen sind: 1 + 5 + 9; 1 + 6 + 8; 2 + 4 + 9; 2 + 5 + 8; 2 + 6 + 7; 3 + 4 + 8; 3 + 5 + 7; 4 + 5 + 6."
+  }
+ ]
+}

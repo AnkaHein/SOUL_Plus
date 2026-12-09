@@ -1,0 +1,138 @@
+{
+ "kap": 3,
+ "stufe": "leicht",
+ "titel": "Sudoku-Werkstatt",
+ "auftrag": "Zahlenfelder lösen.",
+ "woerter": 36,
+ "material": [
+  {
+   "kopf": "Nachricht von Felix",
+   "art": "brief",
+   "saetze": [
+    [
+     "Hallo!",
+     "Ich habe in der Werkstatt Zahlenfelder gebaut.",
+     "In jedem Feld darf eine Zahl in jeder Zeile, jeder Spalte und jedem dick umrandeten Kasten nur einmal vorkommen.",
+     "Leider sind ein paar Zahlen verschwunden.",
+     "Hilfst du mir?"
+    ]
+   ],
+   "person": "felix"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "sudoku",
+   "frage": "Fülle das 4×4-Feld mit den Zahlen 1 bis 4. In jeder Zeile, jeder Spalte und jedem dick umrandeten Kasten kommt jede Zahl genau einmal vor.",
+   "n": 4,
+   "br": 2,
+   "bc": 2,
+   "givens": [
+    3,
+    0,
+    0,
+    4,
+    1,
+    4,
+    2,
+    3,
+    0,
+    3,
+    4,
+    0,
+    4,
+    1,
+    3,
+    2
+   ],
+   "loesung": [
+    3,
+    2,
+    1,
+    4,
+    1,
+    4,
+    2,
+    3,
+    2,
+    3,
+    4,
+    1,
+    4,
+    1,
+    3,
+    2
+   ],
+   "hilfe1": "Suche ein Feld, in das nur noch eine Zahl passt. Schau auf die Zeile, die Spalte und den Kasten.",
+   "hilfe2": "Beginne bei einer Zeile, einer Spalte oder einem Kasten, in dem schon viele Zahlen stehen.",
+   "spur": false,
+   "rtyp": "Sudoku"
+  },
+  {
+   "typ": "sudoku",
+   "frage": "Fülle das 4×4-Feld mit den Zahlen 1 bis 4. In jeder Zeile, jeder Spalte und jedem dick umrandeten Kasten kommt jede Zahl genau einmal vor.",
+   "n": 4,
+   "br": 2,
+   "bc": 2,
+   "givens": [
+    1,
+    2,
+    3,
+    0,
+    0,
+    4,
+    0,
+    2,
+    0,
+    0,
+    0,
+    3,
+    4,
+    0,
+    2,
+    1
+   ],
+   "loesung": [
+    1,
+    2,
+    3,
+    4,
+    3,
+    4,
+    1,
+    2,
+    2,
+    1,
+    4,
+    3,
+    4,
+    3,
+    2,
+    1
+   ],
+   "hilfe1": "Suche ein Feld, in das nur noch eine Zahl passt. Schau auf die Zeile, die Spalte und den Kasten.",
+   "hilfe2": "Beginne bei einer Zeile, einer Spalte oder einem Kasten, in dem schon viele Zahlen stehen.",
+   "spur": false,
+   "rtyp": "Sudoku"
+  },
+  {
+   "typ": "zahl",
+   "frage": "In einer Zeile eines 4×4-Sudokus stehen schon die Zahlen 1, 3 und 4. Welche Zahl fehlt noch?",
+   "richtig": 2,
+   "anzeige": "1  3  4  ?",
+   "hilfe1": "Welche Zahl von 1 bis 4 ist noch nicht da?",
+   "spur": false,
+   "rtyp": "Sudoku"
+  },
+  {
+   "typ": "zahl",
+   "frage": "In jeder Zeile eines 4×4-Sudokus kommen die Zahlen 1 bis 4 vor. Welche Summe haben alle Zahlen im ganzen Feld zusammen?",
+   "richtig": 40,
+   "hilfe1": "Wie groß ist die Summe der Zahlen 1 bis 4 in einer Zeile?",
+   "hilfe2": "Eine Zeile hat die Summe 10. Wie viele Zeilen gibt es?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Jede Zeile hat die Summe 10. Bei 4 Zeilen sind das 40."
+  }
+ ]
+}

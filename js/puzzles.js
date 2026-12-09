@@ -396,6 +396,69 @@ function lampRow(werte, an, stil, onTap) {
 }
 
 /* ---------- Zahl eingeben (Zahlenfeld) ---------- */
+/* ---------- Sudoku (Zahlenfeld) ---------- */
+PZ.sudoku = function (p, ctx) {
+  const n = p.n, br = p.br, bc = p.bc, g = p.givens.slice(), given = p.givens.map(v => !!v);
+  let sel = -1, locked = false, bad = new Set(), shown = false;
+  const grid = h('div', { class: 'sd-grid pz-sd', 'data-n': n, tabindex: '0', role: 'grid', 'aria-label': 'Zahlenfeld' });
+  grid.style.gridTemplateColumns = `repeat(${n},1fr)`;
+  const cells = g.map((v, i) => {
+    const r = Math.floor(i / n), c = i % n;
+    const b = h('button', { type: 'button', class: 'sd-cell' + ((c + 1) % bc === 0 && c < n - 1 ? ' tr' : '') + ((r + 1) % br === 0 && r < n - 1 ? ' tb' : ''), 'aria-label': `Zeile ${r + 1}, Spalte ${c + 1}`,
+      onclick: () => { if (locked) return; sel = i; draw(); } });
+    grid.append(b); return b;
+  });
+  const boxOf = i => Math.floor(Math.floor(i / n) / br) * (n / bc) + Math.floor((i % n) / bc);
+  function conflicts() {
+    const s = new Set();
+    for (let i = 0; i < g.length; i++) {
+      if (!g[i]) continue;
+      for (let j = i + 1; j < g.length; j++) {
+        if (g[j] === g[i] && (Math.floor(i / n) === Math.floor(j / n) || i % n === j % n || boxOf(i) === boxOf(j))) { s.add(i); s.add(j); }
+      }
+    }
+    return s;
+  }
+  function draw() {
+    const cf = conflicts(), sv = sel >= 0 ? g[sel] : 0;
+    cells.forEach((b, i) => {
+      b.textContent = g[i] ? String(g[i]) : '';
+      b.classList.toggle('given', given[i]);
+      b.classList.toggle('sel', i === sel);
+      b.classList.toggle('same', !!sv && g[i] === sv && i !== sel);
+      b.classList.toggle('err', cf.has(i) && !given[i] || bad.has(i));
+      b.setAttribute('aria-label', `Zeile ${Math.floor(i / n) + 1}, Spalte ${i % n + 1}` + (g[i] ? ', ' + g[i] : ', leer'));
+    });
+  }
+  function enter(k) {
+    if (locked || sel < 0) return; if (given[sel]) return;
+    bad = new Set(); g[sel] = (k === 0 || g[sel] === k) ? 0 : k; draw(); ctx.changed();
+  }
+  grid.addEventListener('keydown', e => {
+    if (locked) return;
+    if (/^[1-9]$/.test(e.key) && +e.key <= n) { enter(+e.key); e.preventDefault(); }
+    else if (e.key === 'Backspace' || e.key === 'Delete' || e.key === '0') { enter(0); e.preventDefault(); }
+    else if (sel >= 0 && e.key.startsWith('Arrow')) {
+      const r = Math.floor(sel / n), c = sel % n, nr = r + (e.key === 'ArrowDown') - (e.key === 'ArrowUp'), nc = c + (e.key === 'ArrowRight') - (e.key === 'ArrowLeft');
+      if (nr >= 0 && nr < n && nc >= 0 && nc < n) { sel = nr * n + nc; draw(); e.preventDefault(); }
+    }
+  });
+  const pad = h('div', { class: 'sd-nums' }, [...Array(n).keys()].map(k => h('button', { type: 'button', class: 'btn sd-num', onclick: () => enter(k + 1) }, String(k + 1))),
+    h('button', { type: 'button', class: 'btn sec sd-num', 'aria-label': 'Feld leeren', onclick: () => enter(0) }, '⌫'));
+  draw();
+  return {
+    el: h('div', { class: 'sdwrap' }, h('p', { class: 'hinweis' }, 'Tippe auf ein leeres Feld und dann auf eine Zahl. Rot heißt: Diese Zahl steht doppelt.'), grid, pad),
+    ready: () => g.every(v => v > 0),
+    check: () => ({ ok: g.every((v, i) => v === p.loesung[i]) }),
+    reveal() { p.loesung.forEach((v, i) => g[i] = v); bad = new Set(); sel = -1; draw(); },
+    fill() { p.loesung.forEach((v, i) => g[i] = v); bad = new Set(); draw(); },
+    lock() { locked = true; sel = -1; draw(); pad.querySelectorAll('button').forEach(b => b.disabled = true); },
+    wrong() {
+      bad = new Set(g.map((v, i) => !given[i] && v !== p.loesung[i] ? i : -1).filter(i => i >= 0)); draw();
+      grid.classList.add('shake'); setTimeout(() => grid.classList.remove('shake'), 500);
+    }
+  };
+};
 PZ.zahl = function (p, ctx) {
   let val = '', locked = false;
   const ok = (Array.isArray(p.richtig) ? p.richtig : [p.richtig]).map(x => String(x));

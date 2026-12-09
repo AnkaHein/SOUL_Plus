@@ -1,0 +1,79 @@
+{
+ "kap": 2,
+ "stufe": "schwer",
+ "titel": "Zahlen-Käfige",
+ "auftrag": "Zahlen klug verteilen.",
+ "woerter": 31,
+ "material": [
+  {
+   "kopf": "Nachricht von Lia",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im Zahlenlager hat jemand die Etiketten durcheinandergebracht.",
+     "In jedem Käfig stehen mehrere Zahlen.",
+     "Keine Zahl kommt im selben Käfig zweimal vor.",
+     "Mit den Hinweisen kannst du herausfinden, welche Zahl wo steht."
+    ]
+   ],
+   "person": "lia"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl steht in Feld B? Im Käfig stehen 4 verschiedene Zahlen von 1 bis 6.\nA und C ergeben zusammen 5.\nB ist ungerade.\nA und B ergeben zusammen 8.",
+   "richtig": 5,
+   "anzeige": "[A]  [B]  [C]  [D]",
+   "hilfe1": "Fange mit dem Hinweis an, der die meisten Zahlen ausschließt.",
+   "hilfe2": "Probiere für ein Feld eine Zahl aus und prüfe sie an jedem Hinweis.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl steht in Feld B? Im Käfig stehen 4 verschiedene Zahlen von 1 bis 6.\nA und C ergeben zusammen 8.\nB ist gerade.\nC ist größer als B.\nB ist größer als A.",
+   "richtig": 4,
+   "anzeige": "[A]  [B]  [C]  [D]",
+   "hilfe1": "Fange mit dem Hinweis an, der die meisten Zahlen ausschließt.",
+   "hilfe2": "Probiere für ein Feld eine Zahl aus und prüfe sie an jedem Hinweis.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl steht in Feld C? Im Käfig stehen 4 verschiedene Zahlen von 1 bis 6.\nA ist größer als D.\nC ist gerade.\nA ist größer als B.\nC ist um 2 größer als A.",
+   "richtig": 6,
+   "anzeige": "[A]  [B]  [C]  [D]",
+   "hilfe1": "Fange mit dem Hinweis an, der die meisten Zahlen ausschließt.",
+   "hilfe2": "Probiere für ein Feld eine Zahl aus und prüfe sie an jedem Hinweis.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein Käfig hat drei Felder mit verschiedenen Zahlen von 1 bis 9. Welche dieser Summen kann der Käfig NICHT haben?",
+   "optionen": [
+    "6",
+    "15",
+    "24",
+    "5"
+   ],
+   "richtig": 3,
+   "hilfe1": "Was ist die kleinste Summe aus drei verschiedenen Zahlen?",
+   "hilfe2": "Die kleinste Summe ist 1 + 2 + 3.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Käfig hat drei Felder mit verschiedenen Zahlen von 1 bis 9. Wie viele verschiedene Summen sind möglich?",
+   "richtig": 19,
+   "hilfe1": "Was ist die kleinste Summe? Was ist die größte?",
+   "hilfe2": "Die kleinste Summe ist 6, die größte ist 24. Gibt es Lücken dazwischen?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Von 6 bis 24 ist jede Summe möglich. Das sind 19 verschiedene Summen."
+  }
+ ]
+}

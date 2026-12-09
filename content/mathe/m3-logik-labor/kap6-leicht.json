@@ -1,0 +1,98 @@
+{
+ "kap": 6,
+ "stufe": "leicht",
+ "titel": "Wer war’s?",
+ "auftrag": "Alles zusammen: Wer war wo und hatte was?",
+ "woerter": 31,
+ "material": [
+  {
+   "kopf": "Nachricht von Lia",
+   "art": "brief",
+   "saetze": [
+    [
+     "Jetzt wird es ernst: Ein wichtiger Gegenstand ist verschwunden.",
+     "Drei Personen kommen infrage.",
+     "Jede war in einem anderen Raum und hatte einen anderen Gegenstand.",
+     "Die Hinweise verraten dir, wer es war."
+    ]
+   ],
+   "person": "lia"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Der Täter war im Labor und hatte den Becher. Wer war es?\nHerr Brandl war nicht im Lager.\nFelix hatte den Becher nicht.\nWer im Lager war, hatte den Becher nicht.\nFelix war im Keller.",
+   "optionen": [
+    "Herr Brandl",
+    "Felix",
+    "Lia"
+   ],
+   "richtig": 0,
+   "hilfe1": "Lege zuerst fest, wer wo war. Dann siehst du, wer welchen Gegenstand hatte.",
+   "hilfe2": "Fange mit einem Hinweis an, der eine Person festlegt, und streiche, was nicht mehr passt.",
+   "spur": false,
+   "rtyp": "Wer war’s?"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Der Täter war im Lager und hatte die Brille. Wer war es?\nLia hatte den Schlüssel.\nLia war im Labor.\nHerr Brandl war im Keller.\nWer im Keller war, hatte den Becher.",
+   "optionen": [
+    "Herr Brandl",
+    "Lia",
+    "Felix"
+   ],
+   "richtig": 2,
+   "hilfe1": "Lege zuerst fest, wer wo war. Dann siehst du, wer welchen Gegenstand hatte.",
+   "hilfe2": "Fange mit einem Hinweis an, der eine Person festlegt, und streiche, was nicht mehr passt.",
+   "spur": false,
+   "rtyp": "Wer war’s?"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Wer war in welchem Raum? Tippe bei jedem Eintrag auf den passenden Namen.\nHerr Brandl ist nicht im Lager.\nFelix ist im Keller.",
+   "personen": [
+    {
+     "name": "Lia",
+     "img": "assets/figuren/lia.webp"
+    },
+    {
+     "name": "Felix",
+     "img": "assets/figuren/felix.webp"
+    },
+    {
+     "name": "Herr Brandl",
+     "img": "assets/figuren/brandl.webp"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "ist im Keller",
+     "richtig": 1
+    },
+    {
+     "text": "ist im Lager",
+     "richtig": 0
+    },
+    {
+     "text": "ist im Labor",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Fange mit einem Hinweis an, der eine Person festlegt. Streiche dann, was nicht mehr passen kann.",
+   "hilfe2": "Schreibe dir eine kleine Tabelle auf. Setze für jeden Hinweis ein Kreuz oder ein Häkchen.",
+   "spur": false,
+   "rtyp": "Zuordnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Vier Verdächtige waren in 4 verschiedenen Räumen, jeder in einem anderen. Du weißt schon, wer in 2 Räumen war. Wie viele Möglichkeiten gibt es noch für die übrigen Räume?",
+   "richtig": 2,
+   "hilfe1": "Es bleiben 2 Personen und 2 Räume übrig.",
+   "hilfe2": "Für den ersten Raum gibt es 2 Personen, für den nächsten eine weniger.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Es bleiben 2 · 1 = 2 Möglichkeiten. Jeder weitere Hinweis spart Raten."
+  }
+ ]
+}

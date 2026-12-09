@@ -1,0 +1,133 @@
+{
+ "kap": 4,
+ "stufe": "mittel",
+ "titel": "Wahrheit oder Lüge",
+ "auftrag": "Aussagen prüfen und Widersprüche finden.",
+ "woerter": 43,
+ "material": [
+  {
+   "kopf": "Nachricht von Herrn Brandl",
+   "art": "brief",
+   "saetze": [
+    [
+     "Ich habe vier Leute gefragt, was in der Nacht war.",
+     "Ich glaube, nicht alle haben die Wahrheit gesagt.",
+     "Hilf mir zu erkennen, wer ehrlich ist und wer lügt.",
+     "Eins ist sicher: Wer lügt, lügt bei jeder Aussage.",
+     "Wer ehrlich ist, ist es immer."
+    ]
+   ],
+   "person": "brandl"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Wer sagt die Wahrheit und wer lügt? Tippe bei jedem Namen auf die richtige Antwort.\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Mara sagt die Wahrheit.“\nFelix sagt: „Lia und Herr Brandl lügen beide.“\nHerr Brandl sagt: „Felix sagt die Wahrheit.“\nMara sagt: „Herr Brandl lügt.“",
+   "personen": [
+    {
+     "name": "sagt die Wahrheit"
+    },
+    {
+     "name": "lügt"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Felix",
+     "richtig": 1
+    },
+    {
+     "text": "Herr Brandl",
+     "richtig": 1
+    },
+    {
+     "text": "Mara",
+     "richtig": 0
+    },
+    {
+     "text": "Lia",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Passt dann alles zusammen? Wenn nicht, lügt sie.",
+   "hilfe2": "Probiere jede Möglichkeit durch. Eine Möglichkeit passt zu allen Aussagen.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Genau eine Person sagt die Wahrheit. Wer ist es?\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Felix und Herr Brandl lügen beide.“\nFelix sagt: „Mara und Herr Brandl lügen beide.“\nHerr Brandl sagt: „Mara und Felix lügen beide.“\nMara sagt: „Felix sagt die Wahrheit.“",
+   "optionen": [
+    "Herr Brandl",
+    "Felix",
+    "Lia",
+    "Mara"
+   ],
+   "richtig": 0,
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Passen dann alle anderen Aussagen?",
+   "hilfe2": "Streiche jede Person, bei der es einen Widerspruch gibt.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Personen lügen?\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Herr Brandl lügt.“\nFelix sagt: „Herr Brandl und Lia lügen beide.“\nHerr Brandl sagt: „Mara und Felix lügen beide.“\nMara sagt: „Felix lügt.“",
+   "richtig": 2,
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Was folgt daraus für die anderen?",
+   "hilfe2": "Probiere jede Möglichkeit durch.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Wer sagt die Wahrheit und wer lügt? Tippe bei jedem Namen auf die richtige Antwort.\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Herr Brandl sagt die Wahrheit.“\nFelix sagt: „Lia und Mara lügen beide.“\nHerr Brandl sagt: „Genau einer von Felix und Lia lügt.“\nMara sagt: „Von uns 4 lügen genau 4.“",
+   "personen": [
+    {
+     "name": "sagt die Wahrheit"
+    },
+    {
+     "name": "lügt"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Felix",
+     "richtig": 1
+    },
+    {
+     "text": "Lia",
+     "richtig": 0
+    },
+    {
+     "text": "Herr Brandl",
+     "richtig": 0
+    },
+    {
+     "text": "Mara",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Passt dann alles zusammen? Wenn nicht, lügt sie.",
+   "hilfe2": "Probiere jede Möglichkeit durch. Eine Möglichkeit passt zu allen Aussagen.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Lia, Felix und Mara sagen alle drei: „Die beiden anderen lügen.“ Wie viele von ihnen sagen die Wahrheit?",
+   "optionen": [
+    "Keine Person.",
+    "Genau zwei Personen.",
+    "Alle drei.",
+    "Genau eine Person."
+   ],
+   "richtig": 3,
+   "hilfe1": "Nimm an, Lia sagt die Wahrheit. Was folgt für Felix und Mara?",
+   "hilfe2": "Prüfe dann, ob sich alle drei Aussagen vertragen.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Sagt eine Person die Wahrheit, lügen die anderen beiden. Das passt zu allen Aussagen. Zwei Wahrheitssager gehen nicht, und keiner auch nicht."
+  }
+ ]
+}

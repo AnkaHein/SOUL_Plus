@@ -1,0 +1,93 @@
+{
+ "kap": 4,
+ "stufe": "leicht",
+ "titel": "Wahrheit oder Lüge",
+ "auftrag": "Aussagen prüfen und Widersprüche finden.",
+ "woerter": 43,
+ "material": [
+  {
+   "kopf": "Nachricht von Herrn Brandl",
+   "art": "brief",
+   "saetze": [
+    [
+     "Ich habe drei Leute gefragt, was in der Nacht war.",
+     "Ich glaube, nicht alle haben die Wahrheit gesagt.",
+     "Hilf mir zu erkennen, wer ehrlich ist und wer lügt.",
+     "Eins ist sicher: Wer lügt, lügt bei jeder Aussage.",
+     "Wer ehrlich ist, ist es immer."
+    ]
+   ],
+   "person": "brandl"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Wer sagt die Wahrheit und wer lügt? Tippe bei jedem Namen auf die richtige Antwort.\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Felix und Herr Brandl lügen beide.“\nFelix sagt: „Lia sagt die Wahrheit.“\nHerr Brandl sagt: „Lia lügt.“",
+   "personen": [
+    {
+     "name": "sagt die Wahrheit"
+    },
+    {
+     "name": "lügt"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Felix",
+     "richtig": 1
+    },
+    {
+     "text": "Herr Brandl",
+     "richtig": 0
+    },
+    {
+     "text": "Lia",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Passt dann alles zusammen? Wenn nicht, lügt sie.",
+   "hilfe2": "Probiere jede Möglichkeit durch. Eine Möglichkeit passt zu allen Aussagen.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Genau eine Person sagt die Wahrheit. Wer ist es?\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Felix sagt die Wahrheit.“\nFelix sagt: „Lia und Herr Brandl lügen beide.“\nHerr Brandl sagt: „Lia lügt.“",
+   "optionen": [
+    "Herr Brandl",
+    "Felix",
+    "Lia"
+   ],
+   "richtig": 0,
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Passen dann alle anderen Aussagen?",
+   "hilfe2": "Streiche jede Person, bei der es einen Widerspruch gibt.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Personen lügen?\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Felix sagt die Wahrheit.“\nFelix sagt: „Lia und Herr Brandl lügen beide.“\nHerr Brandl sagt: „Felix lügt.“",
+   "richtig": 2,
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Was folgt daraus für die anderen?",
+   "hilfe2": "Probiere jede Möglichkeit durch.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eine Person sagt: „Ich lüge immer.“ Kann das stimmen?",
+   "optionen": [
+    "Ja, wenn sie wirklich immer lügt.",
+    "Nein, das kann nicht stimmen. Sagt sie die Wahrheit, lügt sie. Lügt sie, sagt sie die Wahrheit.",
+    "Ja, aber nur bei der Wahrheit."
+   ],
+   "richtig": 1,
+   "hilfe1": "Nimm an, der Satz ist wahr. Was folgt für die Person?",
+   "hilfe2": "Nimm dann an, der Satz ist gelogen. Was folgt?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Egal, was man annimmt: Es entsteht ein Widerspruch. Der Satz kann von niemandem gesagt werden."
+  }
+ ]
+}

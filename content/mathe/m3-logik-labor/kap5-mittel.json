@@ -1,0 +1,92 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "Die Alibi-Zeitleiste",
+ "auftrag": "Die Reihenfolge der Nacht herausfinden.",
+ "woerter": 31,
+ "material": [
+  {
+   "kopf": "Nachricht von Prof. Quader",
+   "art": "brief",
+   "saetze": [
+    [
+     "In der Nacht ist mehreres passiert, aber niemand weiß, in welcher Reihenfolge.",
+     "Aus den Hinweisen kannst du es herausfinden.",
+     "Achte auf Wörter wie „vor“, „direkt nach“, „als Erstes“ und „als Letztes“."
+    ]
+   ],
+   "person": "quader"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Ereignisse der Nacht in die richtige Reihenfolge. Das Erste steht oben.\n„Zettelregen“ kam an 2. Stelle.\n„Glasbruch“ kam vor „offene Tür“.\n„Glasbruch“ kam direkt nach „Zettelregen“.",
+   "items": [
+    "Flackerlicht",
+    "Zettelregen",
+    "Glasbruch",
+    "offene Tür"
+   ],
+   "hilfe1": "Fange mit einem Hinweis an, der eine feste Stelle nennt („als Erstes“, „als Letztes“).",
+   "hilfe2": "Zeichne dir eine Zeitleiste mit leeren Feldern und trage die Ereignisse ein.",
+   "spur": false,
+   "rtyp": "Reihenfolge"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Ereignisse der Nacht in die richtige Reihenfolge. Das Erste steht oben.\n„Zettelregen“ kam vor „Pfütze“.\n„Flackerlicht“ kam direkt nach „Rattenausflug“.\n„Flackerlicht“ kam vor „Zettelregen“.\n„Pfütze“ kam vor „Stromausfall“.",
+   "items": [
+    "Rattenausflug",
+    "Flackerlicht",
+    "Zettelregen",
+    "Pfütze",
+    "Stromausfall"
+   ],
+   "hilfe1": "Fange mit einem Hinweis an, der eine feste Stelle nennt („als Erstes“, „als Letztes“).",
+   "hilfe2": "Zeichne dir eine Zeitleiste mit leeren Feldern und trage die Ereignisse ein.",
+   "spur": false,
+   "rtyp": "Reihenfolge"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Ereignisse der Nacht in die richtige Reihenfolge. Das Erste steht oben.\n„Glasbruch“ kam vor „Flackerlicht“.\n„Flackerlicht“ kam vor „offene Tür“.\n„Rattenausflug“ kam an 4. Stelle.\n„Rattenausflug“ kam vor „Alarm“.",
+   "items": [
+    "Glasbruch",
+    "Flackerlicht",
+    "offene Tür",
+    "Rattenausflug",
+    "Alarm"
+   ],
+   "hilfe1": "Fange mit einem Hinweis an, der eine feste Stelle nennt („als Erstes“, „als Letztes“).",
+   "hilfe2": "Zeichne dir eine Zeitleiste mit leeren Feldern und trage die Ereignisse ein.",
+   "spur": false,
+   "rtyp": "Reihenfolge"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was kam in der Nacht als Zweites?\n„offene Tür“ kam vor „Rattenausflug“.\n„Alarm“ kam vor „offene Tür“.\n„Rattenausflug“ kam vor „Flackerlicht“.\n„Flackerlicht“ kam an 4. Stelle.",
+   "optionen": [
+    "offene Tür",
+    "Alarm",
+    "Rattenausflug",
+    "Flackerlicht"
+   ],
+   "richtig": 0,
+   "hilfe1": "Fange mit einem Hinweis an, der eine feste Stelle nennt.",
+   "hilfe2": "Lege erst die ganze Reihenfolge fest und lies dann die gesuchte Stelle ab.",
+   "spur": false,
+   "rtyp": "Reihenfolge"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Du kennst 4 Ereignisse. Jeder Hinweis hat die Form „A kam vor B“. Wie viele solcher Hinweise braucht man mindestens, um die Reihenfolge ganz eindeutig festzulegen?",
+   "richtig": 3,
+   "hilfe1": "Denke an eine Kette: Das erste kommt vor dem zweiten, das zweite vor dem dritten …",
+   "hilfe2": "Bei 3 Ereignissen reichen 2 Hinweise. Wie viele sind es bei 4?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Man braucht eine Kette von „kam vor“-Hinweisen. Bei 4 Ereignissen sind das 3 Hinweise."
+  }
+ ]
+}

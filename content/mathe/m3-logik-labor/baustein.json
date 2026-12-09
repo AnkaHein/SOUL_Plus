@@ -1,0 +1,116 @@
+{
+ "id": "m3-logik-labor",
+ "kurz": "m3",
+ "fach": "mathe",
+ "sprache": "de",
+ "titel": "Logik-Labor",
+ "untertitel": "Sechs Rätsel im Labor „Quader“: Was ist in der Nacht passiert?",
+ "kachel": "assets/bausteine/m3.webp",
+ "labels": {
+  "kap": "Station",
+  "kaps": "Stationen",
+  "spur": "Entdecker-Aufgabe",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "ZUFALL",
+ "einleitung": "Willkommen im Labor „Quader“! Über Nacht ist alles durcheinandergeraten: Gläser stehen am falschen Platz, der Strom war weg und ein Gegenstand fehlt. Prof. Quader will wissen, was passiert ist. Du hilfst ihm mit reiner Logik. Jede Station gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "quader": {
+   "name": "Prof. Quader",
+   "rolle": "Leiter des Labors",
+   "img": "assets/figuren/quader.webp"
+  },
+  "lia": {
+   "name": "Lia",
+   "rolle": "Laborassistentin",
+   "img": "assets/figuren/lia.webp"
+  },
+  "felix": {
+   "name": "Felix",
+   "rolle": "Assistent",
+   "img": "assets/figuren/felix.webp"
+  },
+  "brandl": {
+   "name": "Herr Brandl",
+   "rolle": "Hausmeister",
+   "img": "assets/figuren/brandl.webp"
+  },
+  "mara": {
+   "name": "Mara",
+   "rolle": "Praktikantin",
+   "img": "assets/figuren/mara.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Pipette",
+  "img": "assets/hilfe/pipette.webp",
+  "emoji": "🐀",
+  "jubel": [
+   "Piep! Gut kombiniert!",
+   "Pipette ist stolz auf dich!",
+   "Logisch gedacht, Forscher!",
+   "Scharf geschlossen!",
+   "Das war ein Volltreffer!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Wer hat was?",
+   "teaser": "Mit Hinweisen herausfinden, wer welchen Gegenstand hat.",
+   "begruessung": "Piep! Ich bin Pipette. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Alle Gegenstände sind zugeordnet!",
+   "buchstabe": "Z",
+   "bild": "assets/kapitel/m3-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Zahlen-Käfige",
+   "teaser": "Zahlen klug verteilen, damit jeder Hinweis stimmt.",
+   "begruessung": "Jeder Hinweis streicht Zahlen weg. Fang mit dem stärksten an.",
+   "ende": "Die Käfige sind geknackt.",
+   "buchstabe": "U",
+   "bild": "assets/kapitel/m3-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Sudoku-Werkstatt",
+   "teaser": "Zahlenfelder füllen, ohne dass eine Zahl doppelt vorkommt.",
+   "begruessung": "Suche ein Feld, in das nur noch eine Zahl passt.",
+   "ende": "Die Zahlenfelder sind komplett.",
+   "buchstabe": "F",
+   "bild": "assets/kapitel/m3-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Wahrheit oder Lüge",
+   "teaser": "Wer sagt die Wahrheit, wer lügt?",
+   "begruessung": "Nimm an, jemand sagt die Wahrheit. Passt dann alles zusammen?",
+   "ende": "Die Lügner sind entlarvt.",
+   "buchstabe": "A",
+   "bild": "assets/kapitel/m3-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Die Alibi-Zeitleiste",
+   "teaser": "Aus Hinweisen die Reihenfolge der Nacht herausfinden.",
+   "begruessung": "Fang mit dem an, was als Erstes oder Letztes kam.",
+   "ende": "Die Nacht ist lückenlos rekonstruiert.",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/m3-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Wer war’s?",
+   "teaser": "Alles zusammen: Wer war wo und hatte was?",
+   "begruessung": "Jetzt kommt alles zusammen. Du schaffst das!",
+   "ende": "Der Fall ist gelöst!",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/m3-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Logik-Labor: gelöst!",
+  "text": "Du hast alle Rätsel gelöst. Es gab keinen Saboteur: Ein ZUFALL hat das Chaos im Labor „Quader“ ausgelöst. Prof. Quader dankt dir und Pipette quiekt vor Freude!"
+ }
+}

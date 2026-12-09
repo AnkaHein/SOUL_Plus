@@ -1,0 +1,154 @@
+{
+ "kap": 1,
+ "stufe": "mittel",
+ "titel": "Wer hat was?",
+ "auftrag": "Hinweise zusammensetzen und zuordnen.",
+ "woerter": 39,
+ "material": [
+  {
+   "kopf": "Nachricht von Prof. Quader",
+   "art": "brief",
+   "saetze": [
+    [
+     "Guten Morgen!",
+     "In der Nacht ist bei uns etwas durcheinandergeraten.",
+     "Vier Personen waren im Labor, und jede hatte genau einen Gegenstand.",
+     "Niemand weiß mehr, wer was hatte.",
+     "Ich habe nur ein paar Hinweise.",
+     "Hilf mir, jede Person richtig zuzuordnen."
+    ]
+   ],
+   "person": "quader"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Wer hat welchen Gegenstand? Tippe bei jedem Eintrag auf den passenden Namen.\nFelix hat die Lupe nicht.\nMara hat den Becher.\nLia hat den Schlüssel.",
+   "personen": [
+    {
+     "name": "Lia",
+     "img": "assets/figuren/lia.webp"
+    },
+    {
+     "name": "Felix",
+     "img": "assets/figuren/felix.webp"
+    },
+    {
+     "name": "Herr Brandl",
+     "img": "assets/figuren/brandl.webp"
+    },
+    {
+     "name": "Mara",
+     "img": "assets/figuren/mara.webp"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "hat die Lupe",
+     "richtig": 2
+    },
+    {
+     "text": "hat die Brille",
+     "richtig": 1
+    },
+    {
+     "text": "hat den Becher",
+     "richtig": 3
+    },
+    {
+     "text": "hat den Schlüssel",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Fange mit einem Hinweis an, der eine Person festlegt. Streiche dann, was nicht mehr passen kann.",
+   "hilfe2": "Schreibe dir eine kleine Tabelle auf. Setze für jeden Hinweis ein Kreuz oder ein Häkchen.",
+   "spur": false,
+   "rtyp": "Zuordnen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Wer war in welchem Raum? Tippe bei jedem Eintrag auf den passenden Namen.\nMara ist nicht im Labor.\nFelix ist im Lager.\nHerr Brandl ist auf dem Dach.",
+   "personen": [
+    {
+     "name": "Lia",
+     "img": "assets/figuren/lia.webp"
+    },
+    {
+     "name": "Felix",
+     "img": "assets/figuren/felix.webp"
+    },
+    {
+     "name": "Herr Brandl",
+     "img": "assets/figuren/brandl.webp"
+    },
+    {
+     "name": "Mara",
+     "img": "assets/figuren/mara.webp"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "ist auf dem Dach",
+     "richtig": 2
+    },
+    {
+     "text": "ist im Labor",
+     "richtig": 0
+    },
+    {
+     "text": "ist im Lager",
+     "richtig": 1
+    },
+    {
+     "text": "ist im Keller",
+     "richtig": 3
+    }
+   ],
+   "hilfe1": "Fange mit einem Hinweis an, der eine Person festlegt. Streiche dann, was nicht mehr passen kann.",
+   "hilfe2": "Schreibe dir eine kleine Tabelle auf. Setze für jeden Hinweis ein Kreuz oder ein Häkchen.",
+   "spur": false,
+   "rtyp": "Zuordnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wer trinkt den Tee?\nMara trinkt die Limo.\nFelix trinkt den Kakao nicht.\nFelix trinkt den Tee nicht.\nHerr Brandl trinkt den Kakao nicht.",
+   "optionen": [
+    "Lia",
+    "Herr Brandl",
+    "Felix",
+    "Mara"
+   ],
+   "richtig": 1,
+   "hilfe1": "Fange mit einem Hinweis an, der eine Person festlegt. Streiche dann, was nicht mehr passen kann.",
+   "hilfe2": "Schreibe dir eine kleine Tabelle auf. Setze für jeden Hinweis ein Kreuz.",
+   "spur": false,
+   "rtyp": "Zuordnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wer benutzt die Zange?\nLia benutzt die Zange nicht.\nFelix benutzt die Säge.\nHerr Brandl benutzt den Schraubenzieher nicht.\nHerr Brandl benutzt die Zange nicht.",
+   "optionen": [
+    "Lia",
+    "Felix",
+    "Herr Brandl",
+    "Mara"
+   ],
+   "richtig": 3,
+   "hilfe1": "Fange mit einem Hinweis an, der eine Person festlegt. Streiche dann, was nicht mehr passen kann.",
+   "hilfe2": "Schreibe dir eine kleine Tabelle auf. Setze für jeden Hinweis ein Kreuz.",
+   "spur": false,
+   "rtyp": "Zuordnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Vier Personen haben 4 verschiedene Gegenstände, jede Person genau einen. Wie viele Möglichkeiten gibt es, die Gegenstände zu verteilen, wenn man noch keinen Hinweis kennt?",
+   "richtig": 24,
+   "hilfe1": "Für die erste Person gibt es mehrere Gegenstände zur Wahl. Für die zweite bleibt einer weniger.",
+   "hilfe2": "Bei 3 Personen sind es 3 · 2 · 1 = 6 Möglichkeiten. Rechne so weiter.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Es sind 4 · 3 · 2 · 1 = 24 Möglichkeiten. Darum braucht man mehrere Hinweise."
+  }
+ ]
+}

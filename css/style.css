@@ -495,3 +495,9 @@ button.mm-dot{cursor:pointer}
 .mm-t{font-size:.9rem;opacity:.85}
 .mm-pal{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:8px 0}
 .mm-ctl .btnrow{justify-content:center}
+
+/* ---------- Sudoku-Rätsel ---------- */
+.sdwrap{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%}
+.pz-sd{width:min(100%,420px);outline:none}
+.pz-sd .sd-cell{cursor:pointer}
+.sdwrap .sd-nums{max-width:460px}

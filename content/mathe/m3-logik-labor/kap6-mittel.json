@@ -1,0 +1,123 @@
+{
+ "kap": 6,
+ "stufe": "mittel",
+ "titel": "Wer war’s?",
+ "auftrag": "Alles zusammen: Wer war wo und hatte was?",
+ "woerter": 31,
+ "material": [
+  {
+   "kopf": "Nachricht von Lia",
+   "art": "brief",
+   "saetze": [
+    [
+     "Jetzt wird es ernst: Ein wichtiger Gegenstand ist verschwunden.",
+     "Vier Personen kommen infrage.",
+     "Jede war in einem anderen Raum und hatte einen anderen Gegenstand.",
+     "Die Hinweise verraten dir, wer es war."
+    ]
+   ],
+   "person": "lia"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Der Täter war im Labor und hatte den Schlüssel. Wer war es?\nWer im Lager war, hatte die Lupe.\nFelix war nicht auf dem Dach.\nWer im Labor war, hatte den Becher nicht.\nFelix hatte die Brille nicht.\nFelix war nicht im Keller.\nMara war im Lager.",
+   "optionen": [
+    "Herr Brandl",
+    "Felix",
+    "Mara",
+    "Lia"
+   ],
+   "richtig": 1,
+   "hilfe1": "Lege zuerst fest, wer wo war. Dann siehst du, wer welchen Gegenstand hatte.",
+   "hilfe2": "Fange mit einem Hinweis an, der eine Person festlegt, und streiche, was nicht mehr passt.",
+   "spur": false,
+   "rtyp": "Wer war’s?"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Der Täter war im Lager und hatte den Becher. Wer war es?\nWer im Labor war, hatte die Brille.\nLia hatte die Brille nicht.\nWer im Keller war, hatte den Becher nicht.\nWer auf dem Dach war, hatte den Schlüssel.\nFelix hatte die Lupe.\nMara war auf dem Dach.",
+   "optionen": [
+    "Herr Brandl",
+    "Felix",
+    "Mara",
+    "Lia"
+   ],
+   "richtig": 3,
+   "hilfe1": "Lege zuerst fest, wer wo war. Dann siehst du, wer welchen Gegenstand hatte.",
+   "hilfe2": "Fange mit einem Hinweis an, der eine Person festlegt, und streiche, was nicht mehr passt.",
+   "spur": false,
+   "rtyp": "Wer war’s?"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Wer war in welchem Raum? Tippe bei jedem Eintrag auf den passenden Namen.\nLia ist im Lager.\nFelix ist auf dem Dach.\nHerr Brandl ist nicht im Labor.",
+   "personen": [
+    {
+     "name": "Lia",
+     "img": "assets/figuren/lia.webp"
+    },
+    {
+     "name": "Felix",
+     "img": "assets/figuren/felix.webp"
+    },
+    {
+     "name": "Herr Brandl",
+     "img": "assets/figuren/brandl.webp"
+    },
+    {
+     "name": "Mara",
+     "img": "assets/figuren/mara.webp"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "ist im Keller",
+     "richtig": 2
+    },
+    {
+     "text": "ist im Labor",
+     "richtig": 3
+    },
+    {
+     "text": "ist im Lager",
+     "richtig": 0
+    },
+    {
+     "text": "ist auf dem Dach",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Fange mit einem Hinweis an, der eine Person festlegt. Streiche dann, was nicht mehr passen kann.",
+   "hilfe2": "Schreibe dir eine kleine Tabelle auf. Setze für jeden Hinweis ein Kreuz oder ein Häkchen.",
+   "spur": false,
+   "rtyp": "Zuordnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Der Täter war im Keller und hatte die Brille. Wer war es?\nFelix hatte den Becher.\nLia hatte den Schlüssel nicht.\nWer auf dem Dach war, hatte die Brille nicht.\nHerr Brandl war im Lager.\nLia war nicht im Labor.\nWer auf dem Dach war, hatte die Lupe nicht.\nWer im Keller war, hatte die Lupe nicht.",
+   "optionen": [
+    "Felix",
+    "Herr Brandl",
+    "Lia",
+    "Mara"
+   ],
+   "richtig": 2,
+   "hilfe1": "Lege zuerst fest, wer wo war. Dann siehst du, wer welchen Gegenstand hatte.",
+   "hilfe2": "Fange mit einem Hinweis an, der eine Person festlegt, und streiche, was nicht mehr passt.",
+   "spur": false,
+   "rtyp": "Wer war’s?"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Fünf Verdächtige waren in 5 verschiedenen Räumen, jeder in einem anderen. Du weißt schon, wer in 2 Räumen war. Wie viele Möglichkeiten gibt es noch für die übrigen Räume?",
+   "richtig": 6,
+   "hilfe1": "Es bleiben 3 Personen und 3 Räume übrig.",
+   "hilfe2": "Für den ersten Raum gibt es 3 Personen, für den nächsten eine weniger.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Es bleiben 3 · 2 · 1 = 6 Möglichkeiten. Jeder weitere Hinweis spart Raten."
+  }
+ ]
+}

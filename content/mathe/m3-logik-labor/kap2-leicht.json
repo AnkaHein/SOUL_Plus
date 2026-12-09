@@ -1,0 +1,68 @@
+{
+ "kap": 2,
+ "stufe": "leicht",
+ "titel": "Zahlen-Käfige",
+ "auftrag": "Zahlen klug verteilen.",
+ "woerter": 31,
+ "material": [
+  {
+   "kopf": "Nachricht von Lia",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im Zahlenlager hat jemand die Etiketten durcheinandergebracht.",
+     "In jedem Käfig stehen mehrere Zahlen.",
+     "Keine Zahl kommt im selben Käfig zweimal vor.",
+     "Mit den Hinweisen kannst du herausfinden, welche Zahl wo steht."
+    ]
+   ],
+   "person": "lia"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl steht in Feld A? Im Käfig stehen 2 verschiedene Zahlen von 1 bis 9.\nA ist doppelt so groß wie B.\nA und B ergeben zusammen 9.",
+   "richtig": 6,
+   "anzeige": "[A]  [B]",
+   "hilfe1": "Fange mit dem Hinweis an, der die meisten Zahlen ausschließt.",
+   "hilfe2": "Probiere für ein Feld eine Zahl aus und prüfe sie an jedem Hinweis.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl steht in Feld B? Im Käfig stehen 2 verschiedene Zahlen von 1 bis 9.\nB ist gerade.\nA und B ergeben zusammen 7.\nA ist größer als B.",
+   "richtig": 2,
+   "anzeige": "[A]  [B]",
+   "hilfe1": "Fange mit dem Hinweis an, der die meisten Zahlen ausschließt.",
+   "hilfe2": "Probiere für ein Feld eine Zahl aus und prüfe sie an jedem Hinweis.",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein Käfig hat zwei Felder mit verschiedenen Zahlen von 1 bis 9. Die Zahlen ergeben zusammen 3. Welche Zahlen stehen im Käfig?",
+   "optionen": [
+    "1 und 3",
+    "1 und 2",
+    "2 und 2",
+    "3 und 3"
+   ],
+   "richtig": 1,
+   "hilfe1": "Welche kleinen Zahlen ergeben zusammen 3?",
+   "spur": false,
+   "rtyp": "Käfig knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele verschiedene Zahlenpaare aus den Zahlen 1 bis 9 ergeben zusammen 10? (Gleiche Zahlen zählen nicht, und 1 + 9 ist dasselbe Paar wie 9 + 1.)",
+   "richtig": 4,
+   "hilfe1": "Schreibe die Paare der Reihe nach auf: Beginne mit der kleinsten Zahl.",
+   "hilfe2": "Das erste Paar ist 1 und 9.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Die Paare sind: 1 + 9, 2 + 8, 3 + 7, 4 + 6."
+  }
+ ]
+}

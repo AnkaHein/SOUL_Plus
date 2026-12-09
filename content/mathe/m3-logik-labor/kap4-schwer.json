@@ -1,0 +1,136 @@
+{
+ "kap": 4,
+ "stufe": "schwer",
+ "titel": "Wahrheit oder Lüge",
+ "auftrag": "Aussagen prüfen und Widersprüche finden.",
+ "woerter": 43,
+ "material": [
+  {
+   "kopf": "Nachricht von Herrn Brandl",
+   "art": "brief",
+   "saetze": [
+    [
+     "Ich habe fünf Leute gefragt, was in der Nacht war.",
+     "Ich glaube, nicht alle haben die Wahrheit gesagt.",
+     "Hilf mir zu erkennen, wer ehrlich ist und wer lügt.",
+     "Eins ist sicher: Wer lügt, lügt bei jeder Aussage.",
+     "Wer ehrlich ist, ist es immer."
+    ]
+   ],
+   "person": "brandl"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Wer sagt die Wahrheit und wer lügt? Tippe bei jedem Namen auf die richtige Antwort.\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Felix und Herr Brandl lügen beide.“\nFelix sagt: „Mara und Herr Brandl lügen beide.“\nHerr Brandl sagt: „Felix sagt die Wahrheit.“\nMara sagt: „Genau einer von Felix und Lia lügt.“\nProf. Quader sagt: „Herr Brandl lügt.“",
+   "personen": [
+    {
+     "name": "sagt die Wahrheit"
+    },
+    {
+     "name": "lügt"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Lia",
+     "richtig": 0
+    },
+    {
+     "text": "Herr Brandl",
+     "richtig": 1
+    },
+    {
+     "text": "Mara",
+     "richtig": 0
+    },
+    {
+     "text": "Prof. Quader",
+     "richtig": 0
+    },
+    {
+     "text": "Felix",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Passt dann alles zusammen? Wenn nicht, lügt sie.",
+   "hilfe2": "Probiere jede Möglichkeit durch. Eine Möglichkeit passt zu allen Aussagen.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Genau eine Person lügt. Wer ist es?\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Genau einer von Felix und Mara lügt.“\nFelix sagt: „Lia sagt die Wahrheit.“\nHerr Brandl sagt: „Lia sagt die Wahrheit.“\nMara sagt: „Prof. Quader lügt.“\nProf. Quader sagt: „Von uns 5 lügen genau 1.“",
+   "optionen": [
+    "Mara",
+    "Prof. Quader",
+    "Herr Brandl",
+    "Felix",
+    "Lia"
+   ],
+   "richtig": 0,
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Passen dann alle anderen Aussagen?",
+   "hilfe2": "Streiche jede Person, bei der es einen Widerspruch gibt.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Personen lügen?\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Felix und Mara lügen beide.“\nFelix sagt: „Mara sagt die Wahrheit.“\nHerr Brandl sagt: „Felix sagt die Wahrheit.“\nMara sagt: „Felix und Prof. Quader lügen beide.“\nProf. Quader sagt: „Genau einer von Lia und Herrn Brandl lügt.“",
+   "richtig": 3,
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Was folgt daraus für die anderen?",
+   "hilfe2": "Probiere jede Möglichkeit durch.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Wer sagt die Wahrheit und wer lügt? Tippe bei jedem Namen auf die richtige Antwort.\nWer die Wahrheit sagt, sagt immer die Wahrheit. Wer lügt, lügt immer.\nLia sagt: „Genau einer von Herrn Brandl und Mara lügt.“\nFelix sagt: „Prof. Quader sagt die Wahrheit.“\nHerr Brandl sagt: „Mara lügt.“\nMara sagt: „Lia sagt die Wahrheit.“\nProf. Quader sagt: „Herr Brandl sagt die Wahrheit.“",
+   "personen": [
+    {
+     "name": "sagt die Wahrheit"
+    },
+    {
+     "name": "lügt"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Prof. Quader",
+     "richtig": 1
+    },
+    {
+     "text": "Lia",
+     "richtig": 0
+    },
+    {
+     "text": "Mara",
+     "richtig": 0
+    },
+    {
+     "text": "Herr Brandl",
+     "richtig": 1
+    },
+    {
+     "text": "Felix",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Nimm an, die erste Person sagt die Wahrheit. Passt dann alles zusammen? Wenn nicht, lügt sie.",
+   "hilfe2": "Probiere jede Möglichkeit durch. Eine Möglichkeit passt zu allen Aussagen.",
+   "spur": false,
+   "rtyp": "Wahrheit oder Lüge"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Drei Personen sagen: Die erste: „Von uns dreien lügt genau eine Person.“ Die zweite: „Von uns dreien lügen genau zwei Personen.“ Die dritte: „Von uns dreien lügen alle drei.“ Wie viele von ihnen lügen wirklich?",
+   "richtig": 2,
+   "hilfe1": "Nimm an, die erste Person hat recht. Wie viele lügen dann? Passt das?",
+   "hilfe2": "Probiere jede der drei Personen als Wahrheitssager aus.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Nur die zweite Person kann recht haben. Dann lügen die erste und die dritte. Es lügen also zwei Personen."
+  }
+ ]
+}
