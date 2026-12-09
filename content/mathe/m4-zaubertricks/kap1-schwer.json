@@ -1,0 +1,77 @@
+{
+ "kap": 1,
+ "stufe": "schwer",
+ "titel": "Der 1089-Trick",
+ "auftrag": "Mirabello sagt das Ergebnis voraus, bevor du rechnest.",
+ "woerter": 63,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen hinter der Bühne!",
+     "Das ist mein Lieblingstrick.",
+     "Ich sage dir ein Ergebnis voraus, bevor du überhaupt rechnest.",
+     "So geht er: Schreibe eine Zahl mit drei Ziffern auf.",
+     "Die erste und die letzte Ziffer müssen verschieden sein.",
+     "Drehe die Zahl um und ziehe die kleinere von der größeren ab.",
+     "Drehe das Ergebnis um und addiere beide Zahlen.",
+     "Es kommt immer dieselbe Zahl heraus."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Zoe wählt 931. Wie groß ist der Unterschied von 931 und der umgedrehten Zahl?",
+   "richtig": 792,
+   "hilfe1": "Die umgedrehte Zahl ist 139.",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Zoe wählt 301 und rechnet den ganzen Trick bis zum Ende. Der Unterschied ist 198. Was steht am Ende?",
+   "richtig": 1089,
+   "hilfe1": "Drehe 198 um und addiere. Die Umkehrung von 198 ist 891.",
+   "spur": false,
+   "rtyp": "Voraussagen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Startzahl funktioniert beim Trick nicht?",
+   "optionen": [
+    "828",
+    "827",
+    "829",
+    "718"
+   ],
+   "richtig": 0,
+   "hilfe1": "Der Trick braucht eine erste und eine letzte Ziffer, die verschieden sind.",
+   "spur": false,
+   "rtyp": "Fehler finden",
+   "erklaerung": "Bei 828 sind die erste und die letzte Ziffer gleich. Die Zahl ist ein Spiegelwort."
+  },
+  {
+   "typ": "zahl",
+   "frage": "Eine Startzahl beginnt mit 7. Bei genau einer Endziffer klappt der Trick nicht. Welche ist das?",
+   "richtig": 7,
+   "hilfe1": "Wann sind erste und letzte Ziffer gleich?",
+   "spur": false,
+   "rtyp": "Fehler finden"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Zahlen von 100 bis 999 machen Mirabello den Trick kaputt? (Erste und letzte Ziffer gleich: 1_1, 2_2 …)",
+   "richtig": 90,
+   "hilfe1": "Wähle die erste Ziffer (9 Möglichkeiten). Die letzte ist dann festgelegt. Die mittlere ist frei.",
+   "hilfe2": "9 · 10.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Erste Ziffer: 9 Möglichkeiten (1 bis 9). Mittlere Ziffer: 10 Möglichkeiten. Die letzte ist wie die erste. Also 9 · 10 = 90."
+  }
+ ]
+}

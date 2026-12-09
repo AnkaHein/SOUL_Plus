@@ -1,0 +1,71 @@
+{
+ "kap": 1,
+ "stufe": "leicht",
+ "titel": "Der 1089-Trick",
+ "auftrag": "Mirabello sagt das Ergebnis voraus, bevor du rechnest.",
+ "woerter": 63,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen hinter der Bühne!",
+     "Das ist mein Lieblingstrick.",
+     "Ich sage dir ein Ergebnis voraus, bevor du überhaupt rechnest.",
+     "So geht er: Schreibe eine Zahl mit drei Ziffern auf.",
+     "Die erste und die letzte Ziffer müssen verschieden sein.",
+     "Drehe die Zahl um und ziehe die kleinere von der größeren ab.",
+     "Drehe das Ergebnis um und addiere beide Zahlen.",
+     "Es kommt immer dieselbe Zahl heraus."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Zoe wählt die Zahl 623. Umgedreht ist das 326. Ziehe die kleinere Zahl von der größeren ab. Was kommt heraus?",
+   "richtig": 297,
+   "hilfe1": "Rechne 623 − 326.",
+   "hilfe2": "Zuerst 623 − 300, dann noch 26 weg.",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Das Ergebnis war 297. Drehe es um (792) und addiere beide Zahlen. Was kommt heraus?",
+   "richtig": 1089,
+   "hilfe1": "Rechne 297 + 792.",
+   "hilfe2": "297 + 800 = 1097, dann 8 zurück.",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Zoe wählt die Zahl 741 und rechnet den ganzen Trick. Was steht am Ende auf ihrem Zettel?",
+   "optionen": [
+    "1098",
+    "999",
+    "1189",
+    "1089"
+   ],
+   "richtig": 3,
+   "hilfe1": "Mirabello sagt immer dasselbe Ergebnis voraus.",
+   "hilfe2": "Das Ergebnis ist eine vierstellige Zahl, die mit 10 beginnt.",
+   "spur": false,
+   "rtyp": "Voraussagen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Zoe rechnet 834 − 438 = 396. Der Unterschied ist immer ein Vielfaches von 99. Es gilt 396 = 99 · ?. Welche Zahl fehlt?",
+   "richtig": 4,
+   "hilfe1": "Teile 396 durch 99. Oder: 99 · 4 = 400 − 4.",
+   "hilfe2": "8 − 4 ist der Unterschied von erster und letzter Ziffer.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Der Unterschied ist immer 99 mal der Unterschied von erster und letzter Ziffer. Hier: 8 − 4 = 4, also 99 · 4 = 396."
+  }
+ ]
+}

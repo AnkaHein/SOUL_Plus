@@ -1,0 +1,71 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "Der Würfelturm",
+ "auftrag": "Augen zählen, ohne die Würfel zu sehen.",
+ "woerter": 56,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Auf der Bühne steht ein Turm aus Würfeln.",
+     "Du siehst nur die oberste Seite.",
+     "Ich sage dir trotzdem sofort, wie viele Augen auf allen Seiten stehen, die du nicht sehen kannst.",
+     "Mein Geheimnis: Bei jedem Würfel ergeben gegenüberliegende Seiten zusammen 7.",
+     "Die 1 liegt der 6 gegenüber, die 2 der 5 und die 3 der 4."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Ein Turm besteht aus 3 Würfeln. Oben liegt die 5. Wie viele Augen stehen insgesamt auf den verdeckten oberen und unteren Seiten?",
+   "richtig": 16,
+   "hilfe1": "Drei Würfel haben zusammen 3 · 7 Augen auf ihren oberen und unteren Seiten.",
+   "hilfe2": "21 − 5.",
+   "spur": false,
+   "rtyp": "Verdeckt"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Turm besteht aus 4 Würfeln. Oben liegt die 2. Wie viele Augen stehen insgesamt auf den verdeckten oberen und unteren Seiten?",
+   "richtig": 26,
+   "hilfe1": "Vier Würfel haben zusammen 4 · 7 Augen auf ihren oberen und unteren Seiten.",
+   "hilfe2": "28 − 2.",
+   "spur": false,
+   "rtyp": "Verdeckt"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Mirabello geht um den Turm aus 3 Würfeln herum und zählt die Augen auf allen vier senkrechten Seiten jedes Würfels. Bei einem Würfel sind das vier Seiten, die zwei Gegenüberpaare bilden. Wie viele Augen sind das bei einem Würfel zusammen?",
+   "richtig": 14,
+   "hilfe1": "Zwei Paare gegenüberliegender Seiten. Jedes Paar hat die Summe 7.",
+   "hilfe2": "7 + 7.",
+   "spur": false,
+   "rtyp": "Seitenflächen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Alle Seitenflächen eines Turms aus 3 Würfeln zusammen: Wie viele Augen sind das?",
+   "richtig": 42,
+   "hilfe1": "Jeder Würfel hat auf den vier Seiten zusammen 14 Augen.",
+   "hilfe2": "3 · 14.",
+   "spur": false,
+   "rtyp": "Seitenflächen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Würfel hat alle Seiten zusammen 1 + 2 + 3 + 4 + 5 + 6 Augen. Zwei Würfel stehen aufeinander. Wie viele Augen haben die beiden Würfel zusammen?",
+   "richtig": 42,
+   "hilfe1": "Ein Würfel hat 21 Augen.",
+   "hilfe2": "2 · 21.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Ein Würfel hat 1 + 2 + 3 + 4 + 5 + 6 = 21 Augen. Zwei Würfel haben 42."
+  }
+ ]
+}

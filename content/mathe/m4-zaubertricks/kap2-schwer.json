@@ -1,0 +1,88 @@
+{
+ "kap": 2,
+ "stufe": "schwer",
+ "titel": "Gedankenlesen",
+ "auftrag": "Wie liest Mirabello Gedanken?",
+ "woerter": 54,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Jetzt lese ich deine Gedanken!",
+     "Denke dir eine Zahl und rechne nach meinen Anweisungen.",
+     "Am Ende sage ich dir, was du gerade denkst.",
+     "Ein Trick dabei: Ich lasse dich oft etwas rechnen, das sich am Ende wieder aufhebt."
+    ]
+   ],
+   "person": "mirabello"
+  },
+  {
+   "kopf": "Die Rückwärts-Kette",
+   "art": "brief",
+   "saetze": [
+    [
+     "Denke dir eine Zahl.",
+     "Multipliziere mit 3.",
+     "Addiere 12.",
+     "Teile durch 3.",
+     "Sage mir das Ergebnis."
+    ]
+   ],
+   "person": "zoe"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Das Ergebnis der Rückwärts-Kette ist 20. Welche Zahl hatte sich Zoe gedacht?",
+   "richtig": 16,
+   "hilfe1": "Das Ergebnis ist immer um eine feste Zahl größer als die Anfangszahl. Wie viel größer?",
+   "hilfe2": "3 · x + 12, geteilt durch 3, ergibt x + 4.",
+   "spur": false,
+   "rtyp": "Gedanken lesen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Jetzt ist das Ergebnis 35. Welche Zahl hatte sich Zoe gedacht?",
+   "richtig": 31,
+   "hilfe1": "Ziehe von 35 den festen Betrag ab, der in der Kette zuletzt dazukommt.",
+   "spur": false,
+   "rtyp": "Gedanken lesen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Neue Kette: Multipliziere mit 5. Addiere 15. Teile durch 5. Zoe sagt, dass am Ende 23 herauskommt. Welche Zahl hatte sie sich gedacht?",
+   "richtig": 20,
+   "hilfe1": "Probiere die Kette mit einer kleinen Zahl. Um wie viel ist das Ergebnis größer als die Anfangszahl?",
+   "hilfe2": "5 · x + 15, geteilt durch 5, ergibt x + 3.",
+   "spur": false,
+   "rtyp": "Gedanken lesen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Kette endet bei jeder Anfangszahl bei derselben Zahl?",
+   "optionen": [
+    "Multipliziere mit 4. Addiere 24. Teile durch 4.",
+    "Multipliziere mit 4. Addiere 24. Teile durch 4. Ziehe deine Anfangszahl ab.",
+    "Addiere 24. Multipliziere mit 4.",
+    "Multipliziere mit 2. Addiere 5."
+   ],
+   "richtig": 1,
+   "hilfe1": "Am Ende muss etwas wegfallen, das von der Anfangszahl abhängt.",
+   "hilfe2": "Bei der richtigen Kette wird die Anfangszahl am Ende wieder abgezogen.",
+   "spur": false,
+   "rtyp": "Kette prüfen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Mirabello sagt: „Addiere 5. Multipliziere mit 2. Ziehe 10 ab. Teile durch 2. Dann hast du wieder deine Anfangszahl.“ Zoe startet mit 42. Welche Zahl hat sie am Ende?",
+   "richtig": 42,
+   "hilfe1": "Gibt es etwas, das sich am Ende aufhebt?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Erst +5 und ·2, dann −10 und :2. Das ist genau rückwärts gerechnet. Darum erhält man die Anfangszahl zurück."
+  }
+ ]
+}

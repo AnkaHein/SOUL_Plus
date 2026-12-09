@@ -1,0 +1,68 @@
+{
+ "kap": 4,
+ "stufe": "leicht",
+ "titel": "Das magische Quadrat",
+ "auftrag": "Zahlen so ordnen, dass jede Linie dieselbe Summe hat.",
+ "woerter": 48,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "In einem magischen Quadrat ergibt jede Zeile, jede Spalte und jede der beiden Diagonalen dieselbe Summe.",
+     "Das nennt man die Zauberzahl.",
+     "Ich verrate dir ein Geheimnis: Wenn du die Zahlen von 1 bis 9 benutzt, ist die Zauberzahl immer 15 und in der Mitte steht immer die 5."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "In diesem Quadrat ergibt jede Zeile, jede Spalte und jede Diagonale dieselbe Summe. Welche Zahl gehört auf das ?-Feld?",
+   "richtig": 8,
+   "anzeige": " ?    1    6\n 3    5    7\n 4    9    2",
+   "hilfe1": "Suche eine Zeile, eine Spalte oder eine Diagonale, in der nur eine Zahl fehlt.",
+   "hilfe2": "Die Summe jeder Linie ist 15.",
+   "spur": false,
+   "rtyp": "Quadrat ergänzen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "In diesem Quadrat ergibt jede Zeile, jede Spalte und jede Diagonale dieselbe Summe. Welche Zahl gehört auf das ?-Feld?",
+   "richtig": 3,
+   "anzeige": " 4    9    2\n ?    5    7\n 8    1    6",
+   "hilfe1": "Suche eine Zeile, eine Spalte oder eine Diagonale, in der nur eine Zahl fehlt.",
+   "hilfe2": "Die Summe jeder Linie ist 15.",
+   "spur": false,
+   "rtyp": "Quadrat ergänzen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Zahl steht in der Mitte eines magischen Quadrats mit den Zahlen 1 bis 9?",
+   "optionen": [
+    "1",
+    "9",
+    "5",
+    "7"
+   ],
+   "richtig": 2,
+   "hilfe1": "Die Mitte ist an vier Linien beteiligt. Welche Zahl passt dort?",
+   "hilfe2": "Es ist die Zahl, die genau in der Mitte der Zahlen 1 bis 9 liegt.",
+   "spur": false,
+   "rtyp": "Mitte finden"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Die Zahlen 1 bis 9 ergeben zusammen 45. Sie verteilen sich auf drei gleich große Zeilen. Wie groß ist die Zauberzahl?",
+   "richtig": 15,
+   "hilfe1": "Teile 45 durch die Zahl der Zeilen.",
+   "hilfe2": "45 : 3.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Die drei Zeilen enthalten zusammen alle Zahlen von 1 bis 9. Das ergibt 45. Jede Zeile hat dieselbe Summe: 45 : 3 = 15."
+  }
+ ]
+}

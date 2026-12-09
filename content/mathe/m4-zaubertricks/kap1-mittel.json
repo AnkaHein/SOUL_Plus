@@ -1,0 +1,79 @@
+{
+ "kap": 1,
+ "stufe": "mittel",
+ "titel": "Der 1089-Trick",
+ "auftrag": "Mirabello sagt das Ergebnis voraus, bevor du rechnest.",
+ "woerter": 63,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen hinter der Bühne!",
+     "Das ist mein Lieblingstrick.",
+     "Ich sage dir ein Ergebnis voraus, bevor du überhaupt rechnest.",
+     "So geht er: Schreibe eine Zahl mit drei Ziffern auf.",
+     "Die erste und die letzte Ziffer müssen verschieden sein.",
+     "Drehe die Zahl um und ziehe die kleinere von der größeren ab.",
+     "Drehe das Ergebnis um und addiere beide Zahlen.",
+     "Es kommt immer dieselbe Zahl heraus."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Zoe wählt 824. Umgedreht ist das 428. Wie groß ist der Unterschied?",
+   "richtig": 396,
+   "hilfe1": "Rechne 824 − 428.",
+   "hilfe2": "824 − 400 = 424, dann noch 28 weg.",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Der Unterschied ist 396. Umgedreht ist das 693. Wie lautet die Summe von 396 und 693?",
+   "richtig": 1089,
+   "hilfe1": "Rechne 396 + 693.",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Zoe wählt 524. Umgedreht ist das 425. Wie groß ist der Unterschied? Das Ergebnis hat nur zwei Ziffern. Mirabello schreibt es als 099.",
+   "richtig": 99,
+   "hilfe1": "Rechne 524 − 425.",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Startzahl macht Mirabello den Trick kaputt?",
+   "optionen": [
+    "575",
+    "631",
+    "842",
+    "925"
+   ],
+   "richtig": 0,
+   "hilfe1": "Schau auf die erste und die letzte Ziffer.",
+   "hilfe2": "Bei einer der Zahlen sind die erste und die letzte Ziffer gleich.",
+   "spur": false,
+   "rtyp": "Fehler finden",
+   "erklaerung": "575 ist rückwärts wieder 575. Der Unterschied ist 0, und 0 + 0 ergibt nicht 1089."
+  },
+  {
+   "typ": "zahl",
+   "frage": "Der Unterschied ist 594. Die Startzahl beginnt mit 8. Mit welcher Ziffer endet sie?",
+   "richtig": 2,
+   "hilfe1": "Teile 594 durch 99. Du erhältst den Unterschied von erster und letzter Ziffer.",
+   "hilfe2": "594 : 99 = 6. Welche Ziffer ist 6 kleiner als 8?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "594 = 99 · 6. Die erste und die letzte Ziffer unterscheiden sich um 6. Also ist die letzte Ziffer 8 − 6 = 2."
+  }
+ ]
+}

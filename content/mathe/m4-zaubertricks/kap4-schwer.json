@@ -1,0 +1,78 @@
+{
+ "kap": 4,
+ "stufe": "schwer",
+ "titel": "Das magische Quadrat",
+ "auftrag": "Zahlen so ordnen, dass jede Linie dieselbe Summe hat.",
+ "woerter": 48,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "In einem magischen Quadrat ergibt jede Zeile, jede Spalte und jede der beiden Diagonalen dieselbe Summe.",
+     "Das nennt man die Zauberzahl.",
+     "Ich verrate dir ein Geheimnis: Wenn du die Zahlen von 1 bis 9 benutzt, ist die Zauberzahl immer 15 und in der Mitte steht immer die 5."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "In diesem Quadrat ergibt jede Zeile, jede Spalte und jede Diagonale dieselbe Summe. Welche Zahl gehört auf das erste ?-Feld (von oben nach unten, von links nach rechts)?",
+   "richtig": 7,
+   "anzeige": " ?   14    9\n12   10    ?\n11    ?   13",
+   "hilfe1": "Suche eine Zeile, eine Spalte oder eine Diagonale, in der nur eine Zahl fehlt.",
+   "hilfe2": "Rechne die Summe einer vollständigen Linie aus. Ziehe die anderen beiden Zahlen ab.",
+   "spur": false,
+   "rtyp": "Quadrat ergänzen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "In diesem Quadrat ergibt jede Zeile, jede Spalte und jede Diagonale dieselbe Summe. Welche Zahl gehört auf das erste ?-Feld (von oben nach unten, von links nach rechts)?",
+   "richtig": 13,
+   "anzeige": " 9   14    ?\n16   12    8\n ?   10   15",
+   "hilfe1": "Suche eine Zeile, eine Spalte oder eine Diagonale, in der nur eine Zahl fehlt.",
+   "hilfe2": "Rechne die Summe einer vollständigen Linie aus. Ziehe die anderen beiden Zahlen ab.",
+   "spur": false,
+   "rtyp": "Quadrat ergänzen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Dieses magische Quadrat hat 4 mal 4 Felder. Jede Zeile, Spalte und Diagonale ergibt 34. Welche Zahl gehört auf das ?-Feld?",
+   "richtig": 11,
+   "anzeige": "16    3    2   13\n 5   10    ?    8\n 9    6    7   12\n 4   15   14    1",
+   "hilfe1": "Schau auf die Zeile, in der das ?-Feld steht. Wie viel fehlt bis 34?",
+   "spur": false,
+   "rtyp": "Quadrat ergänzen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein magisches Quadrat aus neun aufeinanderfolgenden Zahlen hat eine Zauberzahl. Welche kann es nicht sein?",
+   "optionen": [
+    "24",
+    "28",
+    "30",
+    "45"
+   ],
+   "richtig": 1,
+   "hilfe1": "Die Zauberzahl ist immer drei mal die Mitte.",
+   "hilfe2": "Welche der Zahlen lässt sich nicht durch 3 teilen?",
+   "spur": false,
+   "rtyp": "Unmöglich",
+   "erklaerung": "Die Zauberzahl ist 3 mal die Mittelzahl. Darum muss sie durch 3 teilbar sein. 28 geht nicht."
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein magisches Quadrat mit 5 mal 5 Feldern enthält die Zahlen von 1 bis 25. Sie ergeben zusammen 325. Wie groß ist die Zauberzahl?",
+   "richtig": 65,
+   "hilfe1": "Es gibt fünf gleich große Zeilen.",
+   "hilfe2": "325 : 5.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Alle 25 Zahlen zusammen sind 325. Sie verteilen sich auf fünf Zeilen: 325 : 5 = 65."
+  }
+ ]
+}

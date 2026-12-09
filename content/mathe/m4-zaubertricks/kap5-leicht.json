@@ -1,0 +1,65 @@
+{
+ "kap": 5,
+ "stufe": "leicht",
+ "titel": "Der Würfelturm",
+ "auftrag": "Augen zählen, ohne die Würfel zu sehen.",
+ "woerter": 56,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Auf der Bühne steht ein Turm aus Würfeln.",
+     "Du siehst nur die oberste Seite.",
+     "Ich sage dir trotzdem sofort, wie viele Augen auf allen Seiten stehen, die du nicht sehen kannst.",
+     "Mein Geheimnis: Bei jedem Würfel ergeben gegenüberliegende Seiten zusammen 7.",
+     "Die 1 liegt der 6 gegenüber, die 2 der 5 und die 3 der 4."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl liegt der 2 gegenüber?",
+   "richtig": 5,
+   "hilfe1": "Gegenüberliegende Seiten ergeben zusammen 7.",
+   "hilfe2": "7 − 2.",
+   "spur": false,
+   "rtyp": "Gegenüber"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Würfel steht auf dem Tisch. Oben liegt die 4. Wie viele Augen stehen unten, auf der Seite, die du nicht sehen kannst?",
+   "richtig": 3,
+   "hilfe1": "Gegenüberliegende Seiten ergeben zusammen 7.",
+   "spur": false,
+   "rtyp": "Gegenüber"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Turm besteht aus 2 Würfeln. Oben liegt die 3. Wie viele Augen stehen insgesamt auf den drei verdeckten oberen und unteren Seiten (Tisch und Berührungsflächen)?",
+   "richtig": 11,
+   "hilfe1": "Jeder Würfel hat oben und unten zusammen 7 Augen. Zwei Würfel haben zusammen 14 Augen auf diesen beiden Seitenpaaren. Eine Seite davon ist sichtbar.",
+   "hilfe2": "14 − 3.",
+   "spur": false,
+   "rtyp": "Verdeckt",
+   "erklaerung": "Beide Würfel haben zusammen 14 Augen auf ihren oberen und unteren Seiten. Sichtbar ist nur die 3 oben. Die verdeckten Seiten haben also 14 − 3 = 11 Augen."
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum muss Mirabello bei zwei Würfeln nicht wissen, wie die untere Würfelseite aussieht?",
+   "optionen": [
+    "Mirabello schaut heimlich unter den Tisch.",
+    "Die untere Seite ist immer eine 1.",
+    "Oben und unten ergeben bei jedem Würfel zusammen 7. Nur die oberste Seite fehlt in der Rechnung."
+   ],
+   "richtig": 2,
+   "hilfe1": "Welche Summe haben gegenüberliegende Seiten?",
+   "spur": true,
+   "rtyp": "Warum?"
+  }
+ ]
+}

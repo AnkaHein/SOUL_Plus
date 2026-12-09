@@ -1,0 +1,101 @@
+{
+ "id": "m4-zaubertricks",
+ "kurz": "m4",
+ "fach": "mathe",
+ "sprache": "de",
+ "titel": "Zaubertricks",
+ "untertitel": "Sechs Tricks der Zaubershow „Mirabello“: Wie Mathe Magie macht",
+ "kachel": "assets/bausteine/m4.webp",
+ "labels": {
+  "kap": "Station",
+  "kaps": "Stationen",
+  "spur": "Entdecker-Aufgabe",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "ZAUBER",
+ "einleitung": "Willkommen hinter den Kulissen der Zaubershow „Mirabello“! Heute Abend ist die große Premiere. Zauberer Mirabello und seine Assistentin Zoe zeigen sechs Tricks, die immer klappen. Dahinter steckt keine Magie, sondern Mathe. Du lernst jeden Trick und findest heraus, warum er funktioniert. Jede Station gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "mirabello": {
+   "name": "Mirabello",
+   "rolle": "Zauberer",
+   "img": "assets/figuren/mirabello.webp"
+  },
+  "zoe": {
+   "name": "Zoe",
+   "rolle": "Assistentin",
+   "img": "assets/figuren/zoe.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Zylinder",
+  "img": "assets/hilfe/zylinder.webp",
+  "emoji": "🐰",
+  "jubel": [
+   "Simsalabim! Gut gemacht!",
+   "Zylinder wackelt mit den Ohren!",
+   "Magisch gut, Zauberlehrling!",
+   "Der Trick sitzt!",
+   "Applaus für dich!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Der 1089-Trick",
+   "teaser": "Mirabello sagt das Ergebnis voraus, bevor du rechnest.",
+   "begruessung": "Ich bin Zylinder, der Zauberhase. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Der Trick ist durchschaut!",
+   "buchstabe": "Z",
+   "bild": "assets/kapitel/m4-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Gedankenlesen",
+   "teaser": "Rechenketten, an deren Ende immer dasselbe herauskommt.",
+   "begruessung": "Achte darauf, was sich am Ende aufhebt.",
+   "ende": "Du kannst Gedanken lesen!",
+   "buchstabe": "A",
+   "bild": "assets/kapitel/m4-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Das Kalenderquadrat",
+   "teaser": "Eine Summe voraussagen, ohne zu rechnen.",
+   "begruessung": "Schau dir die Mitte genau an.",
+   "ende": "Das Kalenderquadrat hat kein Geheimnis mehr.",
+   "buchstabe": "U",
+   "bild": "assets/kapitel/m4-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Das magische Quadrat",
+   "teaser": "Zahlen, die in jeder Richtung dieselbe Summe ergeben.",
+   "begruessung": "Fange mit der Zeile an, in der nur eine Zahl fehlt.",
+   "ende": "Das Quadrat ist magisch!",
+   "buchstabe": "B",
+   "bild": "assets/kapitel/m4-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Der Würfelturm",
+   "teaser": "Verdeckte Augenzahlen berechnen.",
+   "begruessung": "Gegenüber liegende Seiten haben eine feste Summe.",
+   "ende": "Du siehst durch die Würfel hindurch.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/m4-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Die Zahlenkarten",
+   "teaser": "Eine gedachte Zahl mit nur wenigen Karten erraten.",
+   "begruessung": "Jetzt kommt alles zusammen. Du schaffst das!",
+   "ende": "Die Premiere ist gerettet!",
+   "buchstabe": "R",
+   "bild": "assets/kapitel/m4-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Zaubertricks: gelöst!",
+  "text": "Du hast alle sechs Tricks durchschaut. Das Lösungswort lautet ZAUBER. Mirabello, Zoe und Zylinder verbeugen sich und das Publikum jubelt!"
+ }
+}

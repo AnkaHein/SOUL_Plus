@@ -1,0 +1,81 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Gedankenlesen",
+ "auftrag": "Wie liest Mirabello Gedanken?",
+ "woerter": 61,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Jetzt lese ich deine Gedanken!",
+     "Denke dir eine Zahl und rechne nach meinen Anweisungen.",
+     "Am Ende sage ich dir, was du gerade denkst.",
+     "Ein Trick dabei: Ich lasse dich oft etwas rechnen, das sich am Ende wieder aufhebt."
+    ]
+   ],
+   "person": "mirabello"
+  },
+  {
+   "kopf": "Die Rechenkette",
+   "art": "brief",
+   "saetze": [
+    [
+     "Denke dir eine Zahl.",
+     "Multipliziere mit 3.",
+     "Addiere 12.",
+     "Teile durch 3.",
+     "Ziehe deine Anfangszahl ab.",
+     "Mirabello sagt voraus, was du jetzt hast."
+    ]
+   ],
+   "person": "zoe"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Zoe denkt sich die 10 und rechnet die Rechenkette. Was kommt heraus?",
+   "richtig": 4.0,
+   "hilfe1": "Multipliziere zuerst: 10 · 3 = 30.",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl sagt Mirabello voraus, wenn Zoe sich die 33 denkt?",
+   "richtig": 4,
+   "hilfe1": "Es ist egal, welche Zahl Zoe wählt. Wie war es bei 10?",
+   "spur": false,
+   "rtyp": "Voraussagen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Mirabello baut eine neue Kette: Multipliziere mit 2. Addiere 16. Teile durch 2. Ziehe deine Anfangszahl ab. Welche Zahl kommt immer heraus?",
+   "richtig": 8,
+   "hilfe1": "Probiere die Kette mit einer kleinen Zahl, zum Beispiel mit 5.",
+   "spur": false,
+   "rtyp": "Selbst bauen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Diese Kette verrät dir die Anfangszahl: Addiere 4. Multipliziere mit 3. Ziehe 12 ab. Teile durch 3. Zoe sagt, dass am Ende 17 herauskommt. Welche Zahl hatte sie sich gedacht?",
+   "richtig": 17,
+   "hilfe1": "Die Kette gibt dir am Ende die Anfangszahl zurück.",
+   "hilfe2": "Probiere die Kette mit einer kleinen Zahl, zum Beispiel mit 5.",
+   "spur": false,
+   "rtyp": "Gedanken lesen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Mirabello lässt 20 Kinder die Kette von Seite 1 rechnen. Jedes denkt sich eine andere Zahl. Wie viele verschiedene Endergebnisse hört er?",
+   "richtig": 1,
+   "hilfe1": "Das Ergebnis hängt nicht von der Anfangszahl ab.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Bei so einer Kette heben sich die Rechenschritte mit der Anfangszahl am Ende auf. Es kommt immer dieselbe Zahl heraus."
+  }
+ ]
+}

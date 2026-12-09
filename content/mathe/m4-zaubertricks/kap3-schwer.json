@@ -1,0 +1,102 @@
+{
+ "kap": 3,
+ "stufe": "schwer",
+ "titel": "Das Kalenderquadrat",
+ "auftrag": "Ein Quadrat im Kalender verrät seine Summe.",
+ "woerter": 84,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Ein Kalenderblatt ist ein Zahlenfeld.",
+     "Du legst ein Quadrat mit 3 mal 3 Zahlen darüber.",
+     "Ich zähle nichts zusammen und sage trotzdem sofort die Summe aller neun Zahlen.",
+     "Mein Geheimnis: Es kommt nur auf die Zahl in der Mitte an."
+    ]
+   ],
+   "person": "mirabello"
+  },
+  {
+   "kopf": "Das Kalenderblatt",
+   "art": "code",
+   "saetze": [
+    [
+     "Januar 2027"
+    ],
+    [
+     "Mo Di Mi Do Fr Sa So"
+    ],
+    [
+     "·  ·  ·  ·  1  2  3"
+    ],
+    [
+     "4  5  6  7  8  9  10"
+    ],
+    [
+     "11 12 13 14 15 16 17"
+    ],
+    [
+     "18 19 20 21 22 23 24"
+    ],
+    [
+     "25 26 27 28 29 30 31"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Zoe sagt: „Die Summe aller neun Zahlen ist 171.“ Welche Zahl steht in der Mitte?",
+   "richtig": 19,
+   "hilfe1": "Teile durch 9.",
+   "spur": false,
+   "rtyp": "Rückwärts"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Das 3×3-Quadrat hat in der Mitte die 20. Wie groß ist die Summe seiner vier Eckzahlen?",
+   "richtig": 80,
+   "anzeige": "12   13   14\n19   20   21\n26   27   28",
+   "hilfe1": "Die gegenüberliegenden Ecken ergeben zusammen immer 2 · Mitte.",
+   "hilfe2": "Oben links plus unten rechts ist 40.",
+   "spur": false,
+   "rtyp": "Ecken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Zoe nimmt von dem Quadrat mit der Mitte 15 nur die obere und die untere Zeile. Wie groß ist die Summe dieser sechs Zahlen?",
+   "richtig": 90,
+   "anzeige": " 7    8    9\n14   15   16\n21   22   23",
+   "hilfe1": "Die obere Zeile hat 3 · (Mitte − 7) und die untere 3 · (Mitte + 7).",
+   "spur": false,
+   "rtyp": "Zeilen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Mirabello sagt für ein 3×3-Quadrat im Januar-Blatt die Summe voraus. Welche Summe ist unmöglich?",
+   "optionen": [
+    "85",
+    "108",
+    "117",
+    "126"
+   ],
+   "richtig": 0,
+   "hilfe1": "Welche Summen sind Vielfache von 9?",
+   "spur": false,
+   "rtyp": "Unmöglich"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele verschiedene 3×3-Quadrate passen auf das Januar-Blatt?",
+   "richtig": 11,
+   "hilfe1": "Die Mitte steht in den Spalten Di bis Sa und hat oben und unten Platz.",
+   "hilfe2": "Der Januar hat 31 Tage und beginnt an einem Freitag.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Es gibt 11 mögliche Mittelzahlen: 9, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23."
+  }
+ ]
+}

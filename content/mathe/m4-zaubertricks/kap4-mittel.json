@@ -1,0 +1,78 @@
+{
+ "kap": 4,
+ "stufe": "mittel",
+ "titel": "Das magische Quadrat",
+ "auftrag": "Zahlen so ordnen, dass jede Linie dieselbe Summe hat.",
+ "woerter": 48,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "In einem magischen Quadrat ergibt jede Zeile, jede Spalte und jede der beiden Diagonalen dieselbe Summe.",
+     "Das nennt man die Zauberzahl.",
+     "Ich verrate dir ein Geheimnis: Wenn du die Zahlen von 1 bis 9 benutzt, ist die Zauberzahl immer 15 und in der Mitte steht immer die 5."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "In diesem Quadrat ergibt jede Zeile, jede Spalte und jede Diagonale dieselbe Summe. Welche Zahl gehört auf das erste ?-Feld (von oben nach unten, von links nach rechts)?",
+   "richtig": 10,
+   "anzeige": " ?    3    8\n 5    7    9\n 6   11    ?",
+   "hilfe1": "Suche eine Zeile, eine Spalte oder eine Diagonale, in der nur eine Zahl fehlt.",
+   "hilfe2": "Rechne die Summe einer vollständigen Linie aus. Ziehe die anderen beiden Zahlen ab.",
+   "spur": false,
+   "rtyp": "Quadrat ergänzen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "In diesem Quadrat ergibt jede Zeile, jede Spalte und jede Diagonale dieselbe Summe. Welche Zahl gehört auf das erste ?-Feld (von oben nach unten, von links nach rechts)?",
+   "richtig": 10,
+   "anzeige": " 5    ?    9\n ?    8    4\n 7    6   11",
+   "hilfe1": "Suche eine Zeile, eine Spalte oder eine Diagonale, in der nur eine Zahl fehlt.",
+   "hilfe2": "Rechne die Summe einer vollständigen Linie aus. Ziehe die anderen beiden Zahlen ab.",
+   "spur": false,
+   "rtyp": "Quadrat ergänzen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "In diesem Quadrat ergibt jede Zeile, jede Spalte und jede Diagonale dieselbe Summe. Welche Zahl gehört auf das ?-Feld?",
+   "richtig": 6,
+   "anzeige": " 7    8    3\n 2    ?   10\n 9    4    5",
+   "hilfe1": "Suche eine Zeile, eine Spalte oder eine Diagonale, in der nur eine Zahl fehlt.",
+   "hilfe2": "Rechne die Summe einer vollständigen Linie aus. Ziehe die anderen beiden Zahlen ab.",
+   "spur": false,
+   "rtyp": "Quadrat ergänzen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Zoe addiert zu jeder Zahl eines magischen Quadrats 1. Was passiert mit der Zauberzahl?",
+   "optionen": [
+    "Sie bleibt gleich.",
+    "Sie wächst um 1.",
+    "Sie wächst um 3.",
+    "Sie verdoppelt sich."
+   ],
+   "richtig": 2,
+   "hilfe1": "Jede Linie hat drei Zahlen.",
+   "hilfe2": "Drei Zahlen werden je um 1 größer.",
+   "spur": false,
+   "rtyp": "Entdecker"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein magisches Quadrat mit 4 mal 4 Feldern enthält die Zahlen von 1 bis 16. Sie ergeben zusammen 136. Wie groß ist die Zauberzahl?",
+   "richtig": 34,
+   "hilfe1": "Es gibt vier gleich große Zeilen.",
+   "hilfe2": "136 : 4.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Alle 16 Zahlen zusammen sind 136. Sie verteilen sich auf vier Zeilen: 136 : 4 = 34."
+  }
+ ]
+}

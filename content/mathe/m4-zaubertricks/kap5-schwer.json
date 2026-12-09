@@ -1,0 +1,68 @@
+{
+ "kap": 5,
+ "stufe": "schwer",
+ "titel": "Der Würfelturm",
+ "auftrag": "Augen zählen, ohne die Würfel zu sehen.",
+ "woerter": 56,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Auf der Bühne steht ein Turm aus Würfeln.",
+     "Du siehst nur die oberste Seite.",
+     "Ich sage dir trotzdem sofort, wie viele Augen auf allen Seiten stehen, die du nicht sehen kannst.",
+     "Mein Geheimnis: Bei jedem Würfel ergeben gegenüberliegende Seiten zusammen 7.",
+     "Die 1 liegt der 6 gegenüber, die 2 der 5 und die 3 der 4."
+    ]
+   ],
+   "person": "mirabello"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Ein Turm besteht aus 6 Würfeln. Oben liegt die 4. Wie viele Augen stehen insgesamt auf den verdeckten oberen und unteren Seiten?",
+   "richtig": 38,
+   "hilfe1": "Sechs Würfel haben zusammen 6 · 7 Augen auf ihren oberen und unteren Seiten.",
+   "spur": false,
+   "rtyp": "Verdeckt"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Turm besteht aus 10 Würfeln. Oben liegt die 1. Wie viele Augen sind verdeckt?",
+   "richtig": 69,
+   "hilfe1": "Zehn Würfel haben zusammen 70 Augen auf ihren oberen und unteren Seiten.",
+   "spur": false,
+   "rtyp": "Verdeckt"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Mirabello sagt: „Die verdeckten Seiten haben zusammen 31 Augen.“ Wie viele Würfel hat der Turm, wenn oben die 4 liegt?",
+   "richtig": 5,
+   "hilfe1": "Rechne rückwärts: 31 plus die sichtbare Seite.",
+   "hilfe2": "31 + 4 = 35. Wie viele Würfel haben zusammen 35 Augen auf ihren oberen und unteren Seiten?",
+   "spur": false,
+   "rtyp": "Rückwärts"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Alle Seitenflächen eines Turms aus 8 Würfeln, rundherum gezählt: Wie viele Augen sind das?",
+   "richtig": 112,
+   "hilfe1": "Pro Würfel 14 Augen auf den vier Seiten.",
+   "spur": false,
+   "rtyp": "Seitenflächen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Turm aus 4 Würfeln hat oben die 6. Wie viele Augen sieht man, wenn man außen herum alle vier Seiten jedes Würfels und die Oberseite zählt?",
+   "richtig": 62,
+   "hilfe1": "Seitenflächen: 4 · 14. Dazu kommt die Oberseite.",
+   "hilfe2": "56 + 6.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Auf den Seitenflächen stehen 4 · 14 = 56 Augen. Dazu kommt die 6 oben. Das sind 62."
+  }
+ ]
+}

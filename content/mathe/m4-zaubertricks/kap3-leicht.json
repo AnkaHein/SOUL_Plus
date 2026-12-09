@@ -1,0 +1,94 @@
+{
+ "kap": 3,
+ "stufe": "leicht",
+ "titel": "Das Kalenderquadrat",
+ "auftrag": "Ein Quadrat im Kalender verrät seine Summe.",
+ "woerter": 84,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Ein Kalenderblatt ist ein Zahlenfeld.",
+     "Du legst ein Quadrat mit 3 mal 3 Zahlen darüber.",
+     "Ich zähle nichts zusammen und sage trotzdem sofort die Summe aller neun Zahlen.",
+     "Mein Geheimnis: Es kommt nur auf die Zahl in der Mitte an."
+    ]
+   ],
+   "person": "mirabello"
+  },
+  {
+   "kopf": "Das Kalenderblatt",
+   "art": "code",
+   "saetze": [
+    [
+     "Dezember 2026"
+    ],
+    [
+     "Mo Di Mi Do Fr Sa So"
+    ],
+    [
+     "·  1  2  3  4  5  6"
+    ],
+    [
+     "7  8  9  10 11 12 13"
+    ],
+    [
+     "14 15 16 17 18 19 20"
+    ],
+    [
+     "21 22 23 24 25 26 27"
+    ],
+    [
+     "28 29 30 31 ·  ·  ·"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Zoe legt das Quadrat so, dass die Mitte 16 ist. Wie groß ist die Summe aller neun Zahlen?",
+   "richtig": 144,
+   "anzeige": " 8    9   10\n15   16   17\n22   23   24",
+   "hilfe1": "Mirabello rechnet: Mitte mal 9.",
+   "hilfe2": "Rechne 16 · 9. Oder addiere die neun Zahlen einzeln zur Probe.",
+   "spur": false,
+   "rtyp": "Summe voraussagen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Zoe sagt: „Die Summe meiner neun Zahlen ist 162.“ Welche Zahl steht in der Mitte?",
+   "richtig": 18,
+   "hilfe1": "Rechne rückwärts: Teile durch 9.",
+   "spur": false,
+   "rtyp": "Rückwärts"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Summe kann ein 3×3-Quadrat im Kalender niemals haben?",
+   "optionen": [
+    "108",
+    "144",
+    "100",
+    "153"
+   ],
+   "richtig": 2,
+   "hilfe1": "Die Summe ist immer „Mitte mal 9“. Welche Zahl kann man nicht durch 9 teilen?",
+   "spur": false,
+   "rtyp": "Unmöglich",
+   "erklaerung": "Die Summe ist immer ein Vielfaches von 9. 100 geteilt durch 9 geht nicht auf."
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele verschiedene 3×3-Quadrate passen auf das Dezember-Blatt? (Tipp: Es zählt, wo die Mitte liegen kann. Sie muss in den Spalten Di bis Sa liegen und Platz nach oben und nach unten haben.)",
+   "richtig": 11,
+   "hilfe1": "Zähle alle Zahlen im Kalender, die in den Spalten Di bis Sa stehen und rundherum noch genug Platz haben.",
+   "hilfe2": "Die Mitte darf nicht in der ersten oder letzten Zeile stehen und nicht in der Mo- oder So-Spalte.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Es gibt 11 mögliche Mittelzahlen: 9, 10, 11, 12, 15, 16, 17, 18, 19, 22, 23."
+  }
+ ]
+}

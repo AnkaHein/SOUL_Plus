@@ -1,0 +1,80 @@
+{
+ "kap": 2,
+ "stufe": "leicht",
+ "titel": "Gedankenlesen",
+ "auftrag": "Wie liest Mirabello Gedanken?",
+ "woerter": 61,
+ "material": [
+  {
+   "kopf": "Mirabello erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Jetzt lese ich deine Gedanken!",
+     "Denke dir eine Zahl und rechne nach meinen Anweisungen.",
+     "Am Ende sage ich dir, was du gerade denkst.",
+     "Ein Trick dabei: Ich lasse dich oft etwas rechnen, das sich am Ende wieder aufhebt."
+    ]
+   ],
+   "person": "mirabello"
+  },
+  {
+   "kopf": "Die Rechenkette",
+   "art": "brief",
+   "saetze": [
+    [
+     "Denke dir eine Zahl.",
+     "Multipliziere mit 2.",
+     "Addiere 10.",
+     "Teile durch 2.",
+     "Ziehe deine Anfangszahl ab.",
+     "Mirabello sagt: „Du hast jetzt die 5.“"
+    ]
+   ],
+   "person": "zoe"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Zoe denkt sich die 7 und rechnet die Rechenkette. Was kommt heraus?",
+   "richtig": 5,
+   "hilfe1": "7 · 2 = 14. Dann + 10 und so weiter.",
+   "hilfe2": "14 + 10 = 24. Halbiert: 12. Davon die 7 abziehen.",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Zoe denkt sich jetzt die 100 und rechnet dieselbe Kette. Was kommt heraus?",
+   "richtig": 5,
+   "hilfe1": "Rechne alles in Ruhe durch. Oder: Wie war es bei der 7?",
+   "spur": false,
+   "rtyp": "Rechnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum kommt bei jeder Anfangszahl dasselbe heraus?",
+   "optionen": [
+    "Das Verdoppeln und Halbieren und das Abziehen der Anfangszahl heben sich auf. Übrig bleibt die Hälfte von 10.",
+    "Mirabello rät einfach.",
+    "Weil Zoe immer die 7 wählt."
+   ],
+   "richtig": 0,
+   "hilfe1": "Was passiert mit der Anfangszahl in der Kette?",
+   "hilfe2": "Die Anfangszahl wird am Ende wieder abgezogen.",
+   "spur": false,
+   "rtyp": "Warum?"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Alle 30 Kinder einer Klasse denken sich eine andere Zahl und rechnen die Kette. Wie viele verschiedene Endergebnisse gibt es?",
+   "richtig": 1,
+   "hilfe1": "Was hast du bei 7 und bei 100 gesehen?",
+   "hilfe2": "Es kommt immer dieselbe Zahl heraus.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Das Ergebnis hängt nicht von der Anfangszahl ab. Darum gibt es nur ein einziges Endergebnis, die 5."
+  }
+ ]
+}
