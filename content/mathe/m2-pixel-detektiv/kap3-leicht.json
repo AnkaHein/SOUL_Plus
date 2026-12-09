@@ -1,0 +1,181 @@
+{
+ "kap": 3,
+ "stufe": "leicht",
+ "titel": "Nonogramm",
+ "auftrag": "Mit Hinweisen ein Bild entdecken.",
+ "woerter": 49,
+ "material": [
+  {
+   "kopf": "Nachricht von Dr. Lindqvist",
+   "art": "brief",
+   "saetze": [
+    [
+     "Manche Bilder kommen mit Hinweisen am Rand.",
+     "Eine Zahl wie „3“ heißt: Hier stehen drei schwarze Felder hintereinander.",
+     "Zwei Zahlen wie „1 2“ heißen: erst ein Block mit 1, dann irgendwo ein Block mit 2.",
+     "Dazwischen ist mindestens ein weißes Feld.",
+     "Wenn du klug kombinierst, ist das Bild eindeutig."
+    ]
+   ],
+   "person": "lindqvist"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "raster",
+   "frage": "Löse das Nonogramm. Die Zahlen am Rand sagen, wie lang die schwarzen Blöcke in der Zeile oder Spalte sind. Zwischen zwei Blöcken ist mindestens ein weißes Feld.",
+   "n": 4,
+   "m": 4,
+   "ziel": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "zeilen": [
+    [
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "spalten": [
+    [
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "hilfe1": "Fange mit einer Zeile oder Spalte an, in der die Zahl groß ist. Manche Felder sind dort sicher schwarz.",
+   "hilfe2": "Wenn ein Feld sicher weiß ist, kannst du es in Ruhe leer lassen. Die Zahlen von Zeilen und Spalten helfen sich gegenseitig.",
+   "spur": false,
+   "rtyp": "Nonogramm"
+  },
+  {
+   "typ": "raster",
+   "frage": "Löse das Nonogramm. Die Zahlen am Rand sagen, wie lang die schwarzen Blöcke in der Zeile oder Spalte sind. Zwischen zwei Blöcken ist mindestens ein weißes Feld.",
+   "n": 5,
+   "m": 5,
+   "ziel": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "zeilen": [
+    [
+     1,
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4
+    ]
+   ],
+   "spalten": [
+    [
+     1,
+     1
+    ],
+    [
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "hilfe1": "Fange mit einer Zeile oder Spalte an, in der die Zahl groß ist. Manche Felder sind dort sicher schwarz.",
+   "hilfe2": "Wenn ein Feld sicher weiß ist, kannst du es in Ruhe leer lassen. Die Zahlen von Zeilen und Spalten helfen sich gegenseitig.",
+   "spur": false,
+   "rtyp": "Nonogramm"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Eine Zeile mit 5 Feldern hat den Hinweis „3“. Welches Feld (von links gezählt, 1 bis 5) ist ganz sicher schwarz?",
+   "richtig": 3,
+   "hilfe1": "Der Block mit 3 kann ganz links oder ganz rechts oder in der Mitte liegen. Welches Feld gehört immer dazu?",
+   "spur": false,
+   "rtyp": "Nonogramm"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Eine Zeile mit 5 Feldern hat den Hinweis „4“. Wie viele Felder sind schon ganz sicher schwarz, ohne dass man etwas anderes weiß?",
+   "richtig": 3,
+   "hilfe1": "Schiebe den Block ganz nach links und dann ganz nach rechts. Welche Felder sind in beiden Fällen schwarz?",
+   "hilfe2": "Probiere es auf Papier mit Kästchen aus.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Wenn man den Block ganz nach links und ganz nach rechts schiebt, bleiben 3 Felder immer schwarz. Diese Felder sind sicher."
+  }
+ ]
+}

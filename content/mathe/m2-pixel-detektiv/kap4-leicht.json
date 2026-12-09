@@ -1,0 +1,69 @@
+{
+ "kap": 4,
+ "stufe": "leicht",
+ "titel": "Platz sparen",
+ "auftrag": "Welche Beschreibung ist kürzer?",
+ "woerter": 38,
+ "material": [
+  {
+   "kopf": "Nachricht von Herrn Okoye",
+   "art": "brief",
+   "saetze": [
+    [
+     "Unser Fax ist langsam, weil die Nachricht so lang ist.",
+     "Ich will Platz sparen.",
+     "Der Zahlen-Code („4 weiß, 2 schwarz“) ist kürzer als jedes Feld einzeln zu nennen, aber nicht immer.",
+     "Hilf mir herauszufinden, wann er sich lohnt."
+    ]
+   ],
+   "person": "okoye"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Zahlen braucht man insgesamt, um diese 2 Zeilen mit dem Zahlen-Code („3 weiß, 2 schwarz …“) zu beschreiben?\n⬜⬜⬛⬜⬜⬜⬜⬛\n⬜⬛⬜⬛⬜⬛⬜⬜",
+   "richtig": 11,
+   "hilfe1": "Zähle bei jeder Zeile, wie oft die Farbe wechselt, und rechne plus 1.",
+   "hilfe2": "Jeder Block gleicher Farbe ist eine Zahl.",
+   "spur": false,
+   "rtyp": "Platz sparen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Zeile lässt sich mit dem Zahlen-Code am kürzesten beschreiben?",
+   "optionen": [
+    "⬛⬜⬛⬛⬛⬜⬛⬜",
+    "⬜⬛⬛⬜⬜⬛⬜⬜",
+    "⬜⬜⬜⬛⬛⬛⬛⬛",
+    "⬜⬛⬜⬛⬜⬜⬛⬜"
+   ],
+   "richtig": 2,
+   "hilfe1": "Welche Zeile hat die wenigsten Farbwechsel?",
+   "spur": false,
+   "rtyp": "Platz sparen"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Zeilen in die richtige Reihenfolge: Oben steht die Zeile, die der Zahlen-Code am kürzesten beschreibt, unten die längste.",
+   "items": [
+    "⬛⬛⬜⬜⬛⬛⬛⬛",
+    "⬛⬜⬛⬛⬜⬜⬜⬜",
+    "⬛⬜⬛⬜⬜⬛⬜⬛"
+   ],
+   "hilfe1": "Zähle bei jeder Zeile die Blöcke gleicher Farbe.",
+   "spur": false,
+   "rtyp": "Platz sparen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Eine Zeile mit 10 Feldern hat den Zahlen-Code mit den meisten möglichen Zahlen. Wie viele Zahlen sind das höchstens?",
+   "richtig": 10,
+   "hilfe1": "Wann ist der Code am längsten? Wenn jede Zahl nur ein Feld beschreibt.",
+   "hilfe2": "Weiß, schwarz, weiß, schwarz …",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Bei einem Streifen, der bei jedem Feld die Farbe wechselt, steht jedes Feld für eine eigene Zahl. Dann spart man keinen Platz."
+  }
+ ]
+}

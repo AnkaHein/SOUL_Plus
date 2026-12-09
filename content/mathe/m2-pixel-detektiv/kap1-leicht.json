@@ -1,0 +1,104 @@
+{
+ "kap": 1,
+ "stufe": "leicht",
+ "titel": "Malen nach Zahlen",
+ "auftrag": "Aus Zahlenreihen ein Bild malen.",
+ "woerter": 37,
+ "material": [
+  {
+   "kopf": "Nachricht von Dr. Lindqvist",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das Fax ist kaputt angekommen.",
+     "Statt des Bildes stehen da nur Zeilen wie „3 weiß, 2 schwarz“.",
+     "Das ist ein Zahlen-Code: Er sagt, wie viele Felder hintereinander dieselbe Farbe haben.",
+     "Male das Bild Zeile für Zeile nach."
+    ]
+   ],
+   "person": "lindqvist"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "raster",
+   "frage": "Male das Bild nach den Zahlen. Tippe auf ein Feld, um es schwarz zu machen. Tippe noch einmal, dann ist es wieder weiß.\nZeile 1: 2 weiß, 2 schwarz, 2 weiß\nZeile 2: 1 weiß, 4 schwarz, 1 weiß\nZeile 3: 6 schwarz\nZeile 4: 1 schwarz, 1 weiß, 2 schwarz, 1 weiß, 1 schwarz\nZeile 5: 6 schwarz\nZeile 6: 2 schwarz, 2 weiß, 2 schwarz",
+   "n": 6,
+   "m": 6,
+   "ziel": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "hilfe1": "Male Zeile für Zeile. Zähle die Felder jeder Farbe von links nach rechts.",
+   "hilfe2": "Eine Zeile hat immer 6 Felder. Prüfe, ob deine Zahlen zusammen 6 ergeben.",
+   "spur": false,
+   "rtyp": "Pixelbild"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele schwarze Felder hat diese Zeile?\nZeile 1: 1 weiß, 3 schwarz, 2 weiß, 2 schwarz",
+   "richtig": 5,
+   "hilfe1": "Zähle nur die Zahlen, bei denen „schwarz“ steht.",
+   "spur": false,
+   "rtyp": "Code lesen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welcher Code beschreibt diese Zeile?\n⬜⬛⬜⬜⬜⬛",
+   "optionen": [
+    "1 schwarz, 1 weiß, 1 schwarz, 1 weiß, 1 schwarz, 1 weiß",
+    "3 schwarz, 3 weiß",
+    "2 schwarz, 2 weiß, 2 schwarz",
+    "1 weiß, 1 schwarz, 3 weiß, 1 schwarz"
+   ],
+   "richtig": 3,
+   "hilfe1": "Zähle von links: Wie viele gleiche Felder stehen am Anfang?",
+   "spur": false,
+   "rtyp": "Code lesen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Eine Zeile hat 8 Felder. Ihr Code lautet: 3 weiß, 2 schwarz, ? weiß. Wie viele weiße Felder stehen am Ende?",
+   "richtig": 3,
+   "hilfe1": "Alle Zahlen des Codes ergeben zusammen die Zahl der Felder.",
+   "hilfe2": "3 + 2 + ? = 8.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Die Zahlen eines Zeilen-Codes ergeben immer zusammen die Länge der Zeile. Hier: 3 + 2 + 3 = 8."
+  }
+ ]
+}

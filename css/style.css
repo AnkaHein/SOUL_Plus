@@ -501,3 +501,18 @@ button.mm-dot{cursor:pointer}
 .pz-sd{width:min(100%,420px);outline:none}
 .pz-sd .sd-cell{cursor:pointer}
 .sdwrap .sd-nums{max-width:460px}
+
+/* ---------- Pixelfeld ---------- */
+.rwrap{display:flex;flex-direction:column;align-items:center;width:100%}
+.rgrid{display:grid;gap:2px;width:min(100%,440px);margin:8px auto;background:#1d2928;padding:2px;border-radius:8px;touch-action:manipulation}
+.rc{aspect-ratio:1;min-width:0;background:#fff;border:0;border-radius:3px;cursor:pointer;padding:0}
+.rc.on{background:#1d2928}
+.rc.fixed{cursor:default;background:#dfe6e5}
+.rc.fixed.on{background:#3b6b66}
+.rc.bad:not(.fixed){outline:3px solid #d94b3d;outline-offset:-3px}
+.rc.ax-r{border-right:5px solid #e0a000}
+.rc.ax-b{border-bottom:5px solid #e0a000}
+.rh{background:#e5f0fa;display:flex;font-weight:800;font-size:clamp(.65rem,2.6vw,.95rem);color:#1c2b3c;padding:2px 3px}
+.rh.col{flex-direction:column;align-items:center;justify-content:flex-end;line-height:1.1}
+.rh.row{align-items:center;justify-content:flex-end;white-space:pre;padding-right:6px}
+.rh.corner{background:transparent}

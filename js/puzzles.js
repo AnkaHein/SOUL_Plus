@@ -459,6 +459,44 @@ PZ.sudoku = function (p, ctx) {
     }
   };
 };
+/* ---------- Pixelfeld (Bilder malen, Nonogramm, Spiegeln) ---------- */
+PZ.raster = function (p, ctx) {
+  const n = p.n, m = p.m, g = (p.start || new Array(n * m).fill(0)).slice(), fix = p.fix || [];
+  let locked = false;
+  const hint = !!p.zeilen;
+  const grid = h('div', { class: 'rgrid' + (hint ? ' hint' : ''), role: 'grid', 'aria-label': 'Pixelfeld' });
+  grid.style.gridTemplateColumns = hint ? `auto repeat(${n},1fr)` : `repeat(${n},1fr)`;
+  if (hint) {
+    grid.append(h('div', { class: 'rh corner' }));
+    for (let j = 0; j < n; j++) grid.append(h('div', { class: 'rh col' }, p.spalten[j].map(x => h('span', null, String(x)))));
+  }
+  const cells = [];
+  for (let r = 0; r < m; r++) {
+    if (hint) grid.append(h('div', { class: 'rh row' }, p.zeilen[r].join('  ')));
+    for (let j = 0; j < n; j++) {
+      const i = r * n + j;
+      const cls = 'rc' + (fix[i] ? ' fixed' : '') + (p.achse === 'lr' && j === n / 2 - 1 ? ' ax-r' : '') + (p.achse === 'ud' && r === m / 2 - 1 ? ' ax-b' : '');
+      const b = h('button', { type: 'button', class: cls, 'aria-label': `Zeile ${r + 1}, Spalte ${j + 1}`, onclick: () => { if (locked || fix[i]) return; g[i] = g[i] ? 0 : 1; draw(); ctx.changed(); } });
+      cells.push(b); grid.append(b);
+    }
+  }
+  function draw(bad) {
+    cells.forEach((b, i) => { b.classList.toggle('on', !!g[i]); b.classList.toggle('bad', !!bad && bad.has(Math.floor(i / n))); b.setAttribute('aria-pressed', g[i] ? 'true' : 'false'); });
+  }
+  draw();
+  return {
+    el: h('div', { class: 'rwrap' }, h('p', { class: 'hinweis' }, p.achse ? 'Tippe auf ein leeres Feld, um es schwarz zu machen. Die grauen Felder sind schon fertig.' : 'Tippe auf ein Feld: schwarz. Noch einmal: wieder weiß.'), grid),
+    ready: () => true,
+    check: () => ({ ok: g.every((v, i) => v === p.ziel[i]) }),
+    reveal() { p.ziel.forEach((v, i) => g[i] = v); draw(); },
+    fill() { p.ziel.forEach((v, i) => g[i] = v); draw(); },
+    lock() { locked = true; cells.forEach(b => b.disabled = true); },
+    wrong() {
+      const bad = new Set(); for (let i = 0; i < g.length; i++) if (g[i] !== p.ziel[i]) bad.add(Math.floor(i / n));
+      draw(bad); grid.classList.add('shake'); setTimeout(() => { grid.classList.remove('shake'); draw(); }, 1500);
+    }
+  };
+};
 PZ.zahl = function (p, ctx) {
   let val = '', locked = false;
   const ok = (Array.isArray(p.richtig) ? p.richtig : [p.richtig]).map(x => String(x));

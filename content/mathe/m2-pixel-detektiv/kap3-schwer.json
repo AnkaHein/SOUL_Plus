@@ -1,0 +1,360 @@
+{
+ "kap": 3,
+ "stufe": "schwer",
+ "titel": "Nonogramm",
+ "auftrag": "Mit Hinweisen ein Bild entdecken.",
+ "woerter": 49,
+ "material": [
+  {
+   "kopf": "Nachricht von Dr. Lindqvist",
+   "art": "brief",
+   "saetze": [
+    [
+     "Manche Bilder kommen mit Hinweisen am Rand.",
+     "Eine Zahl wie „3“ heißt: Hier stehen drei schwarze Felder hintereinander.",
+     "Zwei Zahlen wie „1 2“ heißen: erst ein Block mit 1, dann irgendwo ein Block mit 2.",
+     "Dazwischen ist mindestens ein weißes Feld.",
+     "Wenn du klug kombinierst, ist das Bild eindeutig."
+    ]
+   ],
+   "person": "lindqvist"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "raster",
+   "frage": "Löse das Nonogramm. Die Zahlen am Rand sagen, wie lang die schwarzen Blöcke in der Zeile oder Spalte sind. Zwischen zwei Blöcken ist mindestens ein weißes Feld.",
+   "n": 6,
+   "m": 6,
+   "ziel": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "zeilen": [
+    [
+     5
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     4
+    ],
+    [
+     4
+    ],
+    [
+     1
+    ]
+   ],
+   "spalten": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "hilfe1": "Fange mit einer Zeile oder Spalte an, in der die Zahl groß ist. Manche Felder sind dort sicher schwarz.",
+   "hilfe2": "Wenn ein Feld sicher weiß ist, kannst du es in Ruhe leer lassen. Die Zahlen von Zeilen und Spalten helfen sich gegenseitig.",
+   "spur": false,
+   "rtyp": "Nonogramm"
+  },
+  {
+   "typ": "raster",
+   "frage": "Löse das Nonogramm. Die Zahlen am Rand sagen, wie lang die schwarzen Blöcke in der Zeile oder Spalte sind. Zwischen zwei Blöcken ist mindestens ein weißes Feld.",
+   "n": 6,
+   "m": 6,
+   "ziel": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "zeilen": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     4
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2
+    ]
+   ],
+   "spalten": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "hilfe1": "Fange mit einer Zeile oder Spalte an, in der die Zahl groß ist. Manche Felder sind dort sicher schwarz.",
+   "hilfe2": "Wenn ein Feld sicher weiß ist, kannst du es in Ruhe leer lassen. Die Zahlen von Zeilen und Spalten helfen sich gegenseitig.",
+   "spur": false,
+   "rtyp": "Nonogramm"
+  },
+  {
+   "typ": "raster",
+   "frage": "Löse das Nonogramm. Die Zahlen am Rand sagen, wie lang die schwarzen Blöcke in der Zeile oder Spalte sind. Zwischen zwei Blöcken ist mindestens ein weißes Feld.",
+   "n": 7,
+   "m": 7,
+   "ziel": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "zeilen": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     6
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "spalten": [
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "hilfe1": "Fange mit einer Zeile oder Spalte an, in der die Zahl groß ist. Manche Felder sind dort sicher schwarz.",
+   "hilfe2": "Wenn ein Feld sicher weiß ist, kannst du es in Ruhe leer lassen. Die Zahlen von Zeilen und Spalten helfen sich gegenseitig.",
+   "spur": false,
+   "rtyp": "Nonogramm"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Eine Zeile mit 7 Feldern hat den Hinweis „2 3“. Wie viele Felder sind ganz sicher schwarz?",
+   "richtig": 3,
+   "hilfe1": "Wie weit kann man die Blöcke nach links und nach rechts schieben, wenn dazwischen ein Feld frei bleiben muss?",
+   "spur": false,
+   "rtyp": "Nonogramm"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Eine Zeile mit 9 Feldern hat den Hinweis „3 4“ (zwei Blöcke, dazwischen mindestens ein weißes Feld). Wie viele Felder sind schon ganz sicher schwarz, ohne dass man etwas anderes weiß?",
+   "richtig": 5,
+   "hilfe1": "Schiebe den Block ganz nach links und dann ganz nach rechts. Welche Felder sind in beiden Fällen schwarz?",
+   "hilfe2": "Probiere es auf Papier mit Kästchen aus.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Wenn man den Block ganz nach links und ganz nach rechts schiebt, bleiben 5 Felder immer schwarz. Diese Felder sind sicher."
+  }
+ ]
+}

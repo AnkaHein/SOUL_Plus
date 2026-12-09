@@ -1,0 +1,101 @@
+{
+ "id": "m2-pixel-detektiv",
+ "kurz": "m2",
+ "fach": "mathe",
+ "sprache": "de",
+ "titel": "Pixel-Detektiv",
+ "untertitel": "Sechs Rätsel im Bildlabor „Blende“: Ein Fahndungsbild als Zahlenreihen",
+ "kachel": "assets/bausteine/m2.webp",
+ "labels": {
+  "kap": "Station",
+  "kaps": "Stationen",
+  "spur": "Entdecker-Aufgabe",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "KELLER",
+ "einleitung": "Willkommen im Bildlabor „Blende“! Ein Fax mit einem Fahndungsbild ist nur als Zahlenreihen angekommen. Du baust das Bild Stück für Stück wieder zusammen. Das fertige Bild verrät, wo die Beute versteckt ist. Jede Station gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "lindqvist": {
+   "name": "Dr. Lindqvist",
+   "rolle": "Leiterin des Bildlabors",
+   "img": "assets/figuren/lindqvist.webp"
+  },
+  "okoye": {
+   "name": "Herr Okoye",
+   "rolle": "Techniker",
+   "img": "assets/figuren/okoye.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Pixel",
+  "img": "assets/hilfe/pixel.webp",
+  "emoji": "🦎",
+  "jubel": [
+   "Pixel wechselt die Farbe vor Freude!",
+   "Gut gesehen, Detektiv!",
+   "Das Bild wird klarer!",
+   "Treffer, Pixel für Pixel!",
+   "Scharfes Auge!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Malen nach Zahlen",
+   "teaser": "Aus Zahlenreihen ein Bild malen.",
+   "begruessung": "Ich bin Pixel. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Das erste Bild ist gemalt!",
+   "buchstabe": "K",
+   "bild": "assets/kapitel/m2-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Binärbilder",
+   "teaser": "Nullen und Einsen als weiße und schwarze Felder.",
+   "begruessung": "Eine 0 ist weiß, eine 1 ist schwarz.",
+   "ende": "Die Nullen und Einsen sind entschlüsselt.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/m2-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Nonogramm",
+   "teaser": "Mit Hinweiszahlen am Rand Bilder entdecken.",
+   "begruessung": "Welche Felder sind schon ganz sicher?",
+   "ende": "Das Rätselbild ist aufgedeckt.",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/m2-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Platz sparen",
+   "teaser": "Welche Beschreibung ist kürzer?",
+   "begruessung": "Wiederholungen sparen Platz.",
+   "ende": "Das Fax wird jetzt viel kürzer.",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/m2-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Spiegeln und Muster",
+   "teaser": "Symmetrische Bilder ergänzen.",
+   "begruessung": "Schau, was auf der anderen Seite der Mittellinie liegt.",
+   "ende": "Alle Muster sind vollständig.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/m2-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Das Fahndungsfoto",
+   "teaser": "Alle Tricks auf einmal.",
+   "begruessung": "Jetzt kommt alles zusammen. Du schaffst das!",
+   "ende": "Du hast das Versteck gefunden!",
+   "buchstabe": "R",
+   "bild": "assets/kapitel/m2-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Pixel-Detektiv: gelöst!",
+  "text": "Du hast das Fahndungsbild zusammengesetzt. Die Beute liegt im KELLER. Dr. Lindqvist, Herr Okoye und Pixel danken dir!"
+ }
+}
