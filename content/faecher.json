@@ -14,7 +14,9 @@
   ]
  },
  "mathe": {
-  "bausteine": []
+  "bausteine": [
+   "m1-code-knacker"
+  ]
  },
  "bio": {
   "bausteine": []
