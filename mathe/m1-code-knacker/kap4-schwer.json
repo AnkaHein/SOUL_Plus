@@ -1,0 +1,82 @@
+{
+ "kap": 4,
+ "stufe": "schwer",
+ "titel": "Strichcode-Detektiv",
+ "auftrag": "Die letzte Ziffer verrät Tippfehler.",
+ "woerter": 41,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Bei langen Nummern mit 13 Ziffern beginnt man mit mal 1: 1, 3, 1, 3 … Alle Ergebnisse werden addiert.",
+     "Die Prüfziffer (13.",
+     "Ziffer) ergänzt die Summe bis zur nächsten Zahl der Zehnerreihe.",
+     "Diese Regel nutzen Bücher (ISBN) und viele Supermärkte."
+    ]
+   ],
+   "person": "falk"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Welche Prüfziffer gehört an das Ende dieser Nummer? 9 7 8 3 1 2 3 4 5 6 7 8",
+   "richtig": 7,
+   "anzeige": "9 7 8 3 1 2 3 4 5 6 7 8 ?",
+   "hilfe1": "Rechne die zwölf Ziffern abwechselnd mal 1 und mal 3.",
+   "hilfe2": "Die Summe ist 123.",
+   "spur": false,
+   "rtyp": "Prüfziffer berechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Prüfziffer gehört an das Ende dieser Nummer? 4 0 1 2 5 9 0 3 7 1 6 2",
+   "richtig": 6,
+   "anzeige": "4 0 1 2 5 9 0 3 7 1 6 2 ?",
+   "hilfe1": "Wieder abwechselnd mal 1 und mal 3.",
+   "spur": false,
+   "rtyp": "Prüfziffer berechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Auf einem Beleg ist eine Ziffer unleserlich. Die Nummer ist echt. Welche Ziffer fehlt?",
+   "richtig": 1,
+   "anzeige": "4 0 6 3 8 ? 5 0 7 2 9 1 0",
+   "hilfe1": "Rechne alles ohne die Lücke und überlege, was bis zur Zehnerreihe fehlt.",
+   "hilfe2": "Die Lücke steht an einer Stelle, an der mit 3 malgenommen wird.",
+   "spur": false,
+   "rtyp": "Fehlende Ziffer"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche dieser Nummern ist ein echter Strichcode?",
+   "optionen": [
+    "5 9 0 1 4 3 2 8 6 7 0 5 9",
+    "9 8 7 6 5 4 3 2 1 0 9 8 7",
+    "5 9 0 1 4 3 2 8 6 7 0 5 4"
+   ],
+   "richtig": 2,
+   "hilfe1": "Berechne bei jeder Nummer die Prüfziffer neu.",
+   "spur": false,
+   "rtyp": "Nummer prüfen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eine Kassiererin vertauscht zwei benachbarte Ziffern einer Nummer. Bei welchem Ziffernpaar merkt die Kasse es NICHT?",
+   "optionen": [
+    "0 und 9",
+    "1 und 7",
+    "2 und 4",
+    "3 und 8"
+   ],
+   "richtig": 3,
+   "hilfe1": "Rechne aus, wie sich die Summe verändert, wenn eine Ziffer mal 1 und die andere mal 3 genommen wird.",
+   "hilfe2": "Schau, ob der Unterschied der Summe in der Zehnerreihe liegt.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Bei der Vertauschung ändert sich die Summe um das Doppelte des Unterschieds. Bei 3 und 8 ist das 10, also bleibt die Prüfziffer gleich. Solche Fehler fallen nicht auf."
+  }
+ ]
+}

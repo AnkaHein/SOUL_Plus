@@ -1,0 +1,96 @@
+{
+ "id": "m1-code-knacker",
+ "kurz": "m1",
+ "fach": "mathe",
+ "sprache": "de",
+ "titel": "Code-Knacker",
+ "untertitel": "Sechs Geheimbotschaften aus der Funkzentrale „Nachtigall“",
+ "kachel": "assets/bausteine/m1.webp",
+ "labels": {
+  "kap": "Station",
+  "kaps": "Stationen",
+  "spur": "Entdecker-Aufgabe",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "SCHIFF",
+ "einleitung": "Willkommen in der Funkzentrale „Nachtigall“! Agent Null hat sechs verschlüsselte Botschaften geschickt. Nur wenn du jede knackst, erfährst du den geheimen Treffpunkt. Jede Station gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "falk": {
+   "name": "Frau Falk",
+   "rolle": "Leiterin der Funkzentrale",
+   "img": "assets/figuren/falk.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Chiffre",
+  "img": "assets/hilfe/chiffre.webp",
+  "emoji": "🦉",
+  "jubel": [
+   "Uhu! Gut gemacht!",
+   "Chiffre ist stolz auf dich!",
+   "Klasse geknackt, Funker!",
+   "Scharfer Blick!",
+   "Das war ein Treffer!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Die Cäsar-Scheibe",
+   "teaser": "Buchstaben verschieben und eine Botschaft lesen.",
+   "begruessung": "Uhu! Ich bin Chiffre. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Die erste Botschaft ist entschlüsselt!",
+   "buchstabe": "S",
+   "bild": "assets/kapitel/m1-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Morse-Zeichen",
+   "teaser": "Punkte und Striche im Funk.",
+   "begruessung": "Hör genau hin: kurz und lang.",
+   "ende": "Der Funkspruch ist angekommen.",
+   "buchstabe": "C",
+   "bild": "assets/kapitel/m1-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Lampen und Zahlen",
+   "teaser": "An und aus: Damit lassen sich Zahlen zeigen.",
+   "begruessung": "Jede Lampe hat ihren Wert.",
+   "ende": "Das Licht hat dir die Zahl verraten.",
+   "buchstabe": "H",
+   "bild": "assets/kapitel/m1-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Strichcode-Detektiv",
+   "teaser": "Wie eine Kasse Tippfehler bemerkt.",
+   "begruessung": "Die letzte Ziffer verrät mehr, als man denkt.",
+   "ende": "Kein Tippfehler entgeht dir mehr.",
+   "buchstabe": "I",
+   "bild": "assets/kapitel/m1-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Der Tresor",
+   "teaser": "Ein Zahlenschloss knacken, nur mit Nachdenken.",
+   "begruessung": "Streiche zuerst, was nicht passen kann.",
+   "ende": "Der Tresor springt auf!",
+   "buchstabe": "F",
+   "bild": "assets/kapitel/m1-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Die letzte Botschaft",
+   "teaser": "Alle Geheimschriften auf einmal.",
+   "begruessung": "Jetzt kommt alles zusammen. Du schaffst das!",
+   "ende": "Du hast den Treffpunkt gefunden!",
+   "buchstabe": "F",
+   "bild": "assets/kapitel/m1-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Code-Knacker: gelöst!",
+  "text": "Du hast alle Botschaften entschlüsselt. Agent Null wartet auf dem SCHIFF im Hafen. Die Funkzentrale „Nachtigall“ dankt dir!"
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "kap": 3,
+ "stufe": "schwer",
+ "titel": "The Old Map",
+ "auftrag": "Lies die Wegbeschreibung und finde das Haus mit der roten Tür.",
+ "woerter": 184,
+ "material": [
+  {
+   "kopf": "Morwenna’s note",
+   "art": "brief",
+   "saetze": [
+    [
+     "Hi Charlie!",
+     "Gran says you found Tom’s diary.",
+     "He wrote that he hid the lens under the red door, but there are two doors in the village that look red to me.",
+     "My grandfather gave me this old map before he died.",
+     "He never explained it, so I am not sure that I read it correctly.",
+     "Please read the directions slowly and tell me where to go.",
+     "Come early on Sunday, because Ellie wants to help us too, and Mr Crane must not see us!"
+    ],
+    [
+     "Morwenna"
+    ]
+   ],
+   "person": "Morwenna"
+  },
+  {
+   "kopf": "Directions",
+   "art": "zettel",
+   "saetze": [
+    [
+     "Start at the lighthouse, which stands on the highest rock.",
+     "Take the cliff path down to the café, but do not stop there, because the café is closed on Saturdays.",
+     "From the café, walk along Fish Street until you reach the harbour.",
+     "Do not go to the shop, as it lies on the other side of the village.",
+     "At the harbour, turn right and follow the quay.",
+     "The first building on your right is the boathouse.",
+     "It has a red door, which was painted by Tom Penrose himself.",
+     "The beach hut, which is much smaller, stands behind it."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "karte",
+   "frage": "Which building has the red door painted by Tom?",
+   "orte": [
+    {
+     "id": "leuchtturm",
+     "sym": "stein",
+     "x": 84,
+     "y": 14,
+     "label": "Lighthouse"
+    },
+    {
+     "id": "kirche",
+     "sym": "haus",
+     "x": 48,
+     "y": 12,
+     "label": "Church"
+    },
+    {
+     "id": "wald",
+     "sym": "baum",
+     "x": 16,
+     "y": 14,
+     "label": "Woods"
+    },
+    {
+     "id": "cafe",
+     "sym": "kiosk",
+     "x": 66,
+     "y": 34,
+     "label": "Café"
+    },
+    {
+     "id": "laden",
+     "sym": "haus",
+     "x": 30,
+     "y": 36,
+     "label": "Shop"
+    },
+    {
+     "id": "hafen",
+     "sym": "teich",
+     "x": 48,
+     "y": 56,
+     "label": "Harbour"
+    },
+    {
+     "id": "bootshaus",
+     "sym": "tor",
+     "x": 70,
+     "y": 58,
+     "label": "Boathouse"
+    },
+    {
+     "id": "huette",
+     "sym": "bank",
+     "x": 90,
+     "y": 52,
+     "label": "Beach hut"
+    }
+   ],
+   "wege": [
+    [
+     "leuchtturm",
+     "cafe"
+    ],
+    [
+     "cafe",
+     "hafen"
+    ],
+    [
+     "hafen",
+     "bootshaus"
+    ],
+    [
+     "bootshaus",
+     "huette"
+    ],
+    [
+     "cafe",
+     "kirche"
+    ],
+    [
+     "kirche",
+     "wald"
+    ],
+    [
+     "laden",
+     "hafen"
+    ],
+    [
+     "laden",
+     "kirche"
+    ]
+   ],
+   "richtig": "bootshaus",
+   "hilfe1": "Follow the way: lighthouse, café, harbour.",
+   "hilfe2": "Turn right at the harbour. Which building is first?",
+   "hl": [
+    13
+   ],
+   "spur": false,
+   "rtyp": "Karte nach Text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Why should you not stop at the café?",
+   "optionen": [
+    "It is on the other side of the village.",
+    "It is too far away.",
+    "It is closed on Saturdays."
+   ],
+   "richtig": 2,
+   "hilfe1": "Find the sentence with “café”.",
+   "hl": [
+    9
+   ],
+   "spur": false,
+   "rtyp": "Wer, was, wann"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The shop is on the other side of the village.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 0,
+   "hilfe1": "Find the sentence with “shop”.",
+   "hl": [
+    11
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The boathouse is bigger than the beach hut.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 0,
+   "hilfe1": "Look at the last sentence.",
+   "hilfe2": "The beach hut is “much smaller”.",
+   "hl": [
+    15
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Put the words in the right order.",
+   "items": [
+    "Tom Penrose",
+    "painted",
+    "the door",
+    "of the boathouse",
+    "himself"
+   ],
+   "art": "satz",
+   "hilfe1": "Who did it? Tom Penrose.",
+   "hilfe2": "The sentence is “Tom Penrose painted the door of the boathouse himself.”",
+   "spur": true,
+   "rtyp": "Wortstellung"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "kap": 3,
+ "stufe": "leicht",
+ "titel": "Lampen und Zahlen",
+ "auftrag": "Nur zwei Zustände: an oder aus. Damit kann man Zahlen zeigen.",
+ "woerter": 26,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Agent Null schickt Lichtsignale.",
+     "Jede Lampe hat einen Wert.",
+     "Leuchtet sie, zählt ihr Wert.",
+     "Zähle die Werte der leuchtenden Lampen zusammen, dann hast du die Zahl."
+    ]
+   ],
+   "person": "falk"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "schalter",
+   "frage": "Schalte die Lampen so, dass die Summe 5 ergibt.",
+   "werte": [
+    8,
+    4,
+    2,
+    1
+   ],
+   "ziel": 5,
+   "stil": "lampe",
+   "hilfe1": "Welche beiden Werte ergeben zusammen 5?",
+   "hilfe2": "4 und 1.",
+   "spur": false,
+   "rtyp": "Lampen schalten"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl zeigen die Lampen?",
+   "richtig": 11,
+   "lampen": {
+    "werte": [
+     8,
+     4,
+     2,
+     1
+    ],
+    "an": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "stil": "lampe"
+   },
+   "hilfe1": "Addiere nur die Werte der leuchtenden Lampen.",
+   "hilfe2": "8 + 2 + 1.",
+   "spur": false,
+   "rtyp": "Zahl ablesen"
+  },
+  {
+   "typ": "schalter",
+   "frage": "Schalte die Lampen so, dass die Summe 13 ergibt.",
+   "werte": [
+    16,
+    8,
+    4,
+    2,
+    1
+   ],
+   "ziel": 13,
+   "stil": "lampe",
+   "hilfe1": "Die 16 ist zu groß. Beginne mit der 8.",
+   "hilfe2": "8 + 4 + 1.",
+   "spur": false,
+   "rtyp": "Lampen schalten"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Die Lampen haben von rechts nach links die Werte 1, 2, 4, 8, 16. Welchen Wert hat die nächste Lampe links neben der 16?",
+   "richtig": 32,
+   "hilfe1": "Schau, wie sich die Werte von Lampe zu Lampe verändern.",
+   "hilfe2": "Immer das Doppelte.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Von Lampe zu Lampe verdoppelt sich der Wert: 1, 2, 4, 8, 16, 32 …"
+  }
+ ]
+}

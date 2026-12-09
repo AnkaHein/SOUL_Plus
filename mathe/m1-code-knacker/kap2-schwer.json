@@ -1,0 +1,102 @@
+{
+ "kap": 2,
+ "stufe": "schwer",
+ "titel": "Morse-Zeichen",
+ "auftrag": "Ein Funkspruch kommt an. Er besteht nur aus Punkten und Strichen.",
+ "woerter": 97,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Ein Funkspruch von Agent Null besteht nur aus kurzen und langen Tönen.",
+     "Das sind Punkte und Striche.",
+     "Zwischen den Buchstaben ist eine kleine Pause, sie steht als Leerzeichen.",
+     "Ein Schrägstrich trennt zwei Wörter.",
+     "Wenn ein Funker eine Pause vergisst, wird der Spruch schwer zu lesen."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Die Morse-Tafel",
+   "art": "code",
+   "saetze": [
+    [
+     "A ·–   B –···   C –·–·   D –··"
+    ],
+    [
+     "E ·   F ··–·   G ––·   H ····"
+    ],
+    [
+     "I ··   J ·–––   K –·–   L ·–··"
+    ],
+    [
+     "M ––   N –·   O –––   P ·––·"
+    ],
+    [
+     "Q ––·–   R ·–·   S ···   T –"
+    ],
+    [
+     "U ··–   V ···–   W ·––   X –··–"
+    ],
+    [
+     "Y –·––   Z ––··"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "wort",
+   "frage": "Entschlüssele das Wort, das Agent Null als Nächstes funkt.",
+   "richtig": "ANKER",
+   "anzeige": "·– –· –·– · ·–·",
+   "hilfe1": "Gehe Gruppe für Gruppe durch.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Zeichen (Punkte und Striche) hat das Wort ANKER insgesamt?",
+   "richtig": 11,
+   "hilfe1": "Zähle die Zeichen jedes Buchstabens und addiere.",
+   "hilfe2": "A hat 2, N hat 2, K hat 3, E hat 1, R hat 3.",
+   "spur": false,
+   "rtyp": "Zählen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein Funker sendet ·–· ohne Pausen. Das kann R sein, aber auch A und E zusammen. Warum braucht man beim Funken Pausen zwischen den Buchstaben?",
+   "optionen": [
+    "Damit der Funker sich ausruhen kann.",
+    "Damit man erkennt, wo ein Buchstabe aufhört.",
+    "Damit der Ton schöner klingt."
+   ],
+   "richtig": 1,
+   "hilfe1": "Schau dir an, was aus ·–· werden kann.",
+   "spur": false,
+   "rtyp": "Pausen"
+  },
+  {
+   "typ": "wort",
+   "frage": "Entschlüssele das Wort.",
+   "richtig": "FALLE",
+   "anzeige": "··–· ·– ·–·· ·–·· ·",
+   "hilfe1": "Achte auf lange Gruppen. L hat vier Zeichen.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele verschiedene Codes aus Punkten und Strichen gibt es mit einem, mit zwei, mit drei und mit vier Zeichen zusammen? Das Alphabet hat 26 Buchstaben. Reicht das?",
+   "richtig": 30,
+   "hilfe1": "Mit einem Zeichen gibt es 2 Codes, mit zwei Zeichen 4. Rechne weiter und addiere alles.",
+   "hilfe2": "2 + 4 + 8 + 16.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "30 Codes reichen für 26 Buchstaben. Darum sind die Morse-Zeichen höchstens vier lang."
+  }
+ ]
+}

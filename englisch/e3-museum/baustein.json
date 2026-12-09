@@ -1,0 +1,93 @@
+{
+ "id": "e3-museum",
+ "kurz": "e3",
+ "fach": "englisch",
+ "sprache": "en",
+ "titel": "Museum After Midnight",
+ "untertitel": "Ein Museumskrimi in sechs Kapiteln",
+ "kachel": "assets/bausteine/e3.webp",
+ "einleitung": "Du bist Junior Night Guard im Stadtmuseum. Nachts verschwinden Ausstellungsstücke: eine römische Münze, eine Dino-Kralle und eine Vase. Lies Handbuch, Infotafeln, Protokoll und E-Mails genau und finde heraus, wer dahintersteckt.",
+ "figuren": {
+  "patel": {
+   "name": "Ms Patel",
+   "rolle": "Kuratorin",
+   "img": "assets/figuren/patel.webp"
+  },
+  "okafor": {
+   "name": "Mr Okafor",
+   "rolle": "Nachtwächter",
+   "img": "assets/figuren/okafor.webp"
+  },
+  "lane": {
+   "name": "Victor Lane",
+   "rolle": "Ausstellungsgestalter",
+   "img": "assets/figuren/lane.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Whiskers",
+  "img": "assets/hilfe/whiskers.webp",
+  "emoji": "🐈",
+  "jubel": [
+   "Purr! Well done!",
+   "Whiskers is proud of you!",
+   "Sharp eyes, night guard!",
+   "Meow! Great clue!",
+   "You are a real detective!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Night Guard Handbook",
+   "teaser": "Das Handbuch erklärt deine erste Nachtschicht.",
+   "begruessung": "Welcome, night guard. I am Whiskers. Tap me if you need help.",
+   "ende": "Your first night begins!",
+   "bild": "assets/kapitel/e3-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Info Labels",
+   "teaser": "Echte Infotafeln und eine verdächtige Tafel.",
+   "begruessung": "Labels tell stories. Look at the small details.",
+   "ende": "One label is different. Why?",
+   "bild": "assets/kapitel/e3-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "The Security Log",
+   "teaser": "Wer war wann wo? Das Protokoll weiß es.",
+   "begruessung": "Times do not lie. Read them carefully.",
+   "ende": "Somebody was in two places at once.",
+   "bild": "assets/kapitel/e3-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Visitor Emails",
+   "teaser": "E-Mails von Besuchern und ein seltsamer Wunsch.",
+   "begruessung": "Emails can say more than they seem to.",
+   "ende": "Somebody knows too much about the vase.",
+   "bild": "assets/kapitel/e3-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "The Audio Guide",
+   "teaser": "Ein Audioguide führt dich durch die Säle.",
+   "begruessung": "Follow the voice through the halls.",
+   "ende": "The fakes are hidden in Hall 3.",
+   "bild": "assets/kapitel/e3-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "The Fake Exhibit",
+   "teaser": "Der Abschlussbericht klärt alles auf.",
+   "begruessung": "The last puzzle. Read the final report.",
+   "ende": "The originals are safe!",
+   "bild": "assets/kapitel/e3-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Museum After Midnight: gelöst!",
+  "text": "Victor Lane hat die Originale gegen Fälschungen getauscht. Dank dir sind Münze, Kralle und Vase wieder im Museum."
+ }
+}

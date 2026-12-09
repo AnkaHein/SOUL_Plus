@@ -1,0 +1,87 @@
+{
+ "kap": 1,
+ "stufe": "schwer",
+ "titel": "Die Cäsar-Scheibe",
+ "auftrag": "Agent Null schreibt in Geheimschrift. Finde den Trick.",
+ "woerter": 77,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Agent Null hat sich gemeldet.",
+     "Er schreibt in Geheimschrift: Jeder Buchstabe wird um immer dieselbe Zahl im Alphabet weitergeschoben.",
+     "Bei Verschiebung 3 wird aus A ein D, aus B ein E und aus C ein F.",
+     "Auf der Cäsar-Scheibe kannst du das einstellen.",
+     "Null ist vorsichtig und verschlüsselt manchmal zweimal hintereinander."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Das Alphabet",
+   "art": "code",
+   "saetze": [
+    [
+     "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "drehscheibe",
+   "frage": "Agent Null hat aus S ein D gemacht. Stelle die Scheibe auf diese Verschiebung.",
+   "ziel": 11,
+   "hilfe1": "Von S geht es weiter über Z hinaus zu A und bis D.",
+   "hilfe2": "Zähle: T, U, V, W, X, Y, Z, A, B, C, D.",
+   "spur": false,
+   "rtyp": "Scheibe einstellen"
+  },
+  {
+   "typ": "wort",
+   "frage": "Das Wort MOND wurde mit Verschiebung 17 verschlüsselt: DFEU. Wie lautet das Wort in Klarschrift?",
+   "richtig": "MOND",
+   "anzeige": "DFEU",
+   "hilfe1": "Zurück um 17 ist dasselbe wie weiter um 26 − 17.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Agent Null verschlüsselt erst mit Verschiebung 15 und danach noch einmal mit Verschiebung 17. Welche einzige Verschiebung macht dasselbe?",
+   "richtig": 6,
+   "hilfe1": "Zähle 15 und 17 zusammen. Wenn du über 26 kommst, ziehst du 26 ab.",
+   "spur": false,
+   "rtyp": "Zwei Verschiebungen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Du verschlüsselst ein Wort mit Verschiebung 13 und verschlüsselst das Ergebnis noch einmal mit Verschiebung 13. Was kommt heraus?",
+   "optionen": [
+    "Das Wort aus dem Anfang",
+    "Lauter A",
+    "Das Wort rückwärts gelesen"
+   ],
+   "richtig": 0,
+   "hilfe1": "13 und 13 ergeben zusammen eine bestimmte Zahl. Was passiert bei dieser Verschiebung?",
+   "spur": false,
+   "rtyp": "Zwei Verschiebungen",
+   "erklaerung": "Zusammen sind es 26 Schritte. Das ist einmal rundherum, also steht jeder Buchstabe wieder an seinem Platz."
+  },
+  {
+   "typ": "zahl",
+   "frage": "Erst Verschiebung 14, dann Verschiebung 12. Welche einzige Verschiebung ersetzt beide? Was bedeutet das für die Botschaft?",
+   "richtig": [
+    0,
+    26
+   ],
+   "hilfe1": "Zähle 14 und 12 zusammen.",
+   "hilfe2": "Die Summe ist 26. Das ist einmal ganz rundherum.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Bei 26 steht jeder Buchstabe wieder an seinem Platz. Die Verschiebung 26 ist dasselbe wie Verschiebung 0."
+  }
+ ]
+}

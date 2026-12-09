@@ -1,0 +1,124 @@
+{
+ "kap": 3,
+ "stufe": "schwer",
+ "titel": "Lampen und Zahlen",
+ "auftrag": "Nur zwei Zustände: an oder aus. Damit kann man Zahlen zeigen.",
+ "woerter": 53,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Agent Null schickt längere Lampenreihen.",
+     "Die Werte verdoppeln sich von rechts nach links: 1, 2, 4, 8, 16, 32, 64, 128.",
+     "Die Buchstaben-Nummern sind A=1 bis Z=26."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Die Buchstaben-Nummern",
+   "art": "code",
+   "saetze": [
+    [
+     "A=1  B=2  C=3  D=4  E=5  F=6  G=7"
+    ],
+    [
+     "H=8  I=9  J=10 K=11 L=12 M=13 N=14"
+    ],
+    [
+     "O=15 P=16 Q=17 R=18 S=19 T=20 U=21"
+    ],
+    [
+     "V=22 W=23 X=24 Y=25 Z=26"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "schalter",
+   "frage": "Schalte die Lampen so, dass die Summe 100 ergibt.",
+   "werte": [
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+   ],
+   "ziel": 100,
+   "stil": "lampe",
+   "hilfe1": "Beginne mit 64. Wie viel fehlt dann noch?",
+   "hilfe2": "100 = 64 + 32 + 4.",
+   "spur": false,
+   "rtyp": "Lampen schalten"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl zeigen die acht Lampen?",
+   "richtig": 201,
+   "lampen": {
+    "werte": [
+     128,
+     64,
+     32,
+     16,
+     8,
+     4,
+     2,
+     1
+    ],
+    "an": [
+     true,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true
+    ],
+    "stil": "lampe"
+   },
+   "hilfe1": "Addiere die Werte der leuchtenden Lampen. Die Reihe beginnt links mit 128.",
+   "hilfe2": "128 + 64 + 8 + 1.",
+   "spur": false,
+   "rtyp": "Zahl ablesen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Bei einer Lampenreihe leuchtet die Lampe ganz rechts (Wert 1). Alle anderen Lampen haben gerade Werte. Was gilt für die gezeigte Zahl?",
+   "optionen": [
+    "Sie ist ungerade.",
+    "Sie ist durch 4 teilbar.",
+    "Sie ist gerade."
+   ],
+   "richtig": 0,
+   "hilfe1": "Was ist eine gerade Zahl plus 1?",
+   "spur": false,
+   "rtyp": "Zahl untersuchen"
+  },
+  {
+   "typ": "wort",
+   "frage": "Agent Null schickt eine Botschaft in Lampenschrift (fünf Lampen, 16 8 4 2 1). Lies jede Gruppe als Zahl und suche den Buchstaben mit dieser Nummer.",
+   "richtig": "KISTE",
+   "anzeige": "01011\n01001\n10011\n10100\n00101",
+   "hilfe1": "Die erste Gruppe ist 8 + 2 + 1 = 11.",
+   "spur": false,
+   "rtyp": "Botschaft lesen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Alle sieben Lampen mit den Werten 64, 32, 16, 8, 4, 2 und 1 leuchten. Welche Zahl entsteht? Was fällt dir zur nächsten Lampe mit dem Wert 128 auf?",
+   "richtig": 127,
+   "hilfe1": "Addiere alle sieben Werte.",
+   "hilfe2": "Die Summe ist genau eine weniger als der Wert der nächsten Lampe.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Alle Lampen zusammen ergeben immer eins weniger als die nächste Lampe: 64 + … + 1 = 127 und die nächste Lampe ist 128."
+  }
+ ]
+}

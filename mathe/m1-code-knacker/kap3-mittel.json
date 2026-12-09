@@ -1,0 +1,136 @@
+{
+ "kap": 3,
+ "stufe": "mittel",
+ "titel": "Lampen und Zahlen",
+ "auftrag": "Nur zwei Zustände: an oder aus. Damit kann man Zahlen zeigen.",
+ "woerter": 57,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Agent Null schickt Lampen.",
+     "Die Werte verdoppeln sich von rechts nach links.",
+     "Auf Papier steht eine Lampe als 1 (an) oder 0 (aus).",
+     "Wer die Buchstaben-Nummern braucht: A=1, B=2, C=3 …"
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Die Buchstaben-Nummern",
+   "art": "code",
+   "saetze": [
+    [
+     "A=1  B=2  C=3  D=4  E=5  F=6  G=7"
+    ],
+    [
+     "H=8  I=9  J=10 K=11 L=12 M=13 N=14"
+    ],
+    [
+     "O=15 P=16 Q=17 R=18 S=19 T=20 U=21"
+    ],
+    [
+     "V=22 W=23 X=24 Y=25 Z=26"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Welche Zahl zeigen die Lampen?",
+   "richtig": 21,
+   "lampen": {
+    "werte": [
+     16,
+     8,
+     4,
+     2,
+     1
+    ],
+    "an": [
+     true,
+     false,
+     true,
+     false,
+     true
+    ],
+    "stil": "lampe"
+   },
+   "hilfe1": "Addiere die Werte der leuchtenden Lampen.",
+   "hilfe2": "16 + 4 + 1.",
+   "spur": false,
+   "rtyp": "Zahl ablesen"
+  },
+  {
+   "typ": "schalter",
+   "frage": "Schalte die Lampen so, dass die Summe 37 ergibt.",
+   "werte": [
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+   ],
+   "ziel": 37,
+   "stil": "lampe",
+   "hilfe1": "Beginne mit dem größten Wert, der noch hineinpasst.",
+   "hilfe2": "37 = 32 + 5.",
+   "spur": false,
+   "rtyp": "Lampen schalten"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Strichcode-Ausschnitt: Schwarz bedeutet an, Weiß aus. Welche Zahl zeigt er?",
+   "richtig": 105,
+   "lampen": {
+    "werte": [
+     64,
+     32,
+     16,
+     8,
+     4,
+     2,
+     1
+    ],
+    "an": [
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true
+    ],
+    "stil": "balken"
+   },
+   "hilfe1": "Addiere die Werte unter den schwarzen Balken.",
+   "hilfe2": "64 + 32 + 8 + 1.",
+   "spur": false,
+   "rtyp": "Strichcode lesen"
+  },
+  {
+   "typ": "wort",
+   "frage": "Agent Null schickt eine Botschaft aus Zahlen in Lampenschrift (1 = an, 0 = aus, fünf Lampen mit den Werten 16, 8, 4, 2, 1). Lies jede Gruppe als Zahl und suche den Buchstaben mit dieser Nummer.",
+   "richtig": "HAFEN",
+   "anzeige": "01000\n00001\n00110\n00101\n01110",
+   "hilfe1": "Die erste Gruppe 01000 bedeutet nur die 8 leuchtet. Das ist der achte Buchstabe.",
+   "hilfe2": "Die fünf Zahlen sind 8, 1, 6, 5 und 14.",
+   "spur": false,
+   "rtyp": "Botschaft lesen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Mit fünf Lampen kann man 32 Zahlen zeigen (von 0 bis 31). Wie viele Zahlen kann man mit sechs Lampen zeigen?",
+   "richtig": 64,
+   "hilfe1": "Eine Lampe mehr: Was passiert mit der Zahl der Möglichkeiten?",
+   "hilfe2": "Die Möglichkeiten verdoppeln sich.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Jede Lampe mehr verdoppelt die Möglichkeiten. Das kennst du schon vom Morse-Alphabet."
+  }
+ ]
+}

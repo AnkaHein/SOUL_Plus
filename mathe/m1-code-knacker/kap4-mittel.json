@@ -1,0 +1,95 @@
+{
+ "kap": 4,
+ "stufe": "mittel",
+ "titel": "Strichcode-Detektiv",
+ "auftrag": "Die letzte Ziffer verrät Tippfehler.",
+ "woerter": 66,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Echte Strichcodes rechnen genauer.",
+     "Die Ziffern werden abwechselnd mit 3 und mit 1 malgenommen (3, 1, 3, 1 …).",
+     "Alle Ergebnisse werden addiert.",
+     "Die Prüfziffer ergänzt die Summe bis zur nächsten Zahl der Zehnerreihe."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Beispiel",
+   "art": "zettel",
+   "saetze": [
+    [
+     "Nummer 2 5 6.",
+     "Rechnung: 2 · 3 + 5 · 1 + 6 · 3 = 6 + 5 + 18 = 29."
+    ],
+    [
+     "Bis 30 fehlt 1.",
+     "Die Prüfziffer ist 1."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Welche Prüfziffer gehört an das Ende der Nummer 7 3 5 3 4 0 2? (Die Ziffern werden mit 3, 1, 3, 1, 3, 1, 3 malgenommen.)",
+   "richtig": 0,
+   "anzeige": "7 3 5 3 4 0 2 ?",
+   "hilfe1": "Rechne sieben Mal ein Produkt und addiere alles.",
+   "hilfe2": "Die Summe ist 60.",
+   "spur": false,
+   "rtyp": "Prüfziffer berechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Welche Prüfziffer gehört an das Ende der Nummer 4 0 0 6 9 3 8?",
+   "richtig": 8,
+   "anzeige": "4 0 0 6 9 3 8 ?",
+   "hilfe1": "Rechne 4·3, 0·1, 0·3, 6·1 und so weiter.",
+   "spur": false,
+   "rtyp": "Prüfziffer berechnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche dieser Nummern ist ein echter Strichcode? (Die letzte Ziffer ist die Prüfziffer.)",
+   "optionen": [
+    "9 6 1 2 3 5 0 8",
+    "9 6 1 2 3 5 0 1",
+    "9 6 2 1 3 5 0 8"
+   ],
+   "richtig": 0,
+   "hilfe1": "Rechne bei jeder Nummer die ersten sieben Ziffern mit 3, 1, 3, 1, 3, 1, 3 aus.",
+   "hilfe2": "Vergleiche die Prüfziffer, die du bekommst, mit der letzten Ziffer.",
+   "spur": false,
+   "rtyp": "Nummer prüfen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Auf einem Zettel ist eine Ziffer unleserlich: 8 2 ? 4 6 0 9 2. Die Nummer ist echt. Welche Ziffer fehlt?",
+   "richtig": 1,
+   "anzeige": "8 2 ? 4 6 0 9 2",
+   "hilfe1": "Rechne alles mit der Lücke aus. Welche Zahl muss in der Lücke stehen, damit die Summe zur Zehnerreihe gehört?",
+   "hilfe2": "Die Lücke wird mit 3 malgenommen.",
+   "spur": false,
+   "rtyp": "Fehlende Ziffer"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eine Kassiererin tippt bei einer Nummer eine einzige Ziffer falsch. Merkt die Kasse das immer?",
+   "optionen": [
+    "Nur wenn die letzte Ziffer falsch ist.",
+    "Ja, die Prüfsumme stimmt dann nicht mehr.",
+    "Nein, nie."
+   ],
+   "richtig": 1,
+   "hilfe1": "Was passiert mit der Summe, wenn sich eine Ziffer ändert? Denke an das Malnehmen mit 3 oder 1.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Ein einzelner Fehler verändert die Summe. Weil mit 3 oder 1 malgenommen wird, kommt er nie wieder in die Zehnerreihe."
+  }
+ ]
+}

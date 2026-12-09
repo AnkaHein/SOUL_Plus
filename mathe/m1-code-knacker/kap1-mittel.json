@@ -1,0 +1,81 @@
+{
+ "kap": 1,
+ "stufe": "mittel",
+ "titel": "Die Cäsar-Scheibe",
+ "auftrag": "Agent Null schreibt in Geheimschrift. Finde den Trick.",
+ "woerter": 83,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Agent Null hat sich gemeldet.",
+     "Er schreibt in Geheimschrift: Jeder Buchstabe wird um immer dieselbe Zahl im Alphabet weitergeschoben.",
+     "Bei Verschiebung 3 wird aus A ein D, aus B ein E und aus C ein F.",
+     "Auf der Cäsar-Scheibe kannst du das einstellen.",
+     "Wenn du die Zahl nicht kennst, musst du sie aus einem bekannten Wort erraten."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Das Alphabet",
+   "art": "code",
+   "saetze": [
+    [
+     "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "drehscheibe",
+   "frage": "Das Wort FUNK wurde zu IXQN verschlüsselt. Stelle die Scheibe so ein, dass aus F das I wird.",
+   "ziel": 3,
+   "hilfe1": "Vergleiche den ersten Buchstaben: F und I.",
+   "hilfe2": "Von F bis I sind es drei Schritte.",
+   "spur": false,
+   "rtyp": "Scheibe einstellen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Aus BERLIN wird FIVPMR. Um welche Zahl wurde verschoben?",
+   "richtig": 4,
+   "hilfe1": "Es reicht ein Buchstabenpaar: B wird zu F.",
+   "hilfe2": "Zähle von B bis F.",
+   "spur": false,
+   "rtyp": "Verschiebung finden"
+  },
+  {
+   "typ": "wort",
+   "frage": "Verschiebung 7: Verschlüssele das Wort KAI.",
+   "richtig": "RHP",
+   "hilfe1": "Gehe für jeden Buchstaben 7 Schritte nach rechts.",
+   "hilfe2": "K, L, M, N, O, P, Q, R: K wird R.",
+   "spur": false,
+   "rtyp": "Verschlüsseln"
+  },
+  {
+   "typ": "wort",
+   "frage": "Agent Null beginnt jede Botschaft mit AGENT. Heute lautet der Anfang JPNWC. Das zweite Wort der Botschaft lautet KJBRB. Wie heißt es in Klarschrift?",
+   "richtig": "BASIS",
+   "anzeige": "JPNWC  KJBRB",
+   "hilfe1": "Vergleiche zuerst A mit dem ersten Buchstaben des Anfangs. Dann weißt du die Verschiebung.",
+   "hilfe2": "Es ist Verschiebung 9. Gehe 9 Schritte zurück.",
+   "spur": false,
+   "rtyp": "Verschiebung erraten"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Wort wurde mit Verschiebung 20 verschlüsselt. Du willst zum Klartext zurück, drehst aber nur weiter nach rechts (nicht zurück). Um wie viele Schritte musst du weiterdrehen? (Das Alphabet hat 26 Buchstaben.)",
+   "richtig": 6,
+   "hilfe1": "Du musst bis zum Ende des Alphabet-Kreises: 20 und noch ein Stück ergeben 26.",
+   "hilfe2": "26 minus 20.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Zurückdrehen um 20 ist dasselbe wie weiter drehen um 6, denn 20 und 6 ergeben zusammen 26 und das ist einmal rundherum."
+  }
+ ]
+}

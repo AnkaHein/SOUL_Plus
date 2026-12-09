@@ -1,0 +1,126 @@
+{
+ "kap": 1,
+ "stufe": "schwer",
+ "titel": "Night Guard Handbook",
+ "auftrag": "Lies das Handbuch für Nachtwächter.",
+ "woerter": 149,
+ "material": [
+  {
+   "kopf": "Night Guard Handbook",
+   "art": "buch",
+   "saetze": [
+    [
+     "Welcome to the City Museum!",
+     "As a junior night guard, you work from 8 pm to 6 am, when the building is closed to visitors.",
+     "Every hour, you walk through the three halls with your torch and check every object.",
+     "Never touch anything, and always write what you see in the log book, even if it seems unimportant."
+    ],
+    [
+     "Hall 1 shows the Roman coin, Hall 2 the dinosaur claw and Hall 3 the blue vase.",
+     "They are the most valuable objects in the whole collection, which is why they are protected by an alarm system."
+    ],
+    [
+     "Whiskers, the museum cat, lives here too.",
+     "Please do not feed her, because she is already quite round.",
+     "If you see anything strange, call Ms Patel immediately.",
+     "Only she and Mr Okafor, the senior night guard, know the alarm code.",
+     "If somebody asks you for it, you must not tell him, whoever he is."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Why are the three objects protected by an alarm?",
+   "optionen": [
+    "They are the most valuable objects.",
+    "They are in the same hall.",
+    "They are the oldest objects."
+   ],
+   "richtig": 0,
+   "hilfe1": "Read the second paragraph.",
+   "hl": [
+    5
+   ],
+   "spur": false,
+   "rtyp": "Schnellsuche"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “Mr Okafor is the senior night guard.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 0,
+   "hilfe1": "Find “Mr Okafor”.",
+   "hl": [
+    9
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “Ms Patel has a cat called Whiskers.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 2,
+   "hilfe1": "Who does Whiskers belong to?",
+   "hilfe2": "The text says only that she lives in the museum.",
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "markieren",
+   "frage": "Which sentences warn you about the alarm code?",
+   "richtig": [
+    9,
+    10
+   ],
+   "hilfe1": "Look at the last paragraph.",
+   "spur": false,
+   "rtyp": "Beweis markieren"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Fill the gaps.",
+   "text": "You ___ from 8 pm to 6 am. If you see anything strange, ___ Ms Patel. Never ___ the objects.",
+   "luecken": [
+    {
+     "optionen": [
+      "works",
+      "work",
+      "worked"
+     ],
+     "richtig": 1
+    },
+    {
+     "optionen": [
+      "call",
+      "calls",
+      "called"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "touches",
+      "touching",
+      "touch"
+     ],
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "The handbook tells you the rules.",
+   "hilfe2": "Which form do instructions use?",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}

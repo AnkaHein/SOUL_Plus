@@ -1,0 +1,86 @@
+{
+ "kap": 2,
+ "stufe": "leicht",
+ "titel": "Morse-Zeichen",
+ "auftrag": "Ein Funkspruch kommt an. Er besteht nur aus Punkten und Strichen.",
+ "woerter": 53,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Ein Funkspruch von Agent Null besteht nur aus kurzen und langen Tönen.",
+     "Das sind Punkte und Striche.",
+     "Zwischen den Buchstaben ist eine kleine Pause, sie steht als Leerzeichen.",
+     "Ein Schrägstrich trennt zwei Wörter."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Die Morse-Tafel",
+   "art": "code",
+   "saetze": [
+    [
+     "A ·–   C –·–·   E ·   H ····"
+    ],
+    [
+     "I ··   M ––   N –·   O –––"
+    ],
+    [
+     "S ···   T –"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "wort",
+   "frage": "Du hörst: ··· ––– ···. Welches Wort ist das?",
+   "richtig": "SOS",
+   "anzeige": "··· ––– ···",
+   "hilfe1": "Schau in der Tafel nach: Drei Punkte, drei Striche, drei Punkte.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "wort",
+   "frage": "Entschlüssele den Funkspruch.",
+   "richtig": "NACHT",
+   "anzeige": "–· ·– –·–· ···· –",
+   "hilfe1": "Gehe Zeichen für Zeichen durch. Jede Gruppe ist ein Buchstabe.",
+   "hilfe2": "Der erste Buchstabe ist N: Strich, Punkt.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie funkt man das Wort TEE?",
+   "optionen": [
+    "··· ––– ···",
+    "–– ·– –·",
+    "– · ·"
+   ],
+   "richtig": 2,
+   "hilfe1": "T und E stehen oben in der Tafel.",
+   "hilfe2": "T ist ein einzelner Strich, E ein einzelner Punkt.",
+   "spur": false,
+   "rtyp": "Verschlüsseln"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum haben die Buchstaben E und T nur ein einziges Zeichen?",
+   "optionen": [
+    "Sie kommen in Wörtern sehr oft vor, so geht das Funken schneller.",
+    "Sie stehen im Alphabet ganz vorn.",
+    "Man darf sie nicht benutzen."
+   ],
+   "richtig": 0,
+   "hilfe1": "Überlege: Welche Buchstaben nutzt man in Texten am häufigsten?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Häufige Buchstaben bekommen kurze Zeichen, so spart man beim Funken Zeit."
+  }
+ ]
+}

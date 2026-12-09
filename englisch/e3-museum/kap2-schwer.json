@@ -1,0 +1,158 @@
+{
+ "kap": 2,
+ "stufe": "schwer",
+ "titel": "Info Labels",
+ "auftrag": "Vergleiche die echten Infotafeln mit den heutigen.",
+ "woerter": 183,
+ "material": [
+  {
+   "kopf": "Ms Patel’s note",
+   "art": "brief",
+   "saetze": [
+    [
+     "Dear guards, the exhibition designer has put new labels on the three most valuable cases.",
+     "I have not asked for them, and I do not remember the numbers from the museum book.",
+     "Please look at the labels carefully tonight and compare every detail.",
+     "Small numbers can tell big stories.",
+     "Thank you!"
+    ],
+    [
+     "Ms Patel"
+    ]
+   ],
+   "person": "Ms Patel"
+  },
+  {
+   "kopf": "Original label (museum book)",
+   "art": "aushang",
+   "saetze": [
+    [
+     "ROMAN COIN.",
+     "Made of silver in Rome.",
+     "Age: about 1,900 years.",
+     "Weight: 3 grams.",
+     "Found in Kent in 1952.",
+     "VELOCIRAPTOR CLAW.",
+     "Age: 75 million years.",
+     "Length: 8 cm.",
+     "Found in Mongolia in 1998.",
+     "BLUE VASE.",
+     "Made in China around the year 1400.",
+     "Height: 40 cm.",
+     "A gift from a Chinese emperor."
+    ]
+   ]
+  },
+  {
+   "kopf": "Label on the case today",
+   "art": "aushang",
+   "saetze": [
+    [
+     "ROMAN COIN.",
+     "Made of silver in Rome.",
+     "Age: about 1,900 years.",
+     "Weight: 4 grams.",
+     "Found in Kent in 1925.",
+     "VELOCIRAPTOR CLAW.",
+     "Age: 70 million years.",
+     "Length: 8 cm.",
+     "Found in Mongolia in 1989.",
+     "BLUE VASE.",
+     "Made in China around the year 1400.",
+     "Height: 38 cm.",
+     "A gift from a Chinese emperor."
+    ]
+   ]
+  },
+  {
+   "kopf": "Whiskers says",
+   "art": "zettel",
+   "saetze": [
+    [
+     "Meow!",
+     "Somebody changed the labels, and I think somebody changed the objects, too.",
+     "Which details do not fit?",
+     "I only like fish, but I like clues as well."
+    ]
+   ],
+   "person": "Whiskers"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "mehrfach",
+   "frage": "Which details are different on the two labels?",
+   "optionen": [
+    "The country of the vase",
+    "The length of the claw",
+    "The height of the vase",
+    "The weight of the coin",
+    "The age of the claw"
+   ],
+   "richtig": [
+    2,
+    3,
+    4
+   ],
+   "hilfe1": "Compare each pair of labels.",
+   "hilfe2": "Look at all the numbers.",
+   "hl": [
+    9,
+    12,
+    17
+   ],
+   "spur": false,
+   "rtyp": "Details vergleichen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Which two years on the coin and claw labels are swapped?",
+   "optionen": [
+    "1400 and 1900",
+    "1952 and 1998",
+    "1952 and 1925, and 1998 and 1989"
+   ],
+   "richtig": 2,
+   "hilfe1": "Compare the years on the two labels.",
+   "hilfe2": "Two years have the same digits in a different order.",
+   "hl": [
+    10,
+    14
+   ],
+   "spur": false,
+   "rtyp": "Details vergleichen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The vase label on the case says it is from Japan.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 1,
+   "hilfe1": "Find the vase label.",
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "markieren",
+   "frage": "Which sentences from Whiskers suggest that the objects were changed?",
+   "richtig": [
+    33
+   ],
+   "hilfe1": "Look at Whiskers’ note.",
+   "spur": false,
+   "rtyp": "Beweis markieren"
+  },
+  {
+   "typ": "fehler",
+   "frage": "There are five mistakes in this label. Find them.",
+   "text": "The vase [[were|was|is]] made in China. It [[stand|stands|standing]] 40 cm tall. A Chinese emperor [[gived|gave|gives]] it to the museum. Many visitors [[has|have|having]] [[seen|saw|see]] it.",
+   "hilfe1": "Look at the verbs.",
+   "hilfe2": "Singular or plural? Present or past? Which participle?",
+   "spur": true,
+   "rtyp": "Spot the mistakes"
+  }
+ ]
+}

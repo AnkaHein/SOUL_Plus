@@ -1,0 +1,97 @@
+{
+ "kap": 6,
+ "stufe": "schwer",
+ "titel": "Die letzte Botschaft",
+ "auftrag": "Alle Geheimschriften auf einmal.",
+ "woerter": 58,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Das ist die letzte Botschaft von Agent Null.",
+     "Er benutzt alles, was du kennst: Verschiebung, Lampen und Prüfziffern.",
+     "Wenn du sie knackst, kennst du den Treffpunkt.",
+     "Diesmal ist die Botschaft doppelt verpackt."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Die Buchstaben-Nummern",
+   "art": "code",
+   "saetze": [
+    [
+     "A=1  B=2  C=3  D=4  E=5  F=6  G=7"
+    ],
+    [
+     "H=8  I=9  J=10 K=11 L=12 M=13 N=14"
+    ],
+    [
+     "O=15 P=16 Q=17 R=18 S=19 T=20 U=21"
+    ],
+    [
+     "V=22 W=23 X=24 Y=25 Z=26"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "wort",
+   "frage": "Die letzte Botschaft ist doppelt verpackt. Erstens: Lies die Lampen (16 8 4 2 1) als Buchstaben-Nummern. Zweitens: Der Text ist mit Verschiebung 3 verschlüsselt. Wie lautet der Treffpunkt?",
+   "richtig": "SCHIFF",
+   "anzeige": "10110\n00110\n01011\n01100\n01001\n01001",
+   "hilfe1": "Zuerst die Lampen zu Buchstaben machen: 10110 ist 16 + 4 + 2 = 22, also V.",
+   "hilfe2": "Dann gehst du von jedem Buchstaben 3 zurück.",
+   "spur": false,
+   "rtyp": "Doppelt entschlüsseln"
+  },
+  {
+   "typ": "schloss",
+   "frage": "Knacke das Schloss der Hafenkiste. Alle Ziffern sind verschieden.\nTipp 1 5 8 4: Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 5 1 0 7: Zwei Ziffern sind richtig und stehen am richtigen Platz. Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 7 6 4 1: Zwei Ziffern sind richtig, stehen aber am falschen Platz.\nTipp 4 3 2 6: Eine Ziffer ist richtig und steht am richtigen Platz.\nTipp 8 3 2 4: Keine Ziffer ist richtig.",
+   "code": [
+    5,
+    7,
+    0,
+    6
+   ],
+   "hilfe1": "Streiche zuerst, dann ordne zu.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Die Frachtnummer hat 13 Ziffern. Welche Prüfziffer gehört ans Ende von 9 7 8 3 8 6 5 4 3 2 1 0? (Abwechselnd mal 1 und mal 3, beginnend mit 1.)",
+   "richtig": 0,
+   "anzeige": "9 7 8 3 8 6 5 4 3 2 1 0 ?",
+   "hilfe1": "Rechne zwölf Produkte und addiere sie.",
+   "spur": false,
+   "rtyp": "Prüfziffer berechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Lampen braucht man mindestens, um die Zahl 40 zu zeigen?",
+   "richtig": 6,
+   "hilfe1": "Mit fünf Lampen schafft man höchstens 31.",
+   "hilfe2": "Mit sechs Lampen geht es bis 63.",
+   "spur": false,
+   "rtyp": "Lampen zählen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Agent Null verschlüsselt eine Botschaft zweimal hintereinander mit Verschiebungen. Wird sie dadurch sicherer?",
+   "optionen": [
+    "Ja, dann kann sie niemand mehr lesen.",
+    "Ja, dann gibt es mehr als 26 Möglichkeiten.",
+    "Nein, zwei Verschiebungen ergeben zusammen nur eine einzige Verschiebung."
+   ],
+   "richtig": 2,
+   "hilfe1": "Du hast das auf der ersten Station gelernt: Zähle zwei Verschiebungen zusammen.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Zwei Verschiebungen sind dasselbe wie eine einzige. Es bleibt bei höchstens 26 Möglichkeiten."
+  }
+ ]
+}

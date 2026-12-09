@@ -1,0 +1,68 @@
+{
+ "kap": 4,
+ "stufe": "leicht",
+ "titel": "Strichcode-Detektiv",
+ "auftrag": "Die letzte Ziffer verrät Tippfehler.",
+ "woerter": 38,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Auf jeder Packung steht eine Nummer.",
+     "Die letzte Ziffer heißt Prüfziffer.",
+     "Sie wird so gewählt, dass alle Ziffern zusammen eine Zahl aus der Zehnerreihe ergeben (10, 20, 30 …).",
+     "So merkt die Kasse, wenn eine Ziffer falsch ist."
+    ]
+   ],
+   "person": "falk"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Die Nummer lautet 5 2 8 3 und danach kommt die Prüfziffer. Welche Ziffer fehlt?",
+   "richtig": 2,
+   "anzeige": "5 2 8 3 ?",
+   "hilfe1": "Addiere erst 5 + 2 + 8 + 3. Wie weit ist es bis zur nächsten Zahl der Zehnerreihe?",
+   "hilfe2": "18 und bis 20 fehlen …",
+   "spur": false,
+   "rtyp": "Prüfziffer ergänzen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Die Nummer lautet 7 7 1 4 und danach kommt die Prüfziffer. Welche Ziffer fehlt?",
+   "richtig": 1,
+   "anzeige": "7 7 1 4 ?",
+   "hilfe1": "Addiere 7 + 7 + 1 + 4.",
+   "hilfe2": "Die Summe ist 19.",
+   "spur": false,
+   "rtyp": "Prüfziffer ergänzen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Auf einer Packung steht 4 0 1 9 8. Die letzte Ziffer ist die Prüfziffer. Stimmt die Nummer?",
+   "optionen": [
+    "Nein, die Summe ist 22 und das ist keine Zahl der Zehnerreihe.",
+    "Ja, die Summe ist 22 und das passt.",
+    "Ja, denn die Nummer hat fünf Ziffern."
+   ],
+   "richtig": 0,
+   "hilfe1": "Addiere alle fünf Ziffern.",
+   "spur": false,
+   "rtyp": "Nummer prüfen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Die Nummer 5 2 8 3 2 ist richtig. Eine Kassiererin tippt statt der 3 eine 4: 5 2 8 4 2. Welche Summe haben die Ziffern jetzt?",
+   "richtig": 21,
+   "anzeige": "5 2 8 4 2",
+   "hilfe1": "Addiere 5 + 2 + 8 + 4 + 2.",
+   "hilfe2": "Vorher war die Summe 20, jetzt ist eine Ziffer um 1 größer.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "21 ist keine Zahl der Zehnerreihe. Die Kasse merkt, dass sich ein Fehler eingeschlichen hat."
+  }
+ ]
+}

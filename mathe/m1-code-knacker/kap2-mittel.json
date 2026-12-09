@@ -1,0 +1,104 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Morse-Zeichen",
+ "auftrag": "Ein Funkspruch kommt an. Er besteht nur aus Punkten und Strichen.",
+ "woerter": 85,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Ein Funkspruch von Agent Null besteht nur aus kurzen und langen Tönen.",
+     "Das sind Punkte und Striche.",
+     "Zwischen den Buchstaben ist eine kleine Pause, sie steht als Leerzeichen.",
+     "Ein Schrägstrich trennt zwei Wörter."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Die Morse-Tafel",
+   "art": "code",
+   "saetze": [
+    [
+     "A ·–   B –···   C –·–·   D –··"
+    ],
+    [
+     "E ·   F ··–·   G ––·   H ····"
+    ],
+    [
+     "I ··   J ·–––   K –·–   L ·–··"
+    ],
+    [
+     "M ––   N –·   O –––   P ·––·"
+    ],
+    [
+     "Q ––·–   R ·–·   S ···   T –"
+    ],
+    [
+     "U ··–   V ···–   W ·––   X –··–"
+    ],
+    [
+     "Y –·––   Z ––··"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "wort",
+   "frage": "Entschlüssele das erste Wort.",
+   "richtig": "HAFEN",
+   "anzeige": "···· ·– ··–· · –·",
+   "hilfe1": "Jede Gruppe ist ein Buchstabe. Suche sie in der Tafel.",
+   "hilfe2": "Die erste Gruppe besteht aus vier Punkten.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welcher Funkspruch bedeutet BOOT?",
+   "optionen": [
+    "···· ·– ··–· · –·",
+    "··· ––– ···",
+    "–··· ––– ––– –",
+    "· ·· ···"
+   ],
+   "richtig": 2,
+   "hilfe1": "Fange mit B an: Strich, dann drei Punkte.",
+   "hilfe2": "Danach kommen zwei O mit je drei Strichen.",
+   "spur": false,
+   "rtyp": "Verschlüsseln"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Der Funker sendet SOS. Wie viele Zeichen (Punkte und Striche) sind das zusammen?",
+   "richtig": 9,
+   "hilfe1": "Zähle bei jedem Buchstaben die Zeichen: S hat drei.",
+   "hilfe2": "S, O und S haben je drei Zeichen.",
+   "spur": false,
+   "rtyp": "Zählen"
+  },
+  {
+   "typ": "wort",
+   "frage": "Entschlüssele die Richtung, in die Agent Null reist.",
+   "richtig": "NORDEN",
+   "anzeige": "–· ––– ·–· –·· · –·",
+   "hilfe1": "Jede Gruppe ist ein Buchstabe. Es ist nur ein Wort.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Du kannst mit Punkt und Strich Codes aus drei Zeichen bauen, zum Beispiel ··– oder –·–. Wie viele verschiedene Codes aus genau drei Zeichen gibt es?",
+   "richtig": 8,
+   "hilfe1": "Für das erste Zeichen gibt es 2 Möglichkeiten. Für jedes weitere auch.",
+   "hilfe2": "Rechne 2 · 2 · 2.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Jedes Zeichen verdoppelt die Möglichkeiten: 2, dann 4, dann 8."
+  }
+ ]
+}

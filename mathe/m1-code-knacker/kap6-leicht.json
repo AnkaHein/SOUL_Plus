@@ -1,0 +1,101 @@
+{
+ "kap": 6,
+ "stufe": "leicht",
+ "titel": "Die letzte Botschaft",
+ "auftrag": "Alle Geheimschriften auf einmal.",
+ "woerter": 52,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Das ist die letzte Botschaft von Agent Null.",
+     "Er benutzt alles, was du kennst: Verschiebung, Lampen und Prüfziffern.",
+     "Wenn du sie knackst, kennst du den Treffpunkt."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Die Buchstaben-Nummern",
+   "art": "code",
+   "saetze": [
+    [
+     "A=1  B=2  C=3  D=4  E=5  F=6  G=7"
+    ],
+    [
+     "H=8  I=9  J=10 K=11 L=12 M=13 N=14"
+    ],
+    [
+     "O=15 P=16 Q=17 R=18 S=19 T=20 U=21"
+    ],
+    [
+     "V=22 W=23 X=24 Y=25 Z=26"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Die Lampen zeigen die erste Zahl der Botschaft. Welche Zahl ist es? (Die Zahl sagt dir den Buchstaben: 19 ist S.)",
+   "richtig": 19,
+   "lampen": {
+    "werte": [
+     16,
+     8,
+     4,
+     2,
+     1
+    ],
+    "an": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "stil": "lampe"
+   },
+   "hilfe1": "Addiere die Werte der leuchtenden Lampen.",
+   "hilfe2": "16 + 2 + 1.",
+   "spur": false,
+   "rtyp": "Zahl ablesen"
+  },
+  {
+   "typ": "wort",
+   "frage": "Der Treffpunkt ist mit Verschiebung 3 verschlüsselt: VFKLII. Wie lautet er in Klarschrift?",
+   "richtig": "SCHIFF",
+   "anzeige": "VFKLII",
+   "hilfe1": "Gehe für jeden Buchstaben 3 Schritte zurück.",
+   "hilfe2": "V zurück um 3 ist S.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Die Nummer des Hafenmeisters lautet 4 0 1 7 und dann kommt die Prüfziffer. Welche Ziffer fehlt? (Alle Ziffern zusammen sollen eine Zahl der Zehnerreihe ergeben.)",
+   "richtig": 8,
+   "anzeige": "4 0 1 7 ?",
+   "hilfe1": "Addiere 4 + 0 + 1 + 7.",
+   "hilfe2": "12 und bis 20 fehlen …",
+   "spur": false,
+   "rtyp": "Prüfziffer ergänzen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Die Geheimschrift von Agent Null verschiebt Buchstaben um eine Zahl zwischen 1 und 25. Warum ist sie nicht besonders sicher?",
+   "optionen": [
+    "Man kann alle 25 Möglichkeiten schnell ausprobieren.",
+    "Weil man Buchstaben nicht verschieben darf.",
+    "Weil Z keinen Nachfolger hat."
+   ],
+   "richtig": 0,
+   "hilfe1": "Wie viele Verschiebungen gibt es insgesamt?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Es gibt nur 25 Möglichkeiten. Ein Funker mit viel Zeit probiert alle aus und findet die Botschaft."
+  }
+ ]
+}

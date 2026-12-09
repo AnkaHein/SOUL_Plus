@@ -1,0 +1,95 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "Der Tresor",
+ "auftrag": "Knacke das Zahlenschloss mit den Hinweisen.",
+ "woerter": 40,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Frau Falk führt dich in den Keller.",
+     "Dort steht ein Tresor mit einem Zahlenschloss.",
+     "Agent Null hat Hinweise hinterlassen.",
+     "Mit Nachdenken kannst du die Zahl finden.",
+     "Jeder Tipp zeigt, wie viele Ziffern richtig sind.",
+     "Alle Ziffern des Codes sind verschieden."
+    ]
+   ],
+   "person": "falk"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "schloss",
+   "frage": "Knacke den Tresor. Alle Ziffern sind verschieden.\nTipp 8 7 5: Zwei Ziffern sind richtig und stehen am richtigen Platz.\nTipp 7 1 6: Keine Ziffer ist richtig.\nTipp 8 9 3: Eine Ziffer ist richtig und steht am richtigen Platz. Eine Ziffer ist richtig, steht aber am falschen Platz.",
+   "code": [
+    8,
+    3,
+    5
+   ],
+   "hilfe1": "Beginne mit dem Tipp, bei dem keine Ziffer richtig ist. Streiche diese Ziffern.",
+   "hilfe2": "Die übrigen Tipps zeigen, welche Ziffern es sein müssen.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Alle Ziffern sind verschieden.\nTipp 0 5 6: Zwei Ziffern sind richtig, stehen aber am falschen Platz.\nTipp 1 0 9: Keine Ziffer ist richtig.\nTipp 0 9 8: Eine Ziffer ist richtig und steht am richtigen Platz.\nWelche Ziffer steckt sicher im Code?",
+   "optionen": [
+    "1",
+    "5",
+    "0"
+   ],
+   "richtig": 1,
+   "hilfe1": "Eine Ziffer, bei der keine Ziffer richtig war, kann nicht im Code stehen.",
+   "hilfe2": "Suche eine Ziffer, die in einem Tipp mit „richtig“ steht und nicht gestrichen wurde.",
+   "spur": false,
+   "rtyp": "Ausschließen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Alle Ziffern sind verschieden.\nTipp 6 8 5: Keine Ziffer ist richtig.\nTipp 9 3 0: Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 7 9 1: Drei Ziffern sind richtig, stehen aber am falschen Platz.\nWelcher Code passt zu ALLEN Tipps?",
+   "optionen": [
+    "1 7 9",
+    "0 1 2",
+    "0 1 4"
+   ],
+   "richtig": 0,
+   "hilfe1": "Prüfe jeden Code der Reihe nach gegen jeden Tipp.",
+   "hilfe2": "Ein Code, der gegen einen Tipp verstößt, ist falsch.",
+   "spur": false,
+   "rtyp": "Hinweise prüfen"
+  },
+  {
+   "typ": "schloss",
+   "frage": "Knacke den Tresor mit vier Rädern. Alle Ziffern sind verschieden.\nTipp 7 1 4 9: Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 3 9 4 8: Eine Ziffer ist richtig und steht am richtigen Platz.\nTipp 5 6 4 8: Zwei Ziffern sind richtig und stehen am richtigen Platz. Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 2 3 0 1: Keine Ziffer ist richtig.",
+   "code": [
+    5,
+    7,
+    6,
+    8
+   ],
+   "hilfe1": "Streiche zuerst alle Ziffern aus dem Tipp, bei dem keine Ziffer richtig ist.",
+   "hilfe2": "Überlege dann, welche Ziffer wo stehen kann.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Du hast viele Tipps. Wie gehst du am klügsten vor?",
+   "optionen": [
+    "Eine Zahl raten und hoffen.",
+    "Alle 10 000 Zahlen ausprobieren.",
+    "Zuerst die Ziffern streichen, die laut Tipp nicht im Code sind."
+   ],
+   "richtig": 2,
+   "hilfe1": "Was spart dir die meiste Arbeit?",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Wer systematisch ausschließt, wird schnell fertig. Mit jedem gestrichenen Wert bleiben weniger Möglichkeiten."
+  }
+ ]
+}

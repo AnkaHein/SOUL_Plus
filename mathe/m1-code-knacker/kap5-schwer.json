@@ -1,0 +1,88 @@
+{
+ "kap": 5,
+ "stufe": "schwer",
+ "titel": "Der Tresor",
+ "auftrag": "Knacke das Zahlenschloss mit den Hinweisen.",
+ "woerter": 40,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Frau Falk führt dich in den Keller.",
+     "Dort steht ein Tresor mit einem Zahlenschloss.",
+     "Agent Null hat Hinweise hinterlassen.",
+     "Mit Nachdenken kannst du die Zahl finden.",
+     "Diesmal gibt es mehr Räder und weniger Hilfe.",
+     "Alle Ziffern des Codes sind verschieden."
+    ]
+   ],
+   "person": "falk"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "schloss",
+   "frage": "Knacke den Tresor mit vier Rädern. Alle Ziffern sind verschieden.\nTipp 6 8 7 5: Eine Ziffer ist richtig und steht am richtigen Platz. Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 3 1 5 8: Eine Ziffer ist richtig und steht am richtigen Platz. Zwei Ziffern sind richtig, stehen aber am falschen Platz.\nTipp 7 0 4 6: Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 1 6 4 9: Keine Ziffer ist richtig.",
+   "code": [
+    0,
+    8,
+    5,
+    3
+   ],
+   "hilfe1": "Streiche zuerst alle Ziffern, die laut einem Tipp nicht im Code stehen.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "schloss",
+   "frage": "Knacke den Tresor mit vier Rädern. Alle Ziffern sind verschieden.\nTipp 5 4 0 2: Eine Ziffer ist richtig und steht am richtigen Platz. Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 5 2 8 1: Keine Ziffer ist richtig.\nTipp 9 5 2 4: Zwei Ziffern sind richtig und stehen am richtigen Platz.\nTipp 5 9 4 7: Zwei Ziffern sind richtig, stehen aber am falschen Platz.\nTipp 3 0 8 7: Zwei Ziffern sind richtig, stehen aber am falschen Platz.",
+   "code": [
+    9,
+    3,
+    0,
+    4
+   ],
+   "hilfe1": "Streiche, dann prüfe Plätze.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Alle Ziffern sind verschieden.\nTipp 3 1 2 5: Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 7 1 0 8: Drei Ziffern sind richtig und stehen am richtigen Platz.\nTipp 4 9 5 6: Keine Ziffer ist richtig.\nTipp 3 5 7 0: Zwei Ziffern sind richtig, stehen aber am falschen Platz.\nWelche Ziffer steckt sicher im Code?",
+   "optionen": [
+    "4",
+    "0",
+    "5"
+   ],
+   "richtig": 1,
+   "hilfe1": "Eine Ziffer, bei der keine Ziffer richtig war, kann nicht im Code stehen.",
+   "spur": false,
+   "rtyp": "Ausschließen"
+  },
+  {
+   "typ": "schloss",
+   "frage": "Knacke den Tresor, der zweite Versuch. Alle Ziffern sind verschieden.\nTipp 8 0 9 1: Drei Ziffern sind richtig, stehen aber am falschen Platz.\nTipp 3 0 5 6: Keine Ziffer ist richtig.\nTipp 6 3 9 7: Zwei Ziffern sind richtig, stehen aber am falschen Platz.\nTipp 3 9 4 0: Eine Ziffer ist richtig, steht aber am falschen Platz.\nTipp 2 4 1 8: Zwei Ziffern sind richtig und stehen am richtigen Platz.",
+   "code": [
+    9,
+    7,
+    1,
+    8
+   ],
+   "hilfe1": "Beginne mit den Ziffern, die du streichen kannst.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele vierstellige Codes gibt es, wenn alle vier Ziffern verschieden sein müssen? (Für das erste Rad gibt es 10 Ziffern. Wie viele bleiben für das zweite?)",
+   "richtig": 5040,
+   "hilfe1": "Für das zweite Rad ist eine Ziffer schon vergeben.",
+   "hilfe2": "Rechne 10 · 9 · 8 · 7.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "10 · 9 · 8 · 7 = 5040. Verschiedene Ziffern verkleinern die Zahl der Möglichkeiten gegenüber 10 000."
+  }
+ ]
+}

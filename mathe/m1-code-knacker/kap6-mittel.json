@@ -1,0 +1,92 @@
+{
+ "kap": 6,
+ "stufe": "mittel",
+ "titel": "Die letzte Botschaft",
+ "auftrag": "Alle Geheimschriften auf einmal.",
+ "woerter": 52,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Das ist die letzte Botschaft von Agent Null.",
+     "Er benutzt alles, was du kennst: Verschiebung, Lampen und Prüfziffern.",
+     "Wenn du sie knackst, kennst du den Treffpunkt."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Die Buchstaben-Nummern",
+   "art": "code",
+   "saetze": [
+    [
+     "A=1  B=2  C=3  D=4  E=5  F=6  G=7"
+    ],
+    [
+     "H=8  I=9  J=10 K=11 L=12 M=13 N=14"
+    ],
+    [
+     "O=15 P=16 Q=17 R=18 S=19 T=20 U=21"
+    ],
+    [
+     "V=22 W=23 X=24 Y=25 Z=26"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "wort",
+   "frage": "Der Funkspruch beginnt in Lampenschrift (16 8 4 2 1). Lies jede Gruppe als Zahl und suche den Buchstaben.",
+   "richtig": "FUNK",
+   "anzeige": "00110\n10101\n01110\n01011",
+   "hilfe1": "Die erste Gruppe 00110 ist 4 + 2 = 6.",
+   "spur": false,
+   "rtyp": "Botschaft lesen"
+  },
+  {
+   "typ": "wort",
+   "frage": "Der Treffpunkt ist mit Verschiebung 4 verschlüsselt: WGLMJJ. Wie lautet er in Klarschrift?",
+   "richtig": "SCHIFF",
+   "anzeige": "WGLMJJ",
+   "hilfe1": "Gehe für jeden Buchstaben 4 Schritte zurück.",
+   "hilfe2": "W zurück um 4 ist S.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Die Telefonnummer des Hafenmeisters hat eine Prüfziffer. Welche gehört ans Ende von 5 9 4 1 2 7 6? (Abwechselnd mal 3 und mal 1 rechnen, beginnend mit 3.)",
+   "richtig": 2,
+   "anzeige": "5 9 4 1 2 7 6 ?",
+   "hilfe1": "Rechne 5·3, 9·1, 4·3 und so weiter.",
+   "spur": false,
+   "rtyp": "Prüfziffer berechnen"
+  },
+  {
+   "typ": "schloss",
+   "frage": "Knacke das Schloss der Hafenkiste. Alle Ziffern sind verschieden.\nTipp 3 0 2 9: Zwei Ziffern sind richtig, stehen aber am falschen Platz.\nTipp 0 2 5 6: Keine Ziffer ist richtig.\nTipp 8 9 7 1: Zwei Ziffern sind richtig und stehen am richtigen Platz.\nTipp 1 0 6 3: Zwei Ziffern sind richtig, stehen aber am falschen Platz.",
+   "code": [
+    4,
+    9,
+    3,
+    1
+   ],
+   "hilfe1": "Streiche zuerst die Ziffern aus dem Tipp ohne Treffer.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Es gibt 26 Verschiebungen, aber eine davon ändert nichts. Wie viele echte Geheimschriften bleiben übrig?",
+   "richtig": 25,
+   "hilfe1": "Welche Verschiebung ändert nichts?",
+   "hilfe2": "Verschiebung 0 ändert nichts.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Verschiebung 26 ist wie Verschiebung 0. Es bleiben 25 echte Geheimschriften."
+  }
+ ]
+}

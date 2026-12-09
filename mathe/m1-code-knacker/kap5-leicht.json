@@ -1,0 +1,74 @@
+{
+ "kap": 5,
+ "stufe": "leicht",
+ "titel": "Der Tresor",
+ "auftrag": "Knacke das Zahlenschloss mit den Hinweisen.",
+ "woerter": 26,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Frau Falk führt dich in den Keller.",
+     "Dort steht ein Tresor mit einem Zahlenschloss.",
+     "Agent Null hat Hinweise hinterlassen.",
+     "Mit Nachdenken kannst du die Zahl finden."
+    ]
+   ],
+   "person": "falk"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "schloss",
+   "frage": "Knacke den Tresor.\nHinweis 1: Die Ziffern sind 2, 5 und 7.\nHinweis 2: Die erste Ziffer ist die kleinste.\nHinweis 3: Die letzte Ziffer ist die größte.",
+   "code": [
+    2,
+    5,
+    7
+   ],
+   "hilfe1": "Die Reihenfolge ist von klein nach groß.",
+   "hilfe2": "Zuerst die 2, dann die 5.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "schloss",
+   "frage": "Knacke den Tresor.\nHinweis 1: Alle drei Ziffern sind verschieden.\nHinweis 2: Die erste Ziffer ist 3.\nHinweis 3: Alle drei Ziffern zusammen ergeben 6.\nHinweis 4: Die Ziffern werden von links nach rechts kleiner.",
+   "code": [
+    3,
+    2,
+    1
+   ],
+   "hilfe1": "Die zweite und die dritte Ziffer ergeben zusammen 3.",
+   "hilfe2": "Es kommen nur 1 und 2 in Frage.",
+   "spur": false,
+   "rtyp": "Schloss knacken"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Der Code besteht aus den Ziffern 5, 0 und 8, jede genau einmal.\nHinweis 1: Die erste Ziffer ist größer als die letzte.\nHinweis 2: Keine Ziffer steht an derselben Stelle wie bei 5 0 8.\nWelcher Code ist es?",
+   "optionen": [
+    "5 0 8",
+    "8 5 0",
+    "0 8 5"
+   ],
+   "richtig": 1,
+   "hilfe1": "Prüfe bei jedem Code beide Hinweise.",
+   "hilfe2": "Die erste Ziffer muss größer als die letzte sein.",
+   "spur": false,
+   "rtyp": "Hinweise prüfen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ein Zahlenschloss hat drei Räder mit den Ziffern 0 bis 9. Wie viele verschiedene Zahlen kann man einstellen?",
+   "richtig": 1000,
+   "hilfe1": "Das erste Rad hat 10 Möglichkeiten. Für jedes weitere Rad kommen wieder 10 dazu.",
+   "hilfe2": "Rechne 10 · 10 · 10.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Jedes weitere Rad macht zehnmal so viele Möglichkeiten: 10, 100, 1000. Darum lohnt sich Nachdenken mehr als Ausprobieren."
+  }
+ ]
+}

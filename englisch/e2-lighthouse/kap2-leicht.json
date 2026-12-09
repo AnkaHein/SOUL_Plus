@@ -1,0 +1,124 @@
+{
+ "kap": 2,
+ "stufe": "leicht",
+ "titel": "Diary, 1923",
+ "auftrag": "Lies das Tagebuch von Tom Penrose.",
+ "woerter": 72,
+ "material": [
+  {
+   "kopf": "Tom Penrose’s diary",
+   "art": "tagebuch",
+   "saetze": [
+    [
+     "3 March 1923"
+    ],
+    [
+     "Big storm last night.",
+     "The lamp worked all night.",
+     "I am tired but happy."
+    ],
+    [
+     "10 March 1923"
+    ],
+    [
+     "A ship came very close to the rocks.",
+     "Our light helped it.",
+     "The captain waved to me."
+    ],
+    [
+     "14 November 1923"
+    ],
+    [
+     "Today we closed the old tower.",
+     "A new light is on the cliff now.",
+     "I put the glass heart of the tower in a safe place.",
+     "It is under the red door."
+    ]
+   ],
+   "person": "Tom"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Put Tom’s days in the right order.",
+   "items": [
+    "A big storm",
+    "A ship near the rocks",
+    "The tower is closed"
+   ],
+   "hilfe1": "Look at the dates.",
+   "hilfe2": "March comes before November.",
+   "hl": [
+    1,
+    5,
+    9
+   ],
+   "spur": false,
+   "rtyp": "Zeitleiste"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What is the “glass heart” of the tower?",
+   "optionen": [
+    "A small ship",
+    "A big piece of glass for the light",
+    "A red door"
+   ],
+   "richtig": 1,
+   "hilfe1": "Why does a lighthouse need glass?",
+   "hilfe2": "Think about the light.",
+   "hl": [
+    11
+   ],
+   "spur": false,
+   "rtyp": "Wort erschließen"
+  },
+  {
+   "typ": "markieren",
+   "frage": "Where did Tom hide the glass heart? Mark the sentence.",
+   "richtig": [
+    12
+   ],
+   "hilfe1": "Look at the last entry.",
+   "hilfe2": "Find the word “under”.",
+   "spur": false,
+   "rtyp": "Beweis markieren"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Tom writes about the past. Choose the right words.",
+   "text": "The storm ___ big. The lamp ___ all night. We ___ the tower.",
+   "luecken": [
+    {
+     "optionen": [
+      "was",
+      "is",
+      "am"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "work",
+      "works",
+      "worked"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "close",
+      "closed",
+      "closing"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Tom writes about days long ago.",
+   "hilfe2": "Which word shows the past?",
+   "spur": true,
+   "rtyp": "Gap text"
+  }
+ ]
+}

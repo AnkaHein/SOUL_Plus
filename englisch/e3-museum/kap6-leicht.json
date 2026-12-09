@@ -1,0 +1,89 @@
+{
+ "kap": 6,
+ "stufe": "leicht",
+ "titel": "The Fake Exhibit",
+ "auftrag": "Lies den Abschlussbericht.",
+ "woerter": 66,
+ "material": [
+  {
+   "kopf": "Final report",
+   "art": "protokoll",
+   "saetze": [
+    [
+     "Victor Lane started work at the museum in March.",
+     "On 3 June he took the Roman coin and put a fake coin in the case.",
+     "On 10 June he did the same with the dinosaur claw.",
+     "On 17 June he took the blue vase.",
+     "The night guards found the real objects in the storage room.",
+     "The police took Victor Lane away.",
+     "The museum is open again."
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Put the events in the right order.",
+   "items": [
+    "Victor starts work",
+    "He takes the coin",
+    "He takes the claw",
+    "He takes the vase"
+   ],
+   "hilfe1": "Look at the dates.",
+   "hilfe2": "March, 3 June, 10 June, 17 June.",
+   "hl": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "spur": false,
+   "rtyp": "Zeitleiste"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "What is the best summary?",
+   "optionen": [
+    "Ms Patel closed the museum for ever.",
+    "Whiskers stole three objects from the museum.",
+    "Victor Lane replaced real objects with fakes, but the night guards found them."
+   ],
+   "richtig": 2,
+   "hilfe1": "What are the main facts?",
+   "spur": false,
+   "rtyp": "Beste Zusammenfassung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "True or false? “The real objects were found in the storage room.”",
+   "optionen": [
+    "True",
+    "False",
+    "Not in the text"
+   ],
+   "richtig": 0,
+   "hilfe1": "Read the fifth sentence.",
+   "hl": [
+    4
+   ],
+   "spur": false,
+   "rtyp": "True, false or not in the text"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Put the words in the right order.",
+   "items": [
+    "The police",
+    "took",
+    "Victor Lane",
+    "away"
+   ],
+   "art": "satz",
+   "hilfe1": "Who did it? The police.",
+   "spur": true,
+   "rtyp": "Wortstellung"
+  }
+ ]
+}

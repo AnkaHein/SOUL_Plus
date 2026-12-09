@@ -1,0 +1,71 @@
+{
+ "kap": 1,
+ "stufe": "leicht",
+ "titel": "Die Cäsar-Scheibe",
+ "auftrag": "Agent Null schreibt in Geheimschrift. Finde den Trick.",
+ "woerter": 69,
+ "material": [
+  {
+   "kopf": "Funkspruch von Frau Falk",
+   "art": "funk",
+   "saetze": [
+    [
+     "Agent Null hat sich gemeldet.",
+     "Er schreibt in Geheimschrift: Jeder Buchstabe wird um immer dieselbe Zahl im Alphabet weitergeschoben.",
+     "Bei Verschiebung 3 wird aus A ein D, aus B ein E und aus C ein F.",
+     "Auf der Cäsar-Scheibe kannst du das einstellen."
+    ]
+   ],
+   "person": "falk"
+  },
+  {
+   "kopf": "Das Alphabet",
+   "art": "code",
+   "saetze": [
+    [
+     "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z"
+    ]
+   ]
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "drehscheibe",
+   "frage": "Stelle die Scheibe auf Verschiebung 3. Dann steht unter A der Buchstabe D.",
+   "ziel": 3,
+   "hilfe1": "Drücke ▶ so oft, bis in der Mitte die 3 steht.",
+   "hilfe2": "Unter A muss ein D stehen.",
+   "spur": false,
+   "rtyp": "Scheibe einstellen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Bei einer Verschiebung wird aus A der Buchstabe H. Um welche Zahl wurde verschoben?",
+   "richtig": 7,
+   "hilfe1": "Zähle im Alphabet von A bis H weiter: B ist 1, C ist 2 …",
+   "hilfe2": "Von A nach H sind es 7 Schritte.",
+   "spur": false,
+   "rtyp": "Verschiebung finden"
+  },
+  {
+   "typ": "wort",
+   "frage": "Agent Null schreibt mit Verschiebung 5: MFQQT. Wie lautet das Wort in Klarschrift? Du musst zurückdrehen.",
+   "richtig": "HALLO",
+   "anzeige": "MFQQT",
+   "hilfe1": "Zurückdrehen heißt: 5 Buchstaben im Alphabet nach links gehen.",
+   "hilfe2": "M minus 5 Buchstaben ergibt H.",
+   "spur": false,
+   "rtyp": "Entschlüsseln"
+  },
+  {
+   "typ": "wort",
+   "frage": "Agent Null verschlüsselt das Wort ZOO mit Verschiebung 3. Was schreibt er? Hinter Z geht es wieder bei A weiter.",
+   "richtig": "CRR",
+   "hilfe1": "Aus Z wird bei Verschiebung 3 der dritte Buchstabe nach Z. Nach Z kommt A.",
+   "hilfe2": "Z → A, B, C. Also wird Z zu C.",
+   "spur": true,
+   "rtyp": "Entdecker",
+   "erklaerung": "Nach Z geht das Alphabet bei A weiter, wie bei einem Rad ohne Ende."
+  }
+ ]
+}
