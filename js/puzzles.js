@@ -384,3 +384,145 @@ PZ.lesespur = function (p, ctx) {
     lock() { locked = true; }, wrong() { }
   };
 };
+
+/* ================= Mathe-Typen ================= */
+/* Lampen- oder Balkenreihe (Binär, Strichcode) */
+function lampRow(werte, an, stil, onTap) {
+  return h('div', { class: 'lampen ' + (stil === 'balken' ? 'balken' : 'lampe') }, werte.map((w, i) => {
+    const b = h('button', { class: 'lamp' + (an[i] ? ' an' : ''), type: 'button', 'aria-label': 'Wert ' + w, disabled: !onTap, onclick: onTap ? () => onTap(i) : null },
+      h('i', null), h('span', null, String(w)));
+    return b;
+  }));
+}
+
+/* ---------- Zahl eingeben (Zahlenfeld) ---------- */
+PZ.zahl = function (p, ctx) {
+  let val = '', locked = false;
+  const ok = (Array.isArray(p.richtig) ? p.richtig : [p.richtig]).map(x => String(x));
+  const disp = h('div', { class: 'zdisp', 'aria-live': 'polite' });
+  const maxLen = p.maxLen || Math.max(...ok.map(s => s.length)) + 1;
+  function upd() { disp.textContent = val || ' '; disp.classList.toggle('leer', !val); if (p.einheit) { disp.dataset.einheit = p.einheit; } }
+  function press(k) {
+    if (locked) return;
+    if (k === '⌫') val = val.slice(0, -1);
+    else if (k === 'C') val = '';
+    else if (val.length < maxLen) val = (val === '0') ? k : val + k;
+    upd(); ctx.changed();
+  }
+  const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'C', '0', '⌫'];
+  const pad = h('div', { class: 'numpad' }, keys.map(k => h('button', { class: 'key' + (k === '⌫' || k === 'C' ? ' sp' : ''), type: 'button', onclick: () => press(k) }, k)));
+  upd();
+  const anz = p.lampen ? lampRow(p.lampen.werte, p.lampen.an, p.lampen.stil) : null;
+  const txt = p.anzeige ? h('div', { class: 'anzeige' }, p.anzeige) : null;
+  return {
+    el: h('div', { class: 'zahlwrap' }, anz, txt, h('div', { class: 'zeile' }, disp, p.einheit ? h('span', { class: 'einheit' }, p.einheit) : null), pad),
+    ready: () => val.length > 0,
+    check: () => ({ ok: ok.includes(val) }),
+    reveal() { val = ok[0]; upd(); disp.classList.add('good'); },
+    fill() { val = ok[0]; upd(); },
+    lock() { locked = true; pad.querySelectorAll('button').forEach(b => b.disabled = true); },
+    wrong() { disp.classList.add('shake'); setTimeout(() => disp.classList.remove('shake'), 500); val = ''; upd(); }
+  };
+};
+
+/* ---------- Wort eingeben (Buchstabenfeld) ---------- */
+PZ.wort = function (p, ctx) {
+  let val = '', locked = false;
+  const ok = (Array.isArray(p.richtig) ? p.richtig : [p.richtig]).map(s => s.toUpperCase());
+  const n = ok[0].length;
+  const disp = h('div', { class: 'wdisp', 'aria-live': 'polite' });
+  function upd() {
+    const cells = []; for (let i = 0; i < n; i++) cells.push(h('b', { class: val[i] ? 'f' : '' }, val[i] || ' '));
+    disp.replaceChildren(...cells);
+  }
+  function press(k) {
+    if (locked) return;
+    if (k === '⌫') val = val.slice(0, -1); else if (val.length < n) val += k;
+    upd(); ctx.changed();
+  }
+  const ABC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  const pad = h('div', { class: 'abcpad' }, ABC.map(k => h('button', { class: 'key', type: 'button', onclick: () => press(k) }, k)), h('button', { class: 'key sp wide', type: 'button', onclick: () => press('⌫') }, '⌫'));
+  upd();
+  const anz = p.anzeige ? h('div', { class: 'anzeige' }, p.anzeige.split('\n').map(l => h('div', null, l))) : null;
+  return {
+    el: h('div', { class: 'zahlwrap' }, anz, disp, pad),
+    ready: () => val.length === n,
+    check: () => ({ ok: ok.includes(val) }),
+    reveal() { val = ok[0]; upd(); disp.classList.add('good'); },
+    fill() { val = ok[0]; upd(); },
+    lock() { locked = true; pad.querySelectorAll('button').forEach(b => b.disabled = true); },
+    wrong() { disp.classList.add('shake'); setTimeout(() => disp.classList.remove('shake'), 500); val = ''; upd(); }
+  };
+};
+
+/* ---------- Schalter: Lampen oder Balken ein- und ausschalten ---------- */
+PZ.schalter = function (p, ctx) {
+  const an = p.werte.map(() => false); let locked = false;
+  const sum = () => p.werte.reduce((s, w, i) => s + (an[i] ? w : 0), 0);
+  const out = h('div', { class: 'summe' });
+  let row;
+  function draw() {
+    const nr = lampRow(p.werte, an, p.stil, i => { if (locked) return; an[i] = !an[i]; draw(); ctx.changed(); });
+    if (row) row.replaceWith(nr); row = nr;
+    out.replaceChildren('Summe der leuchtenden Werte: ', h('b', null, String(sum())));
+  }
+  const holder = h('div', null);
+  draw();
+  const el = h('div', { class: 'schalterwrap' }, h('p', { class: 'hinweis' }, p.stil === 'balken' ? 'Tippe auf einen Balken, um ihn schwarz oder weiß zu machen.' : 'Tippe auf eine Lampe, um sie an- oder auszuschalten.'), row, out);
+  return {
+    el, ready: () => true, check: () => ({ ok: sum() === p.ziel }),
+    reveal() { const t = p.zielMuster || null; p.werte.forEach((_, i) => an[i] = t ? !!t[i] : false); if (!t) { let r = p.ziel; p.werte.forEach((w, i) => { an[i] = r >= w; if (an[i]) r -= w; }); } draw(); },
+    fill() { this.reveal(); },
+    lock() { locked = true; },
+    wrong() { row.classList.add('shake'); setTimeout(() => row.classList.remove('shake'), 500); }
+  };
+};
+
+/* ---------- Drehscheibe (Cäsar) ---------- */
+PZ.drehscheibe = function (p, ctx) {
+  let shift = p.start || 0, locked = false;
+  const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', a = 2 * Math.PI / 26, C = 150;
+  const svg = sv('svg', { viewBox: '0 0 300 300', class: 'scheibe', role: 'img', 'aria-label': 'Cäsar-Scheibe' });
+  svg.append(sv('circle', { cx: C, cy: C, r: 146, fill: '#2d3b57', stroke: '#e0a85a', 'stroke-width': 3 }));
+  svg.append(sv('circle', { cx: C, cy: C, r: 100, fill: '#f3e4c4', stroke: '#e0a85a', 'stroke-width': 2 }));
+  svg.append(sv('circle', { cx: C, cy: C, r: 62, fill: '#2d3b57' }));
+  const outer = [...A].map((c, j) => { const t = sv('text', { 'text-anchor': 'middle', 'dominant-baseline': 'central', class: 'sl o' }, c); svg.append(t); return t; });
+  const inner = [...A].map(c => { const t = sv('text', { 'text-anchor': 'middle', 'dominant-baseline': 'central', class: 'sl i' }, c); svg.append(t); return t; });
+  const mid = sv('text', { x: C, y: C, 'text-anchor': 'middle', 'dominant-baseline': 'central', class: 'sm' }, '');
+  svg.append(mid);
+  const marker = sv('polygon', { points: `${C - 7},4 ${C + 7},4 ${C},18`, fill: '#e0a85a' }); svg.append(marker);
+  function pos(i, r, ang) { return [C + r * Math.sin(ang), C - r * Math.cos(ang)]; }
+  const info = h('div', { class: 'dinfo' });
+  function upd() {
+    outer.forEach((t, j) => { const [x, y] = pos(j, 123, j * a); t.setAttribute('x', x); t.setAttribute('y', y); });
+    inner.forEach((t, i) => { const [x, y] = pos(i, 81, (i - shift) * a); t.setAttribute('x', x); t.setAttribute('y', y); });
+    mid.textContent = shift;
+    info.replaceChildren('Verschiebung: ', h('b', null, String(shift)), '   ·   A → ', h('b', null, A[shift % 26]), '   ·   B → ', h('b', null, A[(shift + 1) % 26]), '   ·   C → ', h('b', null, A[(shift + 2) % 26]));
+  }
+  upd();
+  const step = d => { if (locked) return; shift = (shift + d + 26) % 26; upd(); ctx.changed(); };
+  const ok = Array.isArray(p.ziel) ? p.ziel : [p.ziel];
+  return {
+    el: h('div', { class: 'scheibewrap' }, h('p', { class: 'hinweis' }, 'Außen steht das Alphabet, innen der Geheimbuchstabe. Drehe den inneren Ring mit den Pfeilen.'), svg,
+      h('div', { class: 'actions center' }, h('button', { class: 'btn sec', type: 'button', onclick: () => step(-1) }, '◀ −1'), h('button', { class: 'btn sec', type: 'button', onclick: () => step(1) }, '+1 ▶')), info),
+    ready: () => true, check: () => ({ ok: ok.includes(shift) }),
+    reveal() { shift = ok[0]; upd(); }, fill() { shift = ok[0]; upd(); }, lock() { locked = true; },
+    wrong() { svg.classList.add('shake'); setTimeout(() => svg.classList.remove('shake'), 500); }
+  };
+};
+
+/* ---------- Zahlenschloss ---------- */
+PZ.schloss = function (p, ctx) {
+  const n = p.code.length; const v = p.code.map(() => 0); let locked = false;
+  const digs = v.map(() => h('div', { class: 'rad' }));
+  function upd() { digs.forEach((d, i) => d.textContent = v[i]); }
+  const col = i => h('div', { class: 'radsp' }, h('button', { class: 'rbtn', type: 'button', 'aria-label': 'höher', onclick: () => { if (locked) return; v[i] = (v[i] + 1) % 10; upd(); ctx.changed(); } }, '▲'), digs[i],
+    h('button', { class: 'rbtn', type: 'button', 'aria-label': 'tiefer', onclick: () => { if (locked) return; v[i] = (v[i] + 9) % 10; upd(); ctx.changed(); } }, '▼'));
+  upd();
+  return {
+    el: h('div', { class: 'schlosswrap' }, h('p', { class: 'hinweis' }, 'Stelle die Ziffernräder ein. Tippe auf ▲ oder ▼.'), h('div', { class: 'schloss' }, v.map((_, i) => col(i)))),
+    ready: () => true, check: () => ({ ok: v.every((x, i) => x === p.code[i]) }),
+    reveal() { p.code.forEach((x, i) => v[i] = x); upd(); }, fill() { p.code.forEach((x, i) => v[i] = x); upd(); }, lock() { locked = true; },
+    wrong() { const e = document.querySelector('.schloss'); if (e) { e.classList.add('shake'); setTimeout(() => e.classList.remove('shake'), 500); } }
+  };
+};
