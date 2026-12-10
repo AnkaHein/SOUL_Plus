@@ -1,0 +1,129 @@
+{
+ "kap": 1,
+ "stufe": "schwer",
+ "titel": "Das Gradnetz der Erde",
+ "auftrag": "Linien, die man nicht sieht.",
+ "woerter": 20,
+ "material": [
+  {
+   "kopf": "Frau Breite erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen im Kartenhaus!",
+     "Der erste Raum ist ein Netz aus Linien.",
+     "Das Schloss will wissen, wie das Gradnetz aufgebaut ist."
+    ]
+   ],
+   "person": "breite"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Was ist das Gradnetz der Erde?",
+   "optionen": [
+    "Ein gedachtes Liniennetz aus Breiten- und Längenkreisen",
+    "Ein Netz aus Straßen und Schienen",
+    "Ein echtes Netz auf dem Meeresboden"
+   ],
+   "richtig": 0,
+   "hilfe1": "Es hilft bei der Ortsbestimmung.",
+   "spur": false,
+   "rtyp": "Gradnetz"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was teilt der Äquator die Erde in?",
+   "optionen": [
+    "Vier gleiche Teile",
+    "Eine östliche und eine westliche Hälfte",
+    "Eine Nord- und eine Südhalbkugel"
+   ],
+   "richtig": 2,
+   "hilfe1": "Er liegt bei 0° Breite.",
+   "spur": false,
+   "rtyp": "Äquator"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Durch welche Stadt verläuft der Nullmeridian?",
+   "optionen": [
+    "Greenwich bei London",
+    "Berlin",
+    "New York"
+   ],
+   "richtig": 0,
+   "hilfe1": "Er teilt die Erde in Ost und West.",
+   "spur": false,
+   "rtyp": "Nullmeridian"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Linie liegt auf welcher Breite? Ordne zu.",
+   "personen": [
+    {
+     "name": "0°"
+    },
+    {
+     "name": "23,5° N und S"
+    },
+    {
+     "name": "66,5° N und S"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Wendekreise",
+     "richtig": 1
+    },
+    {
+     "text": "Äquator",
+     "richtig": 0
+    },
+    {
+     "text": "Polarkreise",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Der Äquator ist der längste Breitenkreis.",
+   "hilfe2": "Die Polarkreise liegen nah an den Polen.",
+   "spur": false,
+   "rtyp": "Besondere Breitenkreise"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Breitenkreis oder Längenkreis? Ordne zu.",
+   "personen": [
+    {
+     "name": "Breitenkreise"
+    },
+    {
+     "name": "Längenkreise"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Verlaufen vom Nordpol zum Südpol",
+     "richtig": 1
+    },
+    {
+     "text": "Reichen bis 180° O oder W",
+     "richtig": 1
+    },
+    {
+     "text": "Reichen von 0° bis 90° N oder S",
+     "richtig": 0
+    },
+    {
+     "text": "Verlaufen parallel zum Äquator",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Breitenkreise werden zu den Polen kürzer.",
+   "hilfe2": "Längenkreise treffen sich an den Polen.",
+   "spur": true,
+   "rtyp": "Breite und Länge"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "kap": 3,
+ "stufe": "schwer",
+ "titel": "Zeitzonen der Erde",
+ "auftrag": "Überall ist es eine andere Uhrzeit.",
+ "woerter": 16,
+ "material": [
+  {
+   "kopf": "Frau Breite erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im Uhrenraum zeigt jede Uhr eine andere Zeit.",
+     "Das Schloss will wissen, wie du Zeitunterschiede berechnest."
+    ]
+   ],
+   "person": "breite"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "In wie viele Zeitzonen ist die Erde eingeteilt?",
+   "richtig": 24,
+   "einheit": "Zeitzonen",
+   "hilfe1": "Die Erde dreht sich in 24 Stunden einmal um sich selbst.",
+   "spur": false,
+   "rtyp": "Zeitzonen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Es ist 14:00 Uhr in Berlin (UTC+1). Welche volle Stunde zeigt die Uhr in Tokio (UTC+9)? Gib die Stunde im 24-Stunden-Format an.",
+   "richtig": 22,
+   "hilfe1": "Der Unterschied beträgt 8 Stunden.",
+   "hilfe2": "Tokio liegt weiter östlich, also später.",
+   "spur": false,
+   "rtyp": "Zeit berechnen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Du telefonierst um 18:00 Uhr in Berlin (UTC+1) mit einer Freundin in New York (UTC−5). Wie viel Uhr ist es dort?",
+   "richtig": 12,
+   "einheit": "Uhr",
+   "hilfe1": "Der Unterschied beträgt 6 Stunden.",
+   "hilfe2": "New York liegt westlich, also früher.",
+   "spur": false,
+   "rtyp": "Zeit berechnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was bedeutet UTC+3 in Moskau?",
+   "optionen": [
+    "Es ist dort immer 3 Uhr.",
+    "Die Ortszeit ist 3 Stunden später als die Weltzeit.",
+    "Die Ortszeit ist 3 Stunden früher als die Weltzeit."
+   ],
+   "richtig": 1,
+   "hilfe1": "Plus bedeutet später als UTC.",
+   "spur": false,
+   "rtyp": "UTC"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Längengrade umfasst eine Zeitzone etwa?",
+   "richtig": 15,
+   "einheit": "Längengrade",
+   "hilfe1": "360 Grad geteilt durch 24 Stunden.",
+   "spur": true,
+   "rtyp": "Zeitzonen"
+  }
+ ]
+}

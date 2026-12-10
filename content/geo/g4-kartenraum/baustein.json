@@ -1,0 +1,104 @@
+{
+ "id": "g4-kartenraum",
+ "kurz": "g4",
+ "fach": "geo",
+ "sprache": "de",
+ "stufe": "schwer",
+ "klasse": 7,
+ "hinweis": true,
+ "titel": "Expedition Globus",
+ "untertitel": "Klasse 7 · Orientierung auf der Erde: Sechs Räume im Kartenhaus",
+ "kachel": "assets/bausteine/g4.webp",
+ "labels": {
+  "kap": "Raum",
+  "kaps": "Räume",
+  "spur": "Raum-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "GLOBUS",
+ "einleitung": "Willkommen im Kartenhaus der Expedition Globus! Über Nacht ist die Technik ausgefallen, und alle Räume sind verriegelt. Kartografin Frau Breite und Navigator Herr Länge brauchen deine Hilfe. Sechs Räume müssen geöffnet werden, und in jedem wartet ein Rätsel rund um Gradnetz, Zeitzonen, Sonne und Klima. Du kennst dich damit schon aus. Jeder Raum gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "breite": {
+   "name": "Frau Breite",
+   "rolle": "Kartografin",
+   "img": "assets/figuren/breite.webp"
+  },
+  "laenge": {
+   "name": "Herr Länge",
+   "rolle": "Navigator",
+   "img": "assets/figuren/laenge.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Kompi",
+  "img": "assets/hilfe/kompi.webp",
+  "emoji": "🧭",
+  "jubel": [
+   "Kompi dreht sich im Kreis vor Freude!",
+   "Gut gemacht, Entdecker!",
+   "Raum geöffnet!",
+   "Das war spitze!",
+   "Du bist ein echter Weltenbummler!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Das Gradnetz der Erde",
+   "teaser": "Linien, die man nicht sieht.",
+   "begruessung": "Ich bin Kompi. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Der erste Raum ist offen!",
+   "buchstabe": "G",
+   "bild": "assets/kapitel/g4-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Koordinaten und GPS",
+   "teaser": "Die Zahlenadresse jedes Ortes.",
+   "begruessung": "Breite vor Länge, immer.",
+   "ende": "Der Koordinatenraum ist frei.",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/g4-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Zeitzonen der Erde",
+   "teaser": "Überall ist es eine andere Uhrzeit.",
+   "begruessung": "Rechne mit UTC.",
+   "ende": "Der Uhrenraum ist offen.",
+   "buchstabe": "O",
+   "bild": "assets/kapitel/g4-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Sonne und Jahreszeiten",
+   "teaser": "Warum die Sonne mal hoch, mal tief steht.",
+   "begruessung": "Denke an die geneigte Erdachse.",
+   "ende": "Der Sonnenraum ist frei.",
+   "buchstabe": "B",
+   "bild": "assets/kapitel/g4-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Erdinneres und Klimazonen",
+   "teaser": "Von tief unten bis zum Himmel.",
+   "begruessung": "Von außen nach innen und vom Äquator zu den Polen.",
+   "ende": "Der Gesteinsraum ist offen.",
+   "buchstabe": "U",
+   "bild": "assets/kapitel/g4-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Klimadiagramm und Weltkarten",
+   "teaser": "Zahlen lesen und Karten prüfen.",
+   "begruessung": "Der letzte Raum! Gleich ist alles geschafft.",
+   "ende": "Das Kartenhaus leuchtet wieder!",
+   "buchstabe": "S",
+   "bild": "assets/kapitel/g4-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Expedition Globus: gerettet!",
+  "text": "Alle sechs Räume sind offen. Das Lösungswort lautet GLOBUS. Frau Breite, Herr Länge und Kompi danken dir für die Rettung!"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "kap": 6,
+ "stufe": "schwer",
+ "titel": "Klimadiagramm und Weltkarten",
+ "auftrag": "Zahlen lesen und Karten prüfen.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Herr Länge berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im letzten Raum hängen ein Klimadiagramm und zwei Weltkarten.",
+     "Das Schloss will wissen, ob du Daten liest und Karten kritisch prüfst."
+    ]
+   ],
+   "person": "laenge"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die vier Schritte zur Auswertung eines Klimadiagramms in die richtige Reihenfolge.",
+   "items": [
+    "Orientieren",
+    "Ablesen und Berechnen",
+    "Beschreiben",
+    "Begründen und Zuordnen"
+   ],
+   "hilfe1": "Zuerst schaust du, wo der Ort liegt.",
+   "hilfe2": "Die Zuordnung zur Klimazone kommt zuletzt.",
+   "spur": false,
+   "rtyp": "Klimadiagramm"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was zeigt ein Klimadiagramm?",
+   "optionen": [
+    "Die Höhe aller Berge der Erde",
+    "Temperatur und Niederschlag eines Ortes im Jahresverlauf",
+    "Die Einwohnerzahl eines Ortes"
+   ],
+   "richtig": 1,
+   "hilfe1": "Die Kurve und die Säulen gehören dazu.",
+   "spur": false,
+   "rtyp": "Klimadiagramm"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum wirkt Grönland auf der Mercator-Karte fast so groß wie Afrika?",
+   "optionen": [
+    "Grönland ist wirklich so groß wie Afrika.",
+    "Die Karte zeigt nur das Wetter.",
+    "Gebiete nahe der Pole werden stark vergrößert dargestellt."
+   ],
+   "richtig": 2,
+   "hilfe1": "Es ist eine Verzerrung durch die Projektion.",
+   "spur": false,
+   "rtyp": "Verzerrung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Karte eignet sich besser für Flächenvergleiche?",
+   "optionen": [
+    "Keine Karte, nur der Kompass",
+    "Die Equal-Earth-Karte",
+    "Die Mercator-Karte"
+   ],
+   "richtig": 1,
+   "hilfe1": "Hier stimmen die Größenverhältnisse.",
+   "spur": false,
+   "rtyp": "Weltkarten"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Temperaturkurve oder Niederschlagssäulen? Ordne zu.",
+   "personen": [
+    {
+     "name": "Temperaturkurve"
+    },
+    {
+     "name": "Niederschlagssäulen"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Zeigen die Regenmenge in mm",
+     "richtig": 1
+    },
+    {
+     "text": "Zeigt die Wärme in °C",
+     "richtig": 0
+    },
+    {
+     "text": "Wird als Linie gezeichnet",
+     "richtig": 0
+    },
+    {
+     "text": "Werden als Balken gezeichnet",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Die Kurve ist rot, die Säulen sind blau.",
+   "hilfe2": "Die Regenmenge misst man in Millimetern.",
+   "spur": true,
+   "rtyp": "Klimadiagramm lesen"
+  }
+ ]
+}

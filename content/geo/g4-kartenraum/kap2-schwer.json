@@ -1,0 +1,107 @@
+{
+ "kap": 2,
+ "stufe": "schwer",
+ "titel": "Koordinaten und GPS",
+ "auftrag": "Die Zahlenadresse jedes Ortes.",
+ "woerter": 23,
+ "material": [
+  {
+   "kopf": "Herr Länge berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Auf dem Bildschirm erscheinen nur Zahlen und Buchstaben.",
+     "Das Schloss will wissen, wie man Koordinaten liest und was GPS damit zu tun hat."
+    ]
+   ],
+   "person": "laenge"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "In welcher Reihenfolge schreibt man geografische Koordinaten?",
+   "optionen": [
+    "Beliebig, das ist egal",
+    "Zuerst die Länge, dann die Breite",
+    "Zuerst die Breite, dann die Länge"
+   ],
+   "richtig": 2,
+   "hilfe1": "Merke: Breite vor Länge.",
+   "spur": false,
+   "rtyp": "Koordinaten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was bedeutet 52° N / 13° O?",
+   "optionen": [
+    "52 Grad nördlicher Breite und 13 Grad östlicher Länge",
+    "52 Grad östlicher Breite und 13 Grad nördlicher Länge",
+    "52 Grad südlicher Länge und 13 Grad westlicher Breite"
+   ],
+   "richtig": 0,
+   "hilfe1": "N gehört zur Breite, O zur Länge.",
+   "spur": false,
+   "rtyp": "Koordinaten lesen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Stadt liegt bei 52° N / 13° O?",
+   "optionen": [
+    "Kapstadt",
+    "Berlin",
+    "Tokio"
+   ],
+   "richtig": 1,
+   "hilfe1": "Es ist die Hauptstadt Deutschlands.",
+   "spur": false,
+   "rtyp": "Koordinaten lesen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie bestimmt dein Handy seinen Standort mit GPS?",
+   "optionen": [
+    "Es misst die Temperatur der Luft.",
+    "Es fragt den nächsten Briefkasten.",
+    "Es nutzt Satelliten und Koordinaten."
+   ],
+   "richtig": 2,
+   "hilfe1": "Das Prinzip baut auf dem Gradnetz auf.",
+   "spur": false,
+   "rtyp": "GPS"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Koordinaten gehören zu welcher Stadt? Ordne zu.",
+   "personen": [
+    {
+     "name": "Reykjavík"
+    },
+    {
+     "name": "Nairobi"
+    },
+    {
+     "name": "Sydney"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "1° S / 37° O",
+     "richtig": 1
+    },
+    {
+     "text": "64° N / 22° W",
+     "richtig": 0
+    },
+    {
+     "text": "34° S / 151° O",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Island liegt weit im Norden.",
+   "hilfe2": "Nairobi liegt fast am Äquator.",
+   "spur": true,
+   "rtyp": "Koordinaten lesen"
+  }
+ ]
+}

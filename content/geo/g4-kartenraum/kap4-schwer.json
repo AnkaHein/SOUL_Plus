@@ -1,0 +1,129 @@
+{
+ "kap": 4,
+ "stufe": "schwer",
+ "titel": "Sonne und Jahreszeiten",
+ "auftrag": "Warum die Sonne mal hoch, mal tief steht.",
+ "woerter": 23,
+ "material": [
+  {
+   "kopf": "Herr Länge berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im Sonnenraum scheint eine Lampe mal flach, mal steil.",
+     "Das Schloss will wissen, warum die Sonne unterschiedlich wärmt und wie die Jahreszeiten entstehen."
+    ]
+   ],
+   "person": "laenge"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wie ist die Wirkung der Sonnenstrahlen, wenn sie steil auf die Erde treffen?",
+   "optionen": [
+    "Die Strahlen verschwinden.",
+    "Die Energie bündelt sich auf einer kleinen Fläche.",
+    "Die Energie verteilt sich auf eine große Fläche."
+   ],
+   "richtig": 1,
+   "hilfe1": "Denke an die Taschenlampe auf dem weißen Blatt.",
+   "spur": false,
+   "rtyp": "Einfallswinkel"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Zone liegt zwischen welchen Linien? Ordne zu.",
+   "personen": [
+    {
+     "name": "Tropenzone"
+    },
+    {
+     "name": "Gemäßigte Zone"
+    },
+    {
+     "name": "Polarzone"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Zwischen Wende- und Polarkreis",
+     "richtig": 1
+    },
+    {
+     "text": "Zwischen den Wendekreisen",
+     "richtig": 0
+    },
+    {
+     "text": "Jenseits der Polarkreise",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Der Äquator liegt in der Mitte der Tropen.",
+   "hilfe2": "Deutschland liegt in der gemäßigten Zone.",
+   "spur": false,
+   "rtyp": "Beleuchtungszonen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Polartag oder Polarnacht? Ordne zu.",
+   "personen": [
+    {
+     "name": "Polartag"
+    },
+    {
+     "name": "Polarnacht"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Südpol am 21. Juni",
+     "richtig": 1
+    },
+    {
+     "text": "Südpol am 21. Dezember",
+     "richtig": 0
+    },
+    {
+     "text": "Nordpol am 21. Juni",
+     "richtig": 0
+    },
+    {
+     "text": "Nordpol am 21. Dezember",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Zugeneigte Halbkugeln haben dauerhaft Licht.",
+   "hilfe2": "Im Nordwinter ist der Norden von der Sonne abgewandt.",
+   "spur": false,
+   "rtyp": "Polartag und Polarnacht"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum gibt es Jahreszeiten?",
+   "optionen": [
+    "Die Erdachse ist geneigt und die Erde umkreist die Sonne.",
+    "Die Erde ist im Sommer näher an der Sonne.",
+    "Die Sonne schaltet ihre Leistung um."
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Neigung beträgt etwa 23,4°.",
+   "spur": false,
+   "rtyp": "Jahreszeiten"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die vier Eckpunkte des Sonnenjahres in die Reihenfolge des Kalenderjahres.",
+   "items": [
+    "Wintersonnenwende (21. Dezember)",
+    "Frühlings-Äquinoktium (20. März)",
+    "Sommersonnenwende (21. Juni)",
+    "Herbst-Äquinoktium (22. September)"
+   ],
+   "hilfe1": "Das Jahr beginnt im Winter.",
+   "hilfe2": "Der Sommer liegt in der Mitte.",
+   "spur": true,
+   "rtyp": "Sonnenjahr"
+  }
+ ]
+}

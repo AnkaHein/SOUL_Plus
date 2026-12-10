@@ -1,0 +1,109 @@
+{
+ "kap": 5,
+ "stufe": "schwer",
+ "titel": "Erdinneres und Klimazonen",
+ "auftrag": "Von tief unten bis zum Himmel.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Frau Breite erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Der Gesteinsraum enthält ein aufgeschnittenes Erdmodell.",
+     "Das Schloss will wissen, wie die Erde aufgebaut ist und wie das Klima verteilt ist."
+    ]
+   ],
+   "person": "breite"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Erdschalen in die Reihenfolge von außen nach innen.",
+   "items": [
+    "Erdkruste",
+    "Erdmantel",
+    "Äußerer Erdkern",
+    "Innerer Erdkern"
+   ],
+   "hilfe1": "Du gehst vom Boden nach unten.",
+   "hilfe2": "Der innere Kern liegt im Zentrum.",
+   "spur": false,
+   "rtyp": "Schalenbau"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Erdschale ist flüssig?",
+   "optionen": [
+    "Der innere Erdkern",
+    "Der äußere Erdkern",
+    "Die Erdkruste"
+   ],
+   "richtig": 1,
+   "hilfe1": "Er besteht vor allem aus Eisen und Nickel.",
+   "spur": false,
+   "rtyp": "Schalenbau"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum ist der innere Erdkern trotz großer Hitze fest?",
+   "optionen": [
+    "Weil dort ein gewaltiger Druck herrscht",
+    "Weil er mit Eis überzogen ist",
+    "Weil dort die Sonne nicht hinkommt"
+   ],
+   "richtig": 0,
+   "hilfe1": "Nach innen nehmen Temperatur und Druck zu.",
+   "spur": false,
+   "rtyp": "Erdkern"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum nehmen die Temperaturen vom Äquator zu den Polen allgemein ab?",
+   "optionen": [
+    "Die Pole haben mehr Wolken als der Äquator.",
+    "Die Pole sind weiter vom Erdkern entfernt.",
+    "Die Sonnenstrahlen treffen zu den Polen hin immer flacher auf."
+   ],
+   "richtig": 2,
+   "hilfe1": "Flache Strahlen verteilen sich auf eine große Fläche.",
+   "spur": false,
+   "rtyp": "Klimazonen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Kontinentale oder ozeanische Kruste? Ordne zu.",
+   "personen": [
+    {
+     "name": "Kontinentale Kruste"
+    },
+    {
+     "name": "Ozeanische Kruste"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Besteht aus Basalt und Gabbro",
+     "richtig": 1
+    },
+    {
+     "text": "Dünner und jünger",
+     "richtig": 1
+    },
+    {
+     "text": "Dicker und älter",
+     "richtig": 0
+    },
+    {
+     "text": "Besteht aus Granit und Gneis",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Kruste unter dem Meer ist dünn.",
+   "hilfe2": "Basalt ist dunkles Gestein.",
+   "spur": true,
+   "rtyp": "Krustentypen"
+  }
+ ]
+}
