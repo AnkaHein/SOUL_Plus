@@ -1,0 +1,105 @@
+{
+ "kap": 1,
+ "stufe": "mittel",
+ "titel": "Länder in der Mitte",
+ "auftrag": "Die Nachbarn Deutschlands.",
+ "woerter": 22,
+ "material": [
+  {
+   "kopf": "Frau Schiene erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen im Europa-Express!",
+     "Der erste Waggon steht in der Mitte Europas.",
+     "Das Türschloss will wissen, welche Länder du rund um Deutschland kennst."
+    ]
+   ],
+   "person": "schiene"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welches Land grenzt im Süden an Deutschland?",
+   "optionen": [
+    "Niederlande",
+    "Österreich",
+    "Dänemark"
+   ],
+   "richtig": 1,
+   "hilfe1": "Schau auf die Karte: Wo liegt Dänemark, wo liegt Österreich?",
+   "spur": false,
+   "rtyp": "Nachbarländer"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welches Land grenzt im Norden an Deutschland?",
+   "optionen": [
+    "Dänemark",
+    "Schweiz",
+    "Österreich"
+   ],
+   "richtig": 0,
+   "hilfe1": "Der Norden ist oben auf der Karte.",
+   "spur": false,
+   "rtyp": "Nachbarländer"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Zeilen hat die Tabelle, die du auf A2 mit Ländern und Hauptstädten in dein Heft gezeichnet hast?",
+   "richtig": 47,
+   "einheit": "Zeilen",
+   "hilfe1": "Es sind mehr als vierzig.",
+   "hilfe2": "Es sind weniger als fünfzig.",
+   "spur": false,
+   "rtyp": "Länder zählen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie heißt die Hauptstadt der Schweiz?",
+   "optionen": [
+    "Warschau",
+    "Madrid",
+    "Bern"
+   ],
+   "richtig": 2,
+   "hilfe1": "Es ist eine kurze Stadt mit vier Buchstaben.",
+   "spur": false,
+   "rtyp": "Hauptstädte"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Hauptstadt gehört zu welchem Land? Ordne zu.",
+   "personen": [
+    {
+     "name": "Frankreich"
+    },
+    {
+     "name": "Polen"
+    },
+    {
+     "name": "Österreich"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Wien",
+     "richtig": 2
+    },
+    {
+     "text": "Warschau",
+     "richtig": 1
+    },
+    {
+     "text": "Paris",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Paris ist weltbekannt.",
+   "hilfe2": "Wien liegt an der Donau.",
+   "spur": true,
+   "rtyp": "Hauptstädte zuordnen"
+  }
+ ]
+}

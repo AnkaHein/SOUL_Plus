@@ -1,0 +1,131 @@
+{
+ "kap": 4,
+ "stufe": "mittel",
+ "titel": "Wind und Relief",
+ "auftrag": "Warum ist es auf dem Berg anders als im Tal?",
+ "woerter": 28,
+ "material": [
+  {
+   "kopf": "Herr Barometer berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das vierte Deck ist das Wetterdeck.",
+     "Wind und Berge verändern das Klima.",
+     "Zwei Diagramme zeigen München und die Zugspitze.",
+     "Das Schloss will wissen, was du daraus lesen kannst."
+    ]
+   ],
+   "person": "barometer"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "München oder Zugspitze? Ordne zu.",
+   "personen": [
+    {
+     "name": "München"
+    },
+    {
+     "name": "Zugspitze"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Weniger Niederschlag",
+     "richtig": 0
+    },
+    {
+     "text": "Mehr Niederschlag",
+     "richtig": 1
+    },
+    {
+     "text": "Kälter",
+     "richtig": 1
+    },
+    {
+     "text": "Wärmer",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Auf Bergen ist es kälter.",
+   "hilfe2": "Auf der Zugspitze fällt viel Schnee und Regen.",
+   "spur": false,
+   "rtyp": "Klimadiagramme vergleichen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum ist es auf der Zugspitze kälter als in München?",
+   "optionen": [
+    "Die Zugspitze liegt direkt am Meer.",
+    "Mit der Höhe wird es kälter.",
+    "Die Zugspitze liegt näher am Äquator."
+   ],
+   "richtig": 1,
+   "hilfe1": "Denke an hohe Berge im Sommer.",
+   "spur": false,
+   "rtyp": "Relief"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was ist an der norwegischen Küste im Winter der Fall?",
+   "optionen": [
+    "Sie bleibt eisfrei.",
+    "Sie ist fest zugefroren.",
+    "Es herrscht Polarnacht ohne Wasser."
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Küste wird vom warmen Wasser erwärmt.",
+   "spur": false,
+   "rtyp": "Skandinavien"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum ist es an der norwegischen Küste wärmer als an der nördlichen Ostsee?",
+   "optionen": [
+    "Dort ist es näher am Äquator.",
+    "Dort scheint nachts die Sonne.",
+    "Der Golfstrom erwärmt die Luft."
+   ],
+   "richtig": 2,
+   "hilfe1": "Warmes Wasser kommt aus dem Süden.",
+   "spur": false,
+   "rtyp": "Skandinavien"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Luv oder Lee? Ordne zu.",
+   "personen": [
+    {
+     "name": "Luv-Seite"
+    },
+    {
+     "name": "Lee-Seite"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Dem Wind abgewandt",
+     "richtig": 1
+    },
+    {
+     "text": "Windgeschützte Seite",
+     "richtig": 1
+    },
+    {
+     "text": "Hier trifft der Wind zuerst auf das Gebirge",
+     "richtig": 0
+    },
+    {
+     "text": "Dem Wind zugewandt",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Luv ist die Seite, von der der Wind kommt.",
+   "hilfe2": "Lee ist die Seite im Windschatten.",
+   "spur": true,
+   "rtyp": "Wind und Relief"
+  }
+ ]
+}

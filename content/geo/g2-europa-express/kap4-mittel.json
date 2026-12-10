@@ -1,0 +1,135 @@
+{
+ "kap": 4,
+ "stufe": "mittel",
+ "titel": "Name, Kultur und Landschaften",
+ "auftrag": "Woher hat Europa seinen Namen?",
+ "woerter": 24,
+ "material": [
+  {
+   "kopf": "Herr Fahrplan berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Der vierte Waggon ist der Sagenwagen.",
+     "Alte Wandbilder erzählen, woher Europa seinen Namen hat.",
+     "Außerdem hängen Bilder von Gerichten und Landschaften an der Wand."
+    ]
+   ],
+   "person": "fahrplan"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "In welches Tier verwandelte sich Zeus in der Sage, um Europa zu entführen?",
+   "optionen": [
+    "In einen schwarzen Wal",
+    "In einen grünen Frosch",
+    "In einen weißen Stier"
+   ],
+   "richtig": 2,
+   "hilfe1": "Das Tier war sanftmütig und harmlos.",
+   "hilfe2": "Europa stieg auf seinen Rücken.",
+   "spur": false,
+   "rtyp": "Europa-Sage"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wohin entführte Zeus die Königstochter Europa?",
+   "optionen": [
+    "In die Antarktis",
+    "Nach Kreta",
+    "Auf den Mond"
+   ],
+   "richtig": 1,
+   "hilfe1": "Es ging über das Meer.",
+   "hilfe2": "Kreta ist eine Mittelmeerinsel.",
+   "spur": false,
+   "rtyp": "Europa-Sage"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welches Merkmal gehört zu welcher Großlandschaft? Ordne zu.",
+   "personen": [
+    {
+     "name": "Tiefland"
+    },
+    {
+     "name": "Mittelgebirge"
+    },
+    {
+     "name": "Hochgebirge"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Eben bis hügelig",
+     "richtig": 0
+    },
+    {
+     "text": "Abgerundete Berge",
+     "richtig": 1
+    },
+    {
+     "text": "Höhen bis 200 m",
+     "richtig": 0
+    },
+    {
+     "text": "Schroffe Felsen",
+     "richtig": 2
+    },
+    {
+     "text": "Höhen über 2000 m",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Das Tiefland ist flach.",
+   "hilfe2": "Hochgebirge sind sehr hoch.",
+   "spur": false,
+   "rtyp": "Großlandschaften"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Ab wie vielen Metern Höhe spricht man von einem Hochgebirge?",
+   "richtig": 2000,
+   "einheit": "Meter",
+   "hilfe1": "Es sind mehr als tausend Meter.",
+   "hilfe2": "Es ist eine runde Zahl mit drei Nullen.",
+   "spur": false,
+   "rtyp": "Großlandschaften"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welches Gericht gehört zu welchem Land? Ordne zu.",
+   "personen": [
+    {
+     "name": "Spanien"
+    },
+    {
+     "name": "Italien"
+    },
+    {
+     "name": "Tschechien"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Svíčková mit Knödeln",
+     "richtig": 2
+    },
+    {
+     "text": "Spaghetti alla napoletana",
+     "richtig": 1
+    },
+    {
+     "text": "Paella",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Denke an A5 aus Station 4.",
+   "hilfe2": "Paella wird mit Reis gekocht.",
+   "spur": true,
+   "rtyp": "Gerichte zuordnen"
+  }
+ ]
+}

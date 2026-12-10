@@ -1,0 +1,128 @@
+{
+ "kap": 3,
+ "stufe": "mittel",
+ "titel": "Inseln und Halbinseln",
+ "auftrag": "Vom Nordatlantik bis zum Balkan.",
+ "woerter": 24,
+ "material": [
+  {
+   "kopf": "Frau Schiene erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Der dritte Waggon ist der Küstenwagen.",
+     "Draußen ziehen Meer und Inseln vorbei.",
+     "Das Schloss will wissen, welche Halbinseln du von der Karte A3 kennst."
+    ]
+   ],
+   "person": "schiene"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welche Halbinsel liegt im Südwesten Europas und gehört zu Spanien und Portugal?",
+   "optionen": [
+    "Die Iberische Halbinsel",
+    "Der Balkan",
+    "Die Skandinavische Halbinsel"
+   ],
+   "richtig": 0,
+   "hilfe1": "Spanien und Portugal liegen im Südwesten.",
+   "spur": false,
+   "rtyp": "Halbinseln"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Auf welcher Halbinsel liegt Italien?",
+   "optionen": [
+    "Auf den Britischen Inseln",
+    "Auf der Apenninen-Halbinsel",
+    "Auf der Skandinavischen Halbinsel"
+   ],
+   "richtig": 1,
+   "hilfe1": "Sie ragt wie ein Stiefel ins Mittelmeer.",
+   "spur": false,
+   "rtyp": "Halbinseln"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Inseln und Halbinseln hast du auf dem Arbeitsblatt A3 (Station 3) mit Nummern gekennzeichnet?",
+   "richtig": 6,
+   "einheit": "Inseln und Halbinseln",
+   "hilfe1": "Es sind weniger als zehn.",
+   "hilfe2": "Es sind mehr als vier.",
+   "spur": false,
+   "rtyp": "Karte A3"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Auf welcher Halbinsel im hohen Norden liegen Norwegen und Schweden?",
+   "optionen": [
+    "Auf der Iberischen Halbinsel",
+    "Auf dem Balkan",
+    "Auf der Skandinavischen Halbinsel"
+   ],
+   "richtig": 2,
+   "hilfe1": "Der Norden ist kalt.",
+   "spur": false,
+   "rtyp": "Halbinseln"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welches Land gehört zu welcher Insel oder Halbinsel? Ordne zu.",
+   "personen": [
+    {
+     "name": "Iberische Halbinsel"
+    },
+    {
+     "name": "Skandinavische Halbinsel"
+    },
+    {
+     "name": "Britische Inseln"
+    },
+    {
+     "name": "Balkan"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Irland",
+     "richtig": 2
+    },
+    {
+     "text": "Großbritannien",
+     "richtig": 2
+    },
+    {
+     "text": "Norwegen",
+     "richtig": 1
+    },
+    {
+     "text": "Portugal",
+     "richtig": 0
+    },
+    {
+     "text": "Serbien",
+     "richtig": 3
+    },
+    {
+     "text": "Albanien",
+     "richtig": 3
+    },
+    {
+     "text": "Schweden",
+     "richtig": 1
+    },
+    {
+     "text": "Spanien",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Denke an die Karte mit den Nummern 1 bis 6.",
+   "hilfe2": "Irland und Großbritannien sind Inseln.",
+   "spur": true,
+   "rtyp": "Inseln und Halbinseln sortieren"
+  }
+ ]
+}

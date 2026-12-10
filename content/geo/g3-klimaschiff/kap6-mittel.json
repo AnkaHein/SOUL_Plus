@@ -1,0 +1,104 @@
+{
+ "kap": 6,
+ "stufe": "mittel",
+ "titel": "Klimawandel und Metropolen",
+ "auftrag": "Das Oberdeck mit Blick auf die Städte.",
+ "woerter": 27,
+ "material": [
+  {
+   "kopf": "Herr Barometer berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das ist das letzte Deck!",
+     "Es ist das Oberdeck mit Blick auf Städte und auf das Meer.",
+     "Das Schloss fragt nach dem Klimawandel und nach den Metropolen."
+    ]
+   ],
+   "person": "barometer"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Was beschreibt der Klimawandel?",
+   "optionen": [
+    "Die langfristige Veränderung des Klimas auf der Erde.",
+    "Das Wetter von morgen.",
+    "Den Wechsel von Tag und Nacht."
+   ],
+   "richtig": 0,
+   "hilfe1": "Es geht um viele Jahre.",
+   "spur": false,
+   "rtyp": "Klimawandel"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was zeigt der ökologische Fußabdruck?",
+   "optionen": [
+    "Wo ein Tier durch den Schnee gelaufen ist.",
+    "Wie stark unser Lebensstil die Natur belastet.",
+    "Wie groß unsere Schuhe sind."
+   ],
+   "richtig": 1,
+   "hilfe1": "Es geht um dein Verhalten im Alltag.",
+   "spur": false,
+   "rtyp": "Fußabdruck"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Folge des Klimawandels betrifft den Golfstrom?",
+   "optionen": [
+    "Er trocknet aus.",
+    "Er verwandelt sich in einen Fluss.",
+    "Er könnte langsamer werden."
+   ],
+   "richtig": 2,
+   "hilfe1": "Denke an das Video aus Station 8.",
+   "spur": false,
+   "rtyp": "Golfstrom und Klimawandel"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Aus wie vielen Metropolen (London, Paris, Moskau) durftest du für deinen Flyer wählen?",
+   "richtig": 3,
+   "einheit": "Metropolen",
+   "hilfe1": "Sie sind alle Hauptstädte.",
+   "spur": false,
+   "rtyp": "Metropolen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Metropole gehört zu welcher Beschreibung? Ordne zu.",
+   "personen": [
+    {
+     "name": "London"
+    },
+    {
+     "name": "Paris"
+    },
+    {
+     "name": "Moskau"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Hauptstadt Russlands",
+     "richtig": 2
+    },
+    {
+     "text": "Hauptstadt Frankreichs",
+     "richtig": 1
+    },
+    {
+     "text": "Hauptstadt Großbritanniens",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Das Lehrbuch hat zu jeder Stadt einen Abschnitt.",
+   "hilfe2": "Moskau liegt im Osten.",
+   "spur": true,
+   "rtyp": "Metropolen"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "Der Golfstrom",
+ "auftrag": "Eine warme Strömung im Atlantik.",
+ "woerter": 23,
+ "material": [
+  {
+   "kopf": "Dr. Wolke erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das fünfte Deck liegt direkt über dem Wasser.",
+     "Hier fließt der Golfstrom unter dem Schiff vorbei.",
+     "Das Schloss will alles über Meeresströmungen wissen."
+    ]
+   ],
+   "person": "wolke"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Was sind Meeresströmungen?",
+   "optionen": [
+    "Große Wassermassen, die sich wie Flüsse im Meer bewegen.",
+    "Vulkane unter Wasser.",
+    "Wellen, die an den Strand rollen."
+   ],
+   "richtig": 0,
+   "hilfe1": "Sie fließen im Meer.",
+   "spur": false,
+   "rtyp": "Meeresströmungen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Kraft bewegt Meeresströmungen an der Oberfläche hauptsächlich?",
+   "optionen": [
+    "Der Regen",
+    "Das Mondlicht",
+    "Der Wind"
+   ],
+   "richtig": 2,
+   "hilfe1": "Er weht über das Wasser.",
+   "spur": false,
+   "rtyp": "Meeresströmungen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Strömung bringt warmes Wasser nach Europa und sorgt für ein mildes Klima?",
+   "optionen": [
+    "Der Golfstrom",
+    "Der Humboldtstrom",
+    "Der Nordpolstrom"
+   ],
+   "richtig": 0,
+   "hilfe1": "Sein Name verrät, woher er kommt.",
+   "spur": false,
+   "rtyp": "Golfstrom"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe den Weg des Golfstroms in die richtige Reihenfolge.",
+   "items": [
+    "Seine warmen Wassermassen kommen aus dem Golf von Mexiko.",
+    "Zwischen Kuba und Florida gelangt er in den Atlantik.",
+    "Er fließt entlang der amerikanischen Ostküste.",
+    "Schließlich strömt er in den offenen Atlantik in Richtung Europa."
+   ],
+   "hilfe1": "Der Anfang liegt in einem Golf.",
+   "hilfe2": "Zuletzt erreicht er den offenen Atlantik.",
+   "spur": false,
+   "rtyp": "Verlauf des Golfstroms"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text zum Golfstrom.",
+   "text": "Das Wasser des Golfstroms kommt aus dem Golf von ___. Er bringt ___ Wasser nach Europa und sorgt für ein ___ Klima.",
+   "luecken": [
+    {
+     "optionen": [
+      "Island",
+      "Mexiko",
+      "Alaska"
+     ],
+     "richtig": 1
+    },
+    {
+     "optionen": [
+      "warmes",
+      "kaltes",
+      "salziges Eis"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "eisiges",
+      "trockenes Wüsten",
+      "mildes"
+     ],
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Der Golf liegt in der Nähe von Kuba und Florida.",
+   "hilfe2": "Warmes Wasser macht die Winter mild.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}

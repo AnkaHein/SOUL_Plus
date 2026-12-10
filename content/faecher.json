@@ -31,7 +31,9 @@
  },
  "geo": {
   "bausteine": [
-   "g1-observatorium"
+   "g1-observatorium",
+   "g2-europa-express",
+   "g3-klimaschiff"
   ]
  },
  "lern": {

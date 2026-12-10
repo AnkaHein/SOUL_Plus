@@ -1,0 +1,121 @@
+{
+ "kap": 3,
+ "stufe": "mittel",
+ "titel": "Klima- und Vegetationszonen",
+ "auftrag": "Das Klima bestimmt, was wächst.",
+ "woerter": 20,
+ "material": [
+  {
+   "kopf": "Dr. Wolke erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das dritte Deck ist ein Gewächshaus.",
+     "Es zeigt, welche Pflanzen in welcher Klimazone wachsen.",
+     "Das Schloss fragt nach den Vegetationszonen."
+    ]
+   ],
+   "person": "wolke"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Was ist eine Vegetationszone?",
+   "optionen": [
+    "Eine Zone, in der immer Winter ist.",
+    "Ein Gebiet, in dem nur Tiere leben.",
+    "Ein Gebiet mit ähnlichen Klimabedingungen, in dem ähnliche Pflanzen wachsen."
+   ],
+   "richtig": 2,
+   "hilfe1": "Das Klima bestimmt, welche Pflanzen wachsen.",
+   "spur": false,
+   "rtyp": "Begriff"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum wachsen in der Tundra keine Bäume?",
+   "optionen": [
+    "Der Boden ist gefroren.",
+    "Es regnet zu viel.",
+    "Es ist zu heiß."
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Tundra liegt ganz im Norden.",
+   "spur": false,
+   "rtyp": "Tundra"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Zu welcher Klimazone gehört die Taiga?",
+   "optionen": [
+    "Zur subtropischen Zone",
+    "Zur subpolaren Zone",
+    "Zur Tropenzone"
+   ],
+   "richtig": 1,
+   "hilfe1": "Die Taiga ist ein Nadelwald in kalten Gebieten.",
+   "spur": false,
+   "rtyp": "Taiga"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Klimazonen Europas von Norden nach Süden in die richtige Reihenfolge.",
+   "items": [
+    "Polare Zone",
+    "Subpolare Zone",
+    "Gemäßigte Zone",
+    "Subtropische Zone"
+   ],
+   "hilfe1": "Im hohen Norden ist es am kältesten.",
+   "hilfe2": "Die Subtropen liegen am Mittelmeer.",
+   "spur": false,
+   "rtyp": "Klimazonen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Pflanzen wachsen in welcher Vegetationszone? Ordne zu.",
+   "personen": [
+    {
+     "name": "Tundra"
+    },
+    {
+     "name": "Taiga"
+    },
+    {
+     "name": "Hartlaubgewächse"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Fichten",
+     "richtig": 1
+    },
+    {
+     "text": "Olivenbäume",
+     "richtig": 2
+    },
+    {
+     "text": "Moose",
+     "richtig": 0
+    },
+    {
+     "text": "Korkeichen",
+     "richtig": 2
+    },
+    {
+     "text": "Kiefern",
+     "richtig": 1
+    },
+    {
+     "text": "Flechten",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "In der Tundra wachsen nur niedrige Pflanzen.",
+   "hilfe2": "Die Taiga ist ein Nadelwald.",
+   "spur": true,
+   "rtyp": "Vegetationszonen"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "kap": 1,
+ "stufe": "mittel",
+ "titel": "Die Bewegungen der Erde",
+ "auftrag": "Tag, Nacht und ein ganzes Jahr.",
+ "woerter": 26,
+ "material": [
+  {
+   "kopf": "Dr. Wolke erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen an Bord der Nordstern!",
+     "Das erste Deck ist verriegelt.",
+     "Das Schloss fragt nach den Bewegungen der Erde und danach, wie Tag, Nacht und Jahr entstehen."
+    ]
+   ],
+   "person": "wolke"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "In wie vielen Stunden dreht sich die Erde einmal um die eigene Achse?",
+   "richtig": 24,
+   "einheit": "Stunden",
+   "hilfe1": "So lange dauert ein Tag.",
+   "hilfe2": "Es sind mehr als zwanzig.",
+   "spur": false,
+   "rtyp": "Rotation"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Nach wie vielen Tagen (und noch 6 Stunden) hat die Erde die Sonne einmal umrundet?",
+   "richtig": 365,
+   "einheit": "Tage",
+   "hilfe1": "Es ist die Länge eines Jahres.",
+   "hilfe2": "Es sind mehr als dreihundert.",
+   "spur": false,
+   "rtyp": "Revolution"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum entstehen Tag und Nacht?",
+   "optionen": [
+    "Die Erde dreht sich einmal in 24 Stunden um ihre Achse.",
+    "Die Sonne macht nachts eine Pause.",
+    "Der Mond wirft einen Schatten auf die ganze Erde."
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Sonne beleuchtet immer nur eine Seite der Erde.",
+   "spur": false,
+   "rtyp": "Rotation"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie steht die Erdachse?",
+   "optionen": [
+    "Sie steht völlig senkrecht.",
+    "Es gibt keine Erdachse.",
+    "Sie ist um etwa 23,5 Grad geneigt."
+   ],
+   "richtig": 2,
+   "hilfe1": "Man sagt auch: Die Erdachse steht schräg.",
+   "spur": false,
+   "rtyp": "Erdachse"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Revolution oder Rotation? Ordne zu.",
+   "personen": [
+    {
+     "name": "Revolution"
+    },
+    {
+     "name": "Rotation"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Es entstehen die Jahreszeiten",
+     "richtig": 0
+    },
+    {
+     "text": "Drehung um die eigene Achse",
+     "richtig": 1
+    },
+    {
+     "text": "Dauert 24 Stunden",
+     "richtig": 1
+    },
+    {
+     "text": "Dauert 365 Tage und 6 Stunden",
+     "richtig": 0
+    },
+    {
+     "text": "Bewegung der Erde um die Sonne",
+     "richtig": 0
+    },
+    {
+     "text": "Es entstehen Tag und Nacht",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Die Revolution dauert ein Jahr.",
+   "hilfe2": "Die Rotation dauert einen Tag.",
+   "spur": true,
+   "rtyp": "Erdbewegungen"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Beleuchtungszonen und Jahreszeiten",
+ "auftrag": "Die Sonne steht mal hoch, mal tief.",
+ "woerter": 32,
+ "material": [
+  {
+   "kopf": "Herr Barometer berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das zweite Deck ist das Sonnendeck.",
+     "Hier hängen Bilder der Erde auf ihrer Bahn um die Sonne.",
+     "Das Schloss will wissen, wie hoch die Sonne steht und wie lang die Tage sind."
+    ]
+   ],
+   "person": "barometer"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wo treffen die Sonnenstrahlen das ganze Jahr fast senkrecht auf die Erde?",
+   "optionen": [
+    "Am Südpol",
+    "Am Nordpol",
+    "Am Äquator"
+   ],
+   "richtig": 2,
+   "hilfe1": "Dort herrscht die Tropenzone.",
+   "spur": false,
+   "rtyp": "Beleuchtungszonen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Stunden dauern Tag und Nacht am Äquator ungefähr jeweils?",
+   "richtig": 12,
+   "einheit": "Stunden",
+   "hilfe1": "Beide sind fast gleich lang.",
+   "hilfe2": "Zusammen sind es 24 Stunden.",
+   "spur": false,
+   "rtyp": "Tageslänge"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welcher Zeitpunkt gehört zu welcher Aussage? Ordne zu.",
+   "personen": [
+    {
+     "name": "Sommeranfang"
+    },
+    {
+     "name": "Winteranfang"
+    },
+    {
+     "name": "Frühlings- und Herbstanfang"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Relativ steiler Lichteinfall",
+     "richtig": 0
+    },
+    {
+     "text": "Lichteinstrahlung auf beiden Halbkugeln gleich groß",
+     "richtig": 2
+    },
+    {
+     "text": "Längster Tag und kürzeste Nacht",
+     "richtig": 0
+    },
+    {
+     "text": "Relativ flacher Lichteinfall",
+     "richtig": 1
+    },
+    {
+     "text": "Kürzester Tag und längste Nacht",
+     "richtig": 1
+    },
+    {
+     "text": "Tag ist genauso lang wie die Nacht",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Im Sommer steht die Sonne hoch.",
+   "hilfe2": "Im Winter steht sie tief.",
+   "spur": false,
+   "rtyp": "Jahreszeiten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was bedeutet Polartag?",
+   "optionen": [
+    "Im Sommer geht die Sonne wochenlang nicht unter.",
+    "Es schneit den ganzen Tag.",
+    "Der Tag hat nur eine Stunde."
+   ],
+   "richtig": 0,
+   "hilfe1": "Es ist das Gegenteil von der Polarnacht.",
+   "spur": false,
+   "rtyp": "Polarzone"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Zu welcher Zone passt das Merkmal? Ordne zu.",
+   "personen": [
+    {
+     "name": "Tropenzone"
+    },
+    {
+     "name": "Gemäßigte Zone"
+    },
+    {
+     "name": "Polarzone"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Vier Jahreszeiten",
+     "richtig": 1
+    },
+    {
+     "text": "Polartag und Polarnacht",
+     "richtig": 2
+    },
+    {
+     "text": "Tag und Nacht etwa gleich lang",
+     "richtig": 0
+    },
+    {
+     "text": "Ganzjährig kalt",
+     "richtig": 2
+    },
+    {
+     "text": "Sonne steht im Sommer höher als im Winter",
+     "richtig": 1
+    },
+    {
+     "text": "Ganzjährig heiß, keine Jahreszeiten",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Tropenzone liegt am Äquator.",
+   "hilfe2": "Rund um die Pole ist es sehr kalt.",
+   "spur": true,
+   "rtyp": "Beleuchtungszonen"
+  }
+ ]
+}

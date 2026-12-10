@@ -1,0 +1,131 @@
+{
+ "kap": 6,
+ "stufe": "mittel",
+ "titel": "Das Klimadiagramm",
+ "auftrag": "Der Bordcomputer zeigt ein Diagramm.",
+ "woerter": 20,
+ "material": [
+  {
+   "kopf": "Herr Fahrplan berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das ist der letzte Waggon!",
+     "Der Bordcomputer zeigt ein Klimadiagramm.",
+     "Wenn du es richtig liest, fährt der Zug wieder an."
+    ]
+   ],
+   "person": "fahrplan"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Wie wird im Klimadiagramm was dargestellt? Ordne zu.",
+   "personen": [
+    {
+     "name": "Temperatur"
+    },
+    {
+     "name": "Niederschlag"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Linie",
+     "richtig": 0
+    },
+    {
+     "text": "Blau",
+     "richtig": 1
+    },
+    {
+     "text": "Wird in Grad Celsius gemessen",
+     "richtig": 0
+    },
+    {
+     "text": "Rot",
+     "richtig": 0
+    },
+    {
+     "text": "Säulen",
+     "richtig": 1
+    },
+    {
+     "text": "Wird in Millimetern gemessen",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Auf der Pappe hast du rote und blaue Nadeln benutzt.",
+   "hilfe2": "Rote Nadeln stehen für T.",
+   "spur": false,
+   "rtyp": "Klimadiagramm lesen"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Monate zeigt ein Klimadiagramm?",
+   "richtig": 12,
+   "einheit": "Monate",
+   "hilfe1": "Es zeigt ein ganzes Jahr.",
+   "spur": false,
+   "rtyp": "Klimadiagramm"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Auf der A3-Pappe stehen 2 cm für einen Monat. Für wie viele Grad stehen 2 cm bei der Temperatur?",
+   "richtig": 10,
+   "einheit": "Grad",
+   "hilfe1": "Es ist eine runde Zahl.",
+   "hilfe2": "Es sind weniger als zwanzig.",
+   "spur": false,
+   "rtyp": "Klimadiagramm zeichnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche dieser beiden Städte hast du als Beispiel für ein Klimadiagramm in Europa ausgewertet?",
+   "optionen": [
+    "Athen",
+    "Singapur"
+   ],
+   "richtig": 0,
+   "hilfe1": "Eine Stadt liegt in Europa, die andere in Asien.",
+   "spur": false,
+   "rtyp": "Klimadiagramm"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text zum Klimadiagramm.",
+   "text": "Ein Klimadiagramm zeigt die ___ und den ___ eines Ortes für das ganze ___.",
+   "luecken": [
+    {
+     "optionen": [
+      "Einwohnerzahl",
+      "Temperatur",
+      "Höhe"
+     ],
+     "richtig": 1
+    },
+    {
+     "optionen": [
+      "Niederschlag",
+      "Straßenverkehr",
+      "Bodenschatz"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "Wochenende",
+      "Jahrhundert",
+      "Jahr"
+     ],
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Es sind zwei Werte, die du schon auswertest.",
+   "hilfe2": "Ein Jahr hat zwölf Monate.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}

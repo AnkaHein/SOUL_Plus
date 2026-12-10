@@ -1,0 +1,104 @@
+{
+ "id": "g2-europa-express",
+ "kurz": "g2",
+ "fach": "geo",
+ "sprache": "de",
+ "stufe": "mittel",
+ "klasse": 6,
+ "hinweis": true,
+ "titel": "Europa-Express",
+ "untertitel": "Klasse 6 · Europa: Sechs Waggons quer über den Kontinent",
+ "kachel": "assets/bausteine/g2.webp",
+ "labels": {
+  "kap": "Waggon",
+  "kaps": "Waggons",
+  "spur": "Waggon-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "EUROPA",
+ "einleitung": "Willkommen im Europa-Express! Der Nachtzug quer durch Europa steht still, und alle Waggontüren sind verriegelt. Zugchefin Frau Schiene und Schaffner Herr Fahrplan brauchen deine Hilfe. Sechs Waggons müssen geöffnet werden, und in jedem wartet ein Rätsel rund um unseren Heimatkontinent. Du kennst dich damit schon aus. Jeder Waggon gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "schiene": {
+   "name": "Frau Schiene",
+   "rolle": "Zugchefin",
+   "img": "assets/figuren/schiene.webp"
+  },
+  "fahrplan": {
+   "name": "Herr Fahrplan",
+   "rolle": "Schaffner",
+   "img": "assets/figuren/fahrplan.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Tickie",
+  "img": "assets/hilfe/tickie.webp",
+  "emoji": "🎫",
+  "jubel": [
+   "Tickie wedelt mit dem Ticket!",
+   "Gut gemacht, Reisender!",
+   "Waggon geöffnet!",
+   "Das war spitze!",
+   "Du bist ein echter Europakenner!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Länder in der Mitte",
+   "teaser": "Die Nachbarn Deutschlands.",
+   "begruessung": "Ich bin Tickie. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Der erste Waggon ist offen!",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/g2-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Hauptstädte",
+   "teaser": "Welche Stadt gehört zu welchem Land?",
+   "begruessung": "Die Hauptstädte stehen auf dem Fahrplan.",
+   "ende": "Der Waggon rollt weiter.",
+   "buchstabe": "U",
+   "bild": "assets/kapitel/g2-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Inseln und Halbinseln",
+   "teaser": "Vom Nordatlantik bis zum Balkan.",
+   "begruessung": "Denke an deine Karte A3.",
+   "ende": "Der Küstenwaggon ist frei.",
+   "buchstabe": "R",
+   "bild": "assets/kapitel/g2-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Name, Kultur und Landschaften",
+   "teaser": "Woher hat Europa seinen Namen?",
+   "begruessung": "Eine alte Sage wartet auf dich.",
+   "ende": "Der Sagenwaggon ist offen.",
+   "buchstabe": "O",
+   "bild": "assets/kapitel/g2-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Wetter und Klima",
+   "teaser": "Draußen zieht ein Gewitter auf.",
+   "begruessung": "Wetter und Klima sind nicht dasselbe.",
+   "ende": "Das Gewitter ist vorbei.",
+   "buchstabe": "P",
+   "bild": "assets/kapitel/g2-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Das Klimadiagramm",
+   "teaser": "Der Bordcomputer zeigt ein Diagramm.",
+   "begruessung": "Der letzte Waggon! Rot und Blau helfen dir.",
+   "ende": "Der Zug fährt wieder!",
+   "buchstabe": "A",
+   "bild": "assets/kapitel/g2-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Europa-Express: gerettet!",
+  "text": "Alle sechs Waggons sind offen. Das Lösungswort lautet EUROPA. Frau Schiene, Herr Fahrplan und Tickie winken dir vom Bahnsteig zu!"
+ }
+}

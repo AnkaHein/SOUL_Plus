@@ -1,0 +1,108 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Hauptstädte",
+ "auftrag": "Welche Stadt gehört zu welchem Land?",
+ "woerter": 23,
+ "material": [
+  {
+   "kopf": "Herr Fahrplan berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Der zweite Waggon ist der Fahrplanwagen.",
+     "Auf dem Fahrplan stehen nur Hauptstädte.",
+     "Das System fragt, ob du sie dem richtigen Land zuordnen kannst."
+    ]
+   ],
+   "person": "fahrplan"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wie heißt die Hauptstadt von Spanien?",
+   "optionen": [
+    "Berlin",
+    "Oslo",
+    "Madrid"
+   ],
+   "richtig": 2,
+   "hilfe1": "Sie liegt mitten in Spanien.",
+   "spur": false,
+   "rtyp": "Hauptstädte"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie heißt die Hauptstadt von Griechenland?",
+   "optionen": [
+    "Rom",
+    "Athen",
+    "Stockholm"
+   ],
+   "richtig": 1,
+   "hilfe1": "Denke an die Klimadiagramme aus deinem Baustein.",
+   "spur": false,
+   "rtyp": "Hauptstädte"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie heißt die Hauptstadt von Island?",
+   "optionen": [
+    "Lissabon",
+    "Helsinki",
+    "Reykjavik"
+   ],
+   "richtig": 2,
+   "hilfe1": "Island liegt weit im Nordwesten im Meer.",
+   "spur": false,
+   "rtyp": "Hauptstädte"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "In welchem Land hat die Hauptstadt denselben Namen wie das Land?",
+   "optionen": [
+    "Luxemburg",
+    "Polen",
+    "Ungarn"
+   ],
+   "richtig": 0,
+   "hilfe1": "Das Land ist sehr klein.",
+   "spur": false,
+   "rtyp": "Besonderheit"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Hauptstadt gehört zu welchem Land? Ordne zu.",
+   "personen": [
+    {
+     "name": "Italien"
+    },
+    {
+     "name": "Schweden"
+    },
+    {
+     "name": "Portugal"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Lissabon",
+     "richtig": 2
+    },
+    {
+     "text": "Stockholm",
+     "richtig": 1
+    },
+    {
+     "text": "Rom",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Hauptstadt Italiens war schon im Altertum berühmt.",
+   "hilfe2": "Lissabon liegt am Atlantik.",
+   "spur": true,
+   "rtyp": "Hauptstädte zuordnen"
+  }
+ ]
+}

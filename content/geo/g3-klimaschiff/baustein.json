@@ -1,0 +1,104 @@
+{
+ "id": "g3-klimaschiff",
+ "kurz": "g3",
+ "fach": "geo",
+ "sprache": "de",
+ "stufe": "mittel",
+ "klasse": 6,
+ "hinweis": true,
+ "titel": "Klimaschiff Nordstern",
+ "untertitel": "Klasse 6 · Das Klima auf unserer Erde: Sechs Decks auf Forschungsfahrt",
+ "kachel": "assets/bausteine/g3.webp",
+ "labels": {
+  "kap": "Deck",
+  "kaps": "Decks",
+  "spur": "Deck-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "WETTER",
+ "einleitung": "Willkommen an Bord der Nordstern! Das Forschungsschiff steckt mitten im Atlantik fest, und alle Decks sind verriegelt. Meteorologin Dr. Wolke und Bordtechniker Herr Barometer brauchen deine Hilfe. Sechs Decks müssen geöffnet werden, und überall warten Rätsel rund um das Klima unserer Erde. Du kennst dich damit schon aus. Jedes Deck gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "wolke": {
+   "name": "Dr. Wolke",
+   "rolle": "Meteorologin",
+   "img": "assets/figuren/wolke.webp"
+  },
+  "barometer": {
+   "name": "Herr Barometer",
+   "rolle": "Bordtechniker",
+   "img": "assets/figuren/barometer.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Tropfi",
+  "img": "assets/hilfe/tropfi.webp",
+  "emoji": "💧",
+  "jubel": [
+   "Tropfi hüpft vor Freude!",
+   "Gut gemacht, Forscher!",
+   "Deck geöffnet!",
+   "Das war spitze!",
+   "Du bist ein echter Klimaforscher!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Die Bewegungen der Erde",
+   "teaser": "Tag, Nacht und ein ganzes Jahr.",
+   "begruessung": "Ich bin Tropfi. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Das erste Deck ist offen!",
+   "buchstabe": "W",
+   "bild": "assets/kapitel/g3-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Beleuchtungszonen und Jahreszeiten",
+   "teaser": "Die Sonne steht mal hoch, mal tief.",
+   "begruessung": "Denke an die Animation zur Erdbahn.",
+   "ende": "Das Sonnendeck ist frei.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/g3-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Klima- und Vegetationszonen",
+   "teaser": "Das Klima bestimmt, was wächst.",
+   "begruessung": "Von Norden nach Süden wird es wärmer.",
+   "ende": "Das Gewächshaus ist offen.",
+   "buchstabe": "T",
+   "bild": "assets/kapitel/g3-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Wind und Relief",
+   "teaser": "Warum ist es auf dem Berg anders als im Tal?",
+   "begruessung": "Höhe und Wind verändern das Klima.",
+   "ende": "Das Wetterdeck ist offen.",
+   "buchstabe": "T",
+   "bild": "assets/kapitel/g3-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Der Golfstrom",
+   "teaser": "Eine warme Strömung im Atlantik.",
+   "begruessung": "Warmes Wasser macht Europa mild.",
+   "ende": "Das Strömungsdeck ist frei.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/g3-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Klimawandel und Metropolen",
+   "teaser": "Das Oberdeck mit Blick auf die Städte.",
+   "begruessung": "Das letzte Deck! Gleich fährt das Schiff wieder.",
+   "ende": "Die Nordstern fährt wieder!",
+   "buchstabe": "R",
+   "bild": "assets/kapitel/g3-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Klimaschiff Nordstern: gerettet!",
+  "text": "Alle sechs Decks sind offen. Das Lösungswort lautet WETTER. Dr. Wolke, Herr Barometer und Tropfi winken dir von der Reling zu!"
+ }
+}

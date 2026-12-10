@@ -1,0 +1,138 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "Wetter und Klima",
+ "auftrag": "Draußen zieht ein Gewitter auf.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Frau Schiene erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im fünften Waggon bebt der Boden: Draußen tobt ein Gewitter.",
+     "Der Bordcomputer will wissen, ob du Wetter und Klima auseinanderhalten kannst."
+    ]
+   ],
+   "person": "schiene"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Wetter oder Klima? Ordne zu.",
+   "personen": [
+    {
+     "name": "Wetter"
+    },
+    {
+     "name": "Klima"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Morgen wird es regnen.",
+     "richtig": 0
+    },
+    {
+     "text": "Deutschland hat ein gemäßigtes Klima.",
+     "richtig": 1
+    },
+    {
+     "text": "Es kann sich in Stunden stark ändern.",
+     "richtig": 0
+    },
+    {
+     "text": "Heute ist es sonnig und 25 °C warm.",
+     "richtig": 0
+    },
+    {
+     "text": "In den Tropen ist es heiß und feucht.",
+     "richtig": 1
+    },
+    {
+     "text": "Durchschnittlicher Wetterverlauf über lange Zeit",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Das Wetter ist kurzfristig.",
+   "hilfe2": "Das Klima beschreibt lange Zeiträume.",
+   "spur": false,
+   "rtyp": "Wetter und Klima"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Über wie viele Jahre wird das Wetter meist beobachtet, bevor man vom Klima spricht?",
+   "richtig": 30,
+   "einheit": "Jahre",
+   "hilfe1": "Es sind mehr als zwanzig.",
+   "hilfe2": "Es sind genau drei Jahrzehnte.",
+   "spur": false,
+   "rtyp": "Klima"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie oft am Tag wird die Temperatur gemessen, um die Tagesmitteltemperatur zu berechnen?",
+   "richtig": 3,
+   "einheit": "Mal",
+   "hilfe1": "Um 7 Uhr, 14 Uhr und 21 Uhr.",
+   "spur": false,
+   "rtyp": "Mitteltemperatur"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie berechnet man die Jahresmitteltemperatur?",
+   "optionen": [
+    "Man zählt die zwölf Monatsmitteltemperaturen zusammen und teilt durch 12.",
+    "Man misst nur im Sommer und teilt durch 3.",
+    "Man zählt die Niederschläge zusammen und teilt durch 7."
+   ],
+   "richtig": 0,
+   "hilfe1": "Das Jahr hat zwölf Monate.",
+   "spur": false,
+   "rtyp": "Mitteltemperatur"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Arid oder humid? Ordne zu.",
+   "personen": [
+    {
+     "name": "Arid"
+    },
+    {
+     "name": "Humid"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Wüstengebiete",
+     "richtig": 0
+    },
+    {
+     "text": "Feucht",
+     "richtig": 1
+    },
+    {
+     "text": "Viel Niederschlag",
+     "richtig": 1
+    },
+    {
+     "text": "Wenig bis gar kein Niederschlag",
+     "richtig": 0
+    },
+    {
+     "text": "Trocken",
+     "richtig": 0
+    },
+    {
+     "text": "Verdunstung verbraucht nicht mehr Wasser, als nachkommt",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Arid klingt nach Wüste.",
+   "hilfe2": "Humid kommt von feucht.",
+   "spur": true,
+   "rtyp": "Arid und humid"
+  }
+ ]
+}
