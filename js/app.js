@@ -299,7 +299,16 @@ SCREENS.baustein = async function () {
 const key = (b, k, st, i) => `${b}/${k}/${st}/${i}`;
 async function openKapitel(bid, k) {
   try {
-    const bz = await Bz(bid), st = bz.fach === 'lern' ? 'leicht' : (bz.stufe || S.P.stufe);
+    const bz = await Bz(bid);
+    if (bz.hinweis && !(S.P.fertig && S.P.fertig[bid])) {
+      modal(h('div', null, h('h2', null, '✋ Bist du so weit?'),
+        h('p', null, 'Dieses Spiel wiederholt einen Baustein aus dem Unterricht. Starte nur, wenn du den Baustein komplett bearbeitet und den Gelingensnachweis fertig hast.'),
+        h('div', { class: 'btnrow' },
+          h('button', { class: 'btn big', onclick: () => { (S.P.fertig = S.P.fertig || {})[bid] = true; save(); closeModal(); openKapitel(bid, k); } }, '✅ Ja, ich bin fertig'),
+          h('button', { class: 'btn sec', onclick: () => closeModal() }, 'Noch nicht'))));
+      return;
+    }
+    const st = bz.fach === 'lern' ? 'leicht' : (bz.stufe || S.P.stufe);
     const data = await J(`${bpath(bid)}kap${k}-${st}.json`);
     const unsolved = data.raetsel.findIndex((_, i) => !S.P.solved[key(bid, k, st, i)]);
     S.lastB = bz.kurz;
