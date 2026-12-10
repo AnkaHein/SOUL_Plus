@@ -1,0 +1,106 @@
+{
+ "kap": 2,
+ "stufe": "leicht",
+ "titel": "Landschaftsformen",
+ "auftrag": "Eis, Sand, Bäume und Berge unter einer Kuppel.",
+ "woerter": 24,
+ "material": [
+  {
+   "kopf": "Herr Kompass berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Auf der zweiten Etage steht eine große Glaskuppel mit Landschaften aus aller Welt.",
+     "Die Tür öffnet sich nur, wenn jede Landschaft richtig erkannt wird."
+    ]
+   ],
+   "person": "kompass"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welche Landschaftsform ist ein Trockengebiet mit Sand oder Fels und sehr wenig Niederschlag?",
+   "optionen": [
+    "Mischwald",
+    "Regenwald",
+    "Wüste"
+   ],
+   "richtig": 2,
+   "hilfe1": "Es regnet fast nie.",
+   "spur": false,
+   "rtyp": "Landschaftsformen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Landschaftsform ist ein tropisches Gebiet mit dichter Pflanzenwelt und ganzjährig sehr viel Niederschlag?",
+   "optionen": [
+    "Regenwald",
+    "Eiswüste",
+    "Wüste"
+   ],
+   "richtig": 0,
+   "hilfe1": "Dort ist es warm und feucht.",
+   "spur": false,
+   "rtyp": "Landschaftsformen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was wächst in einem Mischwald?",
+   "optionen": [
+    "Nur Kakteen",
+    "Laubbäume und Nadelbäume zusammen",
+    "Nur Palmen am Strand"
+   ],
+   "richtig": 1,
+   "hilfe1": "Der Name verrät es.",
+   "spur": false,
+   "rtyp": "Landschaftsformen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Merkmale passen zu welcher Landschaftsform? Ordne zu.",
+   "personen": [
+    {
+     "name": "Eiswüste"
+    },
+    {
+     "name": "Wüste"
+    },
+    {
+     "name": "Regenwald"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Ganzjährig feucht",
+     "richtig": 2
+    },
+    {
+     "text": "Sand und Fels",
+     "richtig": 1
+    },
+    {
+     "text": "Ganzjährig Eis und Schnee",
+     "richtig": 0
+    },
+    {
+     "text": "Sehr kalt, bis etwa –60 °C",
+     "richtig": 0
+    },
+    {
+     "text": "Über 50 °C möglich",
+     "richtig": 1
+    },
+    {
+     "text": "Sehr dichter Pflanzenwuchs",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Denke an Temperatur und Niederschlag.",
+   "hilfe2": "Eine Wüste ist trocken, ein Regenwald ist nass.",
+   "spur": true,
+   "rtyp": "Merkmale zuordnen"
+  }
+ ]
+}

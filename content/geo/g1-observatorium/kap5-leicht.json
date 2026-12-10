@@ -1,0 +1,118 @@
+{
+ "kap": 5,
+ "stufe": "leicht",
+ "titel": "Lebensräume der Erde",
+ "auftrag": "Vom Nordpol bis in den Regenwald.",
+ "woerter": 22,
+ "material": [
+  {
+   "kopf": "Prof. Atlas erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die fünfte Etage ist die Klimahalle.",
+     "Hier gibt es vier Lebensräume hinter vier Schiebetüren.",
+     "Nur wer die Bedingungen kennt, öffnet die Türen."
+    ]
+   ],
+   "person": "atlas"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wo ist es auf der Erde am kältesten?",
+   "optionen": [
+    "Im Südpolargebiet (Antarktis)",
+    "In der heißen Wüste",
+    "Im Regenwald"
+   ],
+   "richtig": 0,
+   "hilfe1": "Dort gibt es Temperaturen bis etwa –60 °C.",
+   "spur": false,
+   "rtyp": "Lebensräume"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "In welchem Lebensraum regnet es das ganze Jahr über sehr viel?",
+   "optionen": [
+    "In der Wüste",
+    "Im Regenwald",
+    "Im Südpolargebiet"
+   ],
+   "richtig": 1,
+   "hilfe1": "Er ist warm und feucht.",
+   "spur": false,
+   "rtyp": "Lebensräume"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie heiß kann es in Wüsten werden?",
+   "optionen": [
+    "Höchstens 10 °C",
+    "Nie über 0 °C",
+    "Bis über 50 °C"
+   ],
+   "richtig": 2,
+   "hilfe1": "Tagsüber ist es dort glühend heiß.",
+   "spur": false,
+   "rtyp": "Lebensräume"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Ordne die Beschreibungen den Lebensräumen zu.",
+   "personen": [
+    {
+     "name": "Nordpolargebiet"
+    },
+    {
+     "name": "Südpolargebiet"
+    },
+    {
+     "name": "Wüste"
+    },
+    {
+     "name": "Regenwald"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Trockengebiet mit Sand oder Fels",
+     "richtig": 2
+    },
+    {
+     "text": "Extrem kalt, bis etwa –60 °C",
+     "richtig": 1
+    },
+    {
+     "text": "Dichte Vegetation, sehr viel Niederschlag",
+     "richtig": 3
+    },
+    {
+     "text": "Bis etwa –40 °C, wenig Niederschlag",
+     "richtig": 0
+    },
+    {
+     "text": "Arktis mit Eis und Tundra",
+     "richtig": 0
+    },
+    {
+     "text": "Warm und ganzjährig feucht",
+     "richtig": 3
+    },
+    {
+     "text": "Sehr wenig Niederschlag",
+     "richtig": 2
+    },
+    {
+     "text": "Eiswüste mit sehr trockener Luft",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Zwei Lebensräume sind kalt, zwei sind warm.",
+   "hilfe2": "Überlege, wo es nass und wo es trocken ist.",
+   "spur": true,
+   "rtyp": "Lebensräume zuordnen"
+  }
+ ]
+}

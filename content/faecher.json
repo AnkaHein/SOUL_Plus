@@ -28,7 +28,9 @@
   ]
  },
  "geo": {
-  "bausteine": []
+  "bausteine": [
+   "g1-observatorium"
+  ]
  },
  "lern": {
   "bausteine": [

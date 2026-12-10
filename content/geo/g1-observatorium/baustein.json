@@ -1,0 +1,104 @@
+{
+ "id": "g1-observatorium",
+ "kurz": "g1",
+ "fach": "geo",
+ "sprache": "de",
+ "stufe": "leicht",
+ "klasse": 5,
+ "hinweis": true,
+ "titel": "Observatorium Terra",
+ "untertitel": "Klasse 5 · Die Erde: Sechs Etagen im Sternenturm",
+ "kachel": "assets/bausteine/g1.webp",
+ "labels": {
+  "kap": "Etage",
+  "kaps": "Etagen",
+  "spur": "Etagen-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "PLANET",
+ "einleitung": "Willkommen im Observatorium Terra! Der hohe Turm steht auf einem Berg, und heute Nacht ist der Fahrstuhl ausgefallen. Geografin Prof. Atlas und Hausmeister Herr Kompass brauchen deine Hilfe. Sechs Etagen müssen freigeschaltet werden, und jede stellt Fragen rund um unsere Erde. Du kennst dich damit schon aus. Jede Etage gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "atlas": {
+   "name": "Prof. Atlas",
+   "rolle": "Geografin",
+   "img": "assets/figuren/atlas.webp"
+  },
+  "kompass": {
+   "name": "Herr Kompass",
+   "rolle": "Hausmeister",
+   "img": "assets/figuren/kompass.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Globi",
+  "img": "assets/hilfe/globi.webp",
+  "emoji": "🌍",
+  "jubel": [
+   "Globi dreht sich vor Freude!",
+   "Gut gemacht, Weltentdecker!",
+   "Etage freigeschaltet!",
+   "Das war spitze!",
+   "Du bist ein echter Erdforscher!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Kontinente und Ozeane",
+   "teaser": "Im Erdgeschoss hängt eine riesige Weltkarte.",
+   "begruessung": "Ich bin Globi. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Die erste Etage ist frei!",
+   "buchstabe": "P",
+   "bild": "assets/kapitel/g1-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Landschaftsformen",
+   "teaser": "Eis, Sand, Bäume und Berge unter einer Kuppel.",
+   "begruessung": "Denke an die Bilder aus deinem Lapbook.",
+   "ende": "Die Landschaftshalle ist offen.",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/g1-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Die inneren Schichten",
+   "teaser": "Ein Klappmodell zeigt, was unter unseren Füßen liegt.",
+   "begruessung": "Ein Blick unter die Erdkruste lohnt sich.",
+   "ende": "Das Modell klappt auf!",
+   "buchstabe": "A",
+   "bild": "assets/kapitel/g1-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Unser Sonnensystem",
+   "teaser": "Das Planetarium im Turm dreht sich.",
+   "begruessung": "Die Planeten warten schon auf dich.",
+   "ende": "Das Planetarium leuchtet!",
+   "buchstabe": "N",
+   "bild": "assets/kapitel/g1-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Lebensräume der Erde",
+   "teaser": "Vom Nordpol bis in den Regenwald.",
+   "begruessung": "Kalt, heiß, nass oder trocken: Du schaffst das!",
+   "ende": "Die Klimahalle ist offen.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/g1-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Himmelsrichtungen und Rekorde",
+   "teaser": "Die Aussichtsplattform ganz oben.",
+   "begruessung": "Die letzte Etage! Gleich bist du oben.",
+   "ende": "Der Turm ist gerettet!",
+   "buchstabe": "T",
+   "bild": "assets/kapitel/g1-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Observatorium Terra: gerettet!",
+  "text": "Alle sechs Etagen sind frei. Das Lösungswort lautet PLANET. Prof. Atlas, Herr Kompass und Globi winken dir von der Aussichtsplattform zu!"
+ }
+}

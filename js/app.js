@@ -19,7 +19,7 @@ async function J(path) {
   if (!r.ok) throw new Error('Datei fehlt: ' + path);
   const j = await r.json(); S.cache[path] = j; return j;
 }
-const bpath = id => `content/${id[0] === 'l' ? 'lern' : id[0] === 'e' ? 'englisch' : id[0] === 'm' ? 'mathe' : id[0] === 'b' ? 'bio' : 'deutsch'}/${id}/`;
+const bpath = id => `content/${id[0] === 'l' ? 'lern' : id[0] === 'e' ? 'englisch' : id[0] === 'm' ? 'mathe' : id[0] === 'b' ? 'bio' : id[0] === 'g' ? 'geo' : 'deutsch'}/${id}/`;
 const LBL = bz => Object.assign({ kap: 'Kapitel', kaps: 'Kapiteln', spur: 'Spurensicherung', rat: 'Rätsel' }, (bz && bz.labels) || {});
 function loesungEl(bz, neu) {
   if (!bz.loesungswort) return null;
@@ -37,13 +37,13 @@ function fachVars(f) {
 function setBg(name) {
   S.bgName = name || S.bgName;
   const n = S.bgName, fr = document.getElementById('frame');
-  const m = /^([dlemb]\d)-/.exec(n || '');
+  const m = /^([dlembg]\d)-/.exec(n || '');
   const portrait = innerHeight > innerWidth;
   if (m && fr) {
     fr.classList.add('themed'); document.body.dataset.theme = m[1];
     const burl = new URL(`assets/bg/${n}-${portrait ? 'p' : 'l'}.webp`, document.baseURI).href;
-    if (m[1][0] === 'm' || m[1][0] === 'b') { // Mathe/Bio: erst ein Farbverlauf, das Bild wird eingesetzt, sobald es da ist
-      fr.style.setProperty('--framebg', m[1][0] === 'b' ? (m[1] === 'b1' ? 'linear-gradient(#08304a,#1f7a8c)' : 'linear-gradient(#173d22,#5f9a4a)') : 'linear-gradient(#0b2740,#2c6f94)');
+    if (m[1][0] === 'm' || m[1][0] === 'b' || m[1][0] === 'g') { // Mathe/Bio: erst ein Farbverlauf, das Bild wird eingesetzt, sobald es da ist
+      fr.style.setProperty('--framebg', m[1][0] === 'g' ? 'linear-gradient(#1b2a4e,#5b7fb5)' : m[1][0] === 'b' ? (m[1] === 'b1' ? 'linear-gradient(#08304a,#1f7a8c)' : 'linear-gradient(#173d22,#5f9a4a)') : 'linear-gradient(#0b2740,#2c6f94)');
       const im = new Image(); im.onload = () => { if (S.bgName === n) fr.style.setProperty('--framebg', `url("${burl}")`); }; im.src = burl;
     } else fr.style.setProperty('--framebg', m[1][0] === 'l' ? 'linear-gradient(#f1f8f5,#e4f1ec)' : `url("${burl}")`);
   } else if (fr) {
@@ -182,12 +182,13 @@ SCREENS.name = function () {
     h('div', { class: 'btnrow', style: { justifyContent: 'center' } }, h('button', { class: 'btn big', onclick: go1 }, "Los geht's"))));
 };
 
+const KLASSENFACH = ['bio', 'geo'];
 const KLASSEN = { leicht: 'Klasse 5', mittel: 'Klasse 6', schwer: 'Klasse 7' };
 function klassenListe() {
   return h('ul', { class: 'klassen' }, STUFEN.map(s => h('li', null, h('b', null, s), ' = ' + KLASSEN[s])));
 }
-function bioHinweis(weiter) {
-  modal(h('div', null, h('h2', null, '🧬 Biologie'),
+function bioHinweis(k, weiter) {
+  modal(h('div', null, h('h2', null, (k === 'geo' ? '🌍 ' : '🧬 ') + FACH[k].name),
     h('p', null, 'Hier gehören die Stufen zu deinen Klassen:'), klassenListe(),
     h('p', null, 'Wähle oben die Stufe, die zu deiner Klasse passt. Spiele einen Baustein erst, wenn du ihn im Unterricht fertig bearbeitet und den Gelingensnachweis abgegeben hast.'),
     h('div', { class: 'btnrow' }, h('button', { class: 'btn big', onclick: () => { closeModal(); weiter(); } }, 'Verstanden'))));
@@ -202,7 +203,7 @@ SCREENS.start = async function () {
   const fa = await J('content/faecher.json');
   const tiles = ['deutsch', 'englisch', 'mathe', 'bio', 'geo', 'lern'].map(k => {
     const f = FACH[k], n = (fa[k] && fa[k].bausteine || []).length;
-    return h('button', { class: 'tile' + (k === 'lern' ? ' regenbogen' : '') + (n ? '' : ' soon'), type: 'button', onclick: () => k === 'bio' ? bioHinweis(() => go('fach', { fach: k })) : go('fach', { fach: k }) },
+    return h('button', { class: 'tile' + (k === 'lern' ? ' regenbogen' : '') + (n ? '' : ' soon'), type: 'button', onclick: () => KLASSENFACH.includes(k) ? bioHinweis(k, () => go('fach', { fach: k })) : go('fach', { fach: k }) },
       !n && k !== 'lern' ? h('span', { class: 'ribbon' }, 'bald mehr') : null,
       h('div', { class: 'pic' }, h('img', { src: f.pic, alt: '' })),
       h('div', { class: 'lab', style: k !== 'lern' ? { borderTop: `10px solid ${f.farbe}` } : null }, h('span', null, f.name),
@@ -236,8 +237,8 @@ SCREENS.fach = async function () {
     return out;
   }
   let cards = await Promise.all(ids.map(Bz));
-  if (k === 'bio') {
-    out.push(h('div', { class: 'card hinweis' }, h('b', null, '🧬 Welche Stufe gehört zu welcher Klasse?'), klassenListe()));
+  if (KLASSENFACH.includes(k)) {
+    out.push(h('div', { class: 'card hinweis' }, h('b', null, (k === 'geo' ? '🌍' : '🧬') + ' Welche Stufe gehört zu welcher Klasse?'), klassenListe()));
     cards = cards.filter(b => (b.stufe || 'leicht') === S.P.stufe);
     if (!cards.length) { out.push(h('div', { class: 'card' }, h('h2', null, `Für ${KLASSEN[S.P.stufe]} kommen bald neue Bausteine ✨`), h('p', null, 'Stelle oben auf „leicht" (Klasse 5), um die vorhandenen Bausteine zu sehen.'))); return out; }
     out.push(pflichtHinweis(true));
@@ -288,7 +289,7 @@ SCREENS.baustein = async function () {
   const team = Object.values(b.figuren).map(f => h('div', { class: 'pcard' },
     f.img ? img(f.img, '', 'avatar lg') : h('div', { class: 'avatar lg ph' }, f.name.replace(/^(Frau|Herr|Opa|Hausmeister)\s+/, '').charAt(0)),
     h('div', null, h('b', null, f.name), h('small', null, f.rolle))));
-  return [topbar({ back: () => go('fach', { fach: b.fach }), noStufe: b.fach === 'lern' || b.fach === 'bio' }),
+  return [topbar({ back: () => go('fach', { fach: b.fach }), noStufe: b.fach === 'lern' || KLASSENFACH.includes(b.fach) }),
   h('div', { class: 'hero' }, h('h1', null, b.titel), h('p', null, b.untertitel)),
   b.hinweis ? pflichtHinweis() : null,
   h('div', { class: 'card glass', style: { marginBottom: '16px' } }, h('p', { style: { margin: 0 } }, b.einleitung), h('div', { class: 'team' }, team), loesungEl(b)),
@@ -507,7 +508,7 @@ SCREENS.spiel = function () {
 SCREENS.stand = async function () {
   setBg('start'); fachVars('lern');
   const fa = await J('content/faecher.json');
-  const ids = ['deutsch', 'englisch', 'mathe', 'bio'].flatMap(f => (fa[f] && fa[f].bausteine) || []);
+  const ids = ['deutsch', 'englisch', 'mathe', 'bio', 'geo'].flatMap(f => (fa[f] && fa[f].bausteine) || []);
   const bs = await Promise.all(ids.map(Bz));
   const kd = Object.keys(S.P.kapDone).length, gs = Punkte.spieleStatus(S.P);
   return [topbar({ back: () => go('start'), noStufe: true }),

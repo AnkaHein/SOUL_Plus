@@ -1,0 +1,97 @@
+{
+ "kap": 3,
+ "stufe": "leicht",
+ "titel": "Die inneren Schichten",
+ "auftrag": "Ein Klappmodell zeigt, was unter unseren Füßen liegt.",
+ "woerter": 25,
+ "material": [
+  {
+   "kopf": "Prof. Atlas erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "In der dritten Etage steht das Klappmodell der Erde.",
+     "Es lässt sich nur aufklappen, wenn du die Schichten kennst, und zwar von außen nach innen."
+    ]
+   ],
+   "person": "atlas"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Schichten der Erde in die Reihenfolge von außen nach innen.",
+   "items": [
+    "Erdkruste",
+    "Erdmantel",
+    "äußerer Erdkern",
+    "innerer Erdkern"
+   ],
+   "hilfe1": "Außen liegt die Schicht, auf der wir leben.",
+   "hilfe2": "Der Kern liegt ganz innen.",
+   "spur": false,
+   "rtyp": "Aufbau der Erde"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Auf welcher Schicht der Erde leben wir Menschen?",
+   "optionen": [
+    "innerer Erdkern",
+    "Erdmantel",
+    "Erdkruste"
+   ],
+   "richtig": 2,
+   "hilfe1": "Es ist die äußerste Schicht.",
+   "spur": false,
+   "rtyp": "Aufbau der Erde"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie ist der Erdmantel beschaffen?",
+   "optionen": [
+    "Eine dünne Schicht aus Eis",
+    "Eine dicke Schicht aus heißem, teils zähflüssigem Gestein",
+    "Eine Hülle aus Gas"
+   ],
+   "richtig": 1,
+   "hilfe1": "Er liegt unter der Erdkruste.",
+   "spur": false,
+   "rtyp": "Aufbau der Erde"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text über den Aufbau der Erde.",
+   "text": "Die Erdkruste ist eine dünne, ___ Schicht. Unter ihr liegt der ___ aus heißem Gestein. Der Erdkern ist der innerste und ___ Teil der Erde.",
+   "luecken": [
+    {
+     "optionen": [
+      "feste",
+      "gasförmige",
+      "durchsichtige"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "Ozean",
+      "Mond",
+      "Erdmantel"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "kälteste",
+      "heißeste",
+      "kleinste"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Auf der Kruste kann man laufen.",
+   "hilfe2": "Ganz innen ist es am heißesten.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}

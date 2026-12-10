@@ -1,0 +1,114 @@
+{
+ "kap": 1,
+ "stufe": "leicht",
+ "titel": "Kontinente und Ozeane",
+ "auftrag": "Im Erdgeschoss hängt eine riesige Weltkarte.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Prof. Atlas erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen im Observatorium Terra!",
+     "Im Erdgeschoss hängt eine riesige Weltkarte.",
+     "Der Fahrstuhl fährt erst, wenn du dich auf der Erde auskennst."
+    ]
+   ],
+   "person": "atlas"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wie viele Kontinente und wie viele Ozeane gibt es auf der Erde?",
+   "optionen": [
+    "3 Kontinente und 4 Ozeane",
+    "7 Kontinente und 5 Ozeane",
+    "5 Kontinente und 7 Ozeane"
+   ],
+   "richtig": 1,
+   "hilfe1": "Die Kontinente sind in der Überzahl.",
+   "hilfe2": "Zähle auf deinem Lernblatt nach.",
+   "spur": false,
+   "rtyp": "Kontinente und Ozeane"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welcher Kontinent liegt rund um den Südpol und ist fast ganz von Eis bedeckt?",
+   "optionen": [
+    "Südamerika",
+    "Europa",
+    "Antarktis"
+   ],
+   "richtig": 2,
+   "hilfe1": "Dort ist es das ganze Jahr eiskalt.",
+   "spur": false,
+   "rtyp": "Kontinente und Ozeane"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welcher Ozean liegt zwischen Europa und Nordamerika?",
+   "optionen": [
+    "Atlantischer Ozean",
+    "Indischer Ozean",
+    "Südlicher Ozean"
+   ],
+   "richtig": 0,
+   "hilfe1": "Der Name beginnt mit A.",
+   "hilfe2": "Hier fahren Schiffe von Europa nach Amerika.",
+   "spur": false,
+   "rtyp": "Kontinente und Ozeane"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Kontinent oder Ozean? Ordne zu.",
+   "personen": [
+    {
+     "name": "Kontinent"
+    },
+    {
+     "name": "Ozean"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Pazifischer Ozean",
+     "richtig": 1
+    },
+    {
+     "text": "Afrika",
+     "richtig": 0
+    },
+    {
+     "text": "Asien",
+     "richtig": 0
+    },
+    {
+     "text": "Atlantischer Ozean",
+     "richtig": 1
+    },
+    {
+     "text": "Europa",
+     "richtig": 0
+    },
+    {
+     "text": "Südamerika",
+     "richtig": 0
+    },
+    {
+     "text": "Indischer Ozean",
+     "richtig": 1
+    },
+    {
+     "text": "Arktischer Ozean",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Ein Kontinent ist festes Land, ein Ozean ist Wasser.",
+   "hilfe2": "Ozeane haben das Wort „Ozean“ im Namen.",
+   "spur": true,
+   "rtyp": "Land oder Wasser"
+  }
+ ]
+}

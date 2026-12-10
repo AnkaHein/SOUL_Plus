@@ -1,0 +1,95 @@
+{
+ "kap": 4,
+ "stufe": "leicht",
+ "titel": "Unser Sonnensystem",
+ "auftrag": "Das Planetarium im Turm dreht sich.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Herr Kompass berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im Planetarium ganz oben im Turm kreisen leuchtende Kugeln um eine große Lampe.",
+     "Eine Stimme fragt: „Wer wohnt in unserem Sonnensystem?“"
+    ]
+   ],
+   "person": "kompass"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Planeten kreisen um die Sonne?",
+   "richtig": 8,
+   "einheit": "Planeten",
+   "hilfe1": "Die Erde ist einer davon.",
+   "hilfe2": "Es sind mehr als sieben.",
+   "spur": false,
+   "rtyp": "Sonnensystem"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe diese Planeten in die Reihenfolge von der Sonne aus.",
+   "items": [
+    "Merkur",
+    "Venus",
+    "Erde",
+    "Mars",
+    "Jupiter"
+   ],
+   "hilfe1": "Merkur ist der Sonne am nächsten.",
+   "hilfe2": "Die Erde ist der dritte Planet.",
+   "spur": false,
+   "rtyp": "Sonnensystem"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wodurch entstehen Tag und Nacht auf der Erde?",
+   "optionen": [
+    "Der Mond schaltet die Sonne jede Nacht aus.",
+    "Die Sonne erlischt abends und zündet morgens neu.",
+    "Die Erde dreht sich um ihre eigene Achse."
+   ],
+   "richtig": 2,
+   "hilfe1": "Es geht um die Bewegung der Erde.",
+   "spur": false,
+   "rtyp": "Bewegung der Erde"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text über das Sonnensystem.",
+   "text": "Die Erde ist ein ___. Sie umkreist die ___ in einem Jahr, das sind 365 Tage. Um die Erde kreist der ___.",
+   "luecken": [
+    {
+     "optionen": [
+      "Planet",
+      "Stern",
+      "Komet"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "Atmosphäre",
+      "Wolke",
+      "Sonne"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "Mars",
+      "Mond",
+      "Merkur"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Die Erde ist kugelförmig und wird angestrahlt.",
+   "hilfe2": "Der Mond begleitet die Erde.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}

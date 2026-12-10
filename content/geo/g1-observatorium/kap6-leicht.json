@@ -1,0 +1,98 @@
+{
+ "kap": 6,
+ "stufe": "leicht",
+ "titel": "Himmelsrichtungen und Rekorde",
+ "auftrag": "Die Aussichtsplattform ganz oben.",
+ "woerter": 17,
+ "material": [
+  {
+   "kopf": "Herr Kompass berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Geschafft, die Aussichtsplattform!",
+     "Das Tor nach draußen hat ein Kompass-Schloss.",
+     "Außerdem will es ein paar Weltrekorde hören."
+    ]
+   ],
+   "person": "kompass"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Für welche Reihenfolge der Himmelsrichtungen steht der Merksatz „Nie ohne Seife waschen“?",
+   "optionen": [
+    "Süden, Norden, Westen, Osten",
+    "Osten, Westen, Norden, Süden",
+    "Norden, Osten, Süden, Westen"
+   ],
+   "richtig": 2,
+   "hilfe1": "Schau auf die Anfangsbuchstaben.",
+   "hilfe2": "N – O – S – W.",
+   "spur": false,
+   "rtyp": "Himmelsrichtungen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welcher Berg ist der höchste der Erde?",
+   "optionen": [
+    "Brocken",
+    "Mount Everest",
+    "Zugspitze"
+   ],
+   "richtig": 1,
+   "hilfe1": "Er liegt im Himalaya.",
+   "spur": false,
+   "rtyp": "Rekorde"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welches Land ist das größte der Erde?",
+   "optionen": [
+    "Deutschland",
+    "Vatikanstadt",
+    "Russland"
+   ],
+   "richtig": 2,
+   "hilfe1": "Es liegt in Europa und Asien.",
+   "spur": false,
+   "rtyp": "Rekorde"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text über Himmelsrichtungen.",
+   "text": "Die Nadel eines ___ zeigt immer nach Norden. Auf einer Karte liegt Norden meist ___ und Süden meist ___.",
+   "luecken": [
+    {
+     "optionen": [
+      "Kompasses",
+      "Atlas",
+      "Globus"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "unten",
+      "links",
+      "oben"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "oben",
+      "unten",
+      "rechts"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Das Gerät hat eine Magnetnadel.",
+   "hilfe2": "Norden und Süden sind Gegenspieler.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}
