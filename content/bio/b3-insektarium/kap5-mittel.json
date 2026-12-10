@@ -1,0 +1,144 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "Flügel, Beine, Atmung",
+ "auftrag": "Wie Insekten an das Landleben angepasst sind.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Dr. Summ erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die fünfte Kammer ist eine Luftkammer.",
+     "Sie öffnet sich nur für Forscher, die wissen, wie Insekten fliegen, laufen, springen und atmen."
+    ]
+   ],
+   "person": "summ"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wie atmen Insekten?",
+   "optionen": [
+    "Mit großen Lungen im Hinterleib.",
+    "Mit Tracheen, die den Sauerstoff direkt zu den Zellen leiten.",
+    "Mit Kiemen im Wasser."
+   ],
+   "richtig": 1,
+   "hilfe1": "Das Blut transportiert bei Insekten keinen Sauerstoff.",
+   "spur": false,
+   "rtyp": "Atmung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie heißen die Atemlöcher am Körper der Insekten?",
+   "optionen": [
+    "Fühler",
+    "Schuppen",
+    "Stigmen"
+   ],
+   "richtig": 2,
+   "hilfe1": "Sie sind über den Körper verteilt.",
+   "spur": false,
+   "rtyp": "Atmung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Flugmuskulatur kommt bei einfach gebauten Insekten wie Libellen vor?",
+   "optionen": [
+    "Die direkte Flugmuskulatur",
+    "Die indirekte Flugmuskulatur",
+    "Die Beinmuskulatur"
+   ],
+   "richtig": 0,
+   "hilfe1": "Sie setzt direkt an den Flügeln an.",
+   "spur": false,
+   "rtyp": "Flügel"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welches Bein gehört zu welchem Insekt?",
+   "personen": [
+    {
+     "name": "Grabbein"
+    },
+    {
+     "name": "Sammelbein"
+    },
+    {
+     "name": "Sprungbein"
+    },
+    {
+     "name": "Schwimmbein"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Hummel",
+     "richtig": 1
+    },
+    {
+     "text": "Grashüpfer",
+     "richtig": 2
+    },
+    {
+     "text": "Honigbiene",
+     "richtig": 1
+    },
+    {
+     "text": "Gelbrandkäfer",
+     "richtig": 3
+    },
+    {
+     "text": "Heuschrecke",
+     "richtig": 2
+    },
+    {
+     "text": "Maulwurfsgrille",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Der Name des Beins verrät die Aufgabe.",
+   "hilfe2": "Das Bein ist an die Fortbewegung angepasst.",
+   "spur": false,
+   "rtyp": "Insektenbeine"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text zur Körperhülle der Insekten.",
+   "text": "Die harte Hülle der Insekten besteht aus ___. Sie bildet ein ___ und dient als Verdunstungsschutz. Deshalb nennt man Insekten auch ___.",
+   "luecken": [
+    {
+     "optionen": [
+      "Chitin",
+      "Knochen",
+      "Wasser"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "Innenskelett",
+      "Fell",
+      "Außenskelett"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "Feuchtlufttiere",
+      "Trockenlufttiere",
+      "Wassertiere"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Der Stoff ist sehr hart.",
+   "hilfe2": "Der Panzer schützt vor Austrocknung.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}

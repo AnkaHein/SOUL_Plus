@@ -1,0 +1,117 @@
+{
+ "kap": 4,
+ "stufe": "mittel",
+ "titel": "Form und Größe von Zellen",
+ "auftrag": "Einzeller, Mehrzeller und viele Zellformen.",
+ "woerter": 31,
+ "material": [
+  {
+   "kopf": "Herr Tubus berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Der vierte Raum ist die Zellgalerie.",
+     "An den Wänden hängen Bilder von Zellen in allen Formen.",
+     "Das System will wissen, welche Zelle was kann und wie groß oder klein sie ist."
+    ]
+   ],
+   "person": "tubus"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wozu dienen die feinen Ausläufer der Wurzelhaarzellen?",
+   "optionen": [
+    "Sie schützen vor Kälte.",
+    "Sie fangen Insekten.",
+    "Sie nehmen Wasser und Mineralsalze auf."
+   ],
+   "richtig": 2,
+   "hilfe1": "Wurzeln versorgen die Pflanze.",
+   "spur": false,
+   "rtyp": "Zellformen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was machen die Fettzellen im Fettgewebe?",
+   "optionen": [
+    "Sie machen Fotosynthese.",
+    "Sie speichern Fett.",
+    "Sie leiten Reize weiter."
+   ],
+   "richtig": 1,
+   "hilfe1": "Ihre helle Füllung verrät es.",
+   "spur": false,
+   "rtyp": "Zellformen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum stehen Nervenzellen über weite Entfernungen miteinander in Kontakt?",
+   "optionen": [
+    "Sie haben lange, verzweigte Ausläufer.",
+    "Sie haben eine Zellwand.",
+    "Sie schwimmen frei im Blut."
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Form passt zur Aufgabe.",
+   "spur": false,
+   "rtyp": "Zellformen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Chlorella ist eine einzellige Grünalge. Welche Form hat ihre Zelle?",
+   "optionen": [
+    "Verzweigt wie ein Baum",
+    "Kugelig",
+    "Lang wie ein Faden"
+   ],
+   "richtig": 1,
+   "hilfe1": "Denke an den Namen: einzellige Grünalge mit runder Gestalt.",
+   "spur": false,
+   "rtyp": "Zellformen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Einzeller oder Mehrzeller? Ordne zu.",
+   "personen": [
+    {
+     "name": "Einzeller"
+    },
+    {
+     "name": "Mehrzeller"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Chlorella",
+     "richtig": 0
+    },
+    {
+     "text": "Mensch",
+     "richtig": 1
+    },
+    {
+     "text": "Regenwurm",
+     "richtig": 1
+    },
+    {
+     "text": "Bakterium",
+     "richtig": 0
+    },
+    {
+     "text": "Wimpertierchen",
+     "richtig": 0
+    },
+    {
+     "text": "Eiche",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Einzeller bestehen aus nur einer Zelle.",
+   "hilfe2": "Mehrzeller haben viele Zellen.",
+   "spur": true,
+   "rtyp": "Zellen zählen"
+  }
+ ]
+}

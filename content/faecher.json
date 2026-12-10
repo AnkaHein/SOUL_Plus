@@ -24,7 +24,9 @@
  "bio": {
   "bausteine": [
    "b1-tauchstation",
-   "b2-terrarium"
+   "b2-terrarium",
+   "b3-insektarium",
+   "b4-mikrolabor"
   ]
  },
  "geo": {

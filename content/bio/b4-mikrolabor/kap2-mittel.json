@@ -1,0 +1,108 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Lupe und Zelltheorie",
+ "auftrag": "Linsen, Forscher und eine große Entdeckung.",
+ "woerter": 29,
+ "material": [
+  {
+   "kopf": "Herr Tubus berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im zweiten Raum liegt eine Handlupe auf dem Tisch.",
+     "Die Tür hat ein Schloss mit Glaslinse.",
+     "Dazu fragt das System nach der Zelltheorie.",
+     "Erinnerst du dich an deine Versuche?"
+    ]
+   ],
+   "person": "tubus"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wie verändert eine Linse das Bild, wenn Objekt und Linse nah beieinander sind?",
+   "optionen": [
+    "Das Bild wird bunt.",
+    "Das Bild verschwindet.",
+    "Das Bild wird vergrößert."
+   ],
+   "richtig": 2,
+   "hilfe1": "Denke an das Millimeterpapier unter der Lupe.",
+   "spur": false,
+   "rtyp": "Versuch auswerten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was besagt die Zelltheorie?",
+   "optionen": [
+    "Zellen entstehen aus Wasser und Luft.",
+    "Alle Lebewesen bestehen aus einer oder mehreren Zellen.",
+    "Alle Zellen sind gleich groß."
+   ],
+   "richtig": 1,
+   "hilfe1": "Die Zelle ist die Grundeinheit des Lebens.",
+   "spur": false,
+   "rtyp": "Zelltheorie"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Woraus entstehen laut Rudolf Virchow neue Zellen?",
+   "optionen": [
+    "Aus bereits vorhandenen Zellen",
+    "Aus Wasser",
+    "Aus Sonnenlicht"
+   ],
+   "richtig": 0,
+   "hilfe1": "Zellen vermehren sich durch Teilung.",
+   "spur": false,
+   "rtyp": "Zelltheorie"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Kernaussagen hat die Zelltheorie?",
+   "richtig": 3,
+   "einheit": "Kernaussagen",
+   "hilfe1": "Es ist eine einstellige Zahl.",
+   "hilfe2": "Es sind weniger als vier.",
+   "spur": false,
+   "rtyp": "Zelltheorie"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text über die Lupe.",
+   "text": "Eine Lupe besteht aus einem ___ und einer ___. Die Linse ist durchsichtig und ___. Ein Mikroskop braucht zwei starke Linsen.",
+   "luecken": [
+    {
+     "optionen": [
+      "Deckel",
+      "Griff",
+      "Schlauch"
+     ],
+     "richtig": 1
+    },
+    {
+     "optionen": [
+      "Linse",
+      "Kerze",
+      "Batterie"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "eckig",
+      "weich",
+      "gewölbt"
+     ],
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Man hält die Lupe daran fest.",
+   "hilfe2": "Die Linse ist nach außen gebogen.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}

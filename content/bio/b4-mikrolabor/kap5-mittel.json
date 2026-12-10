@@ -1,0 +1,108 @@
+{
+ "kap": 5,
+ "stufe": "mittel",
+ "titel": "Die Pflanzenzelle",
+ "auftrag": "Bestandteile, Aufgaben und das Zellmodell.",
+ "woerter": 24,
+ "material": [
+  {
+   "kopf": "Prof. Linse erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im fünften Raum steht ein riesiges Modell einer Pflanzenzelle.",
+     "Einzelne Teile sind abgeschaltet.",
+     "Nur wenn du ihre Aufgaben kennst, geht das Licht wieder an."
+    ]
+   ],
+   "person": "linse"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welcher Zellbestandteil betreibt die Fotosynthese?",
+   "optionen": [
+    "Die Zellwand",
+    "Die Mitochondrien",
+    "Die Chloroplasten"
+   ],
+   "richtig": 2,
+   "hilfe1": "Sie enthalten den grünen Farbstoff Chlorophyll.",
+   "spur": false,
+   "rtyp": "Zellbestandteile"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welcher Zellbestandteil liefert Energie für die Lebensprozesse?",
+   "optionen": [
+    "Der Zellkern",
+    "Die Mitochondrien",
+    "Die Zellwand"
+   ],
+   "richtig": 1,
+   "hilfe1": "Sie sind die Kraftwerke der Zelle.",
+   "spur": false,
+   "rtyp": "Zellbestandteile"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was steuert die Prozesse in der Zelle?",
+   "optionen": [
+    "Die Vakuole",
+    "Die Zellwand",
+    "Der Zellkern"
+   ],
+   "richtig": 2,
+   "hilfe1": "Er ist die Schaltzentrale.",
+   "spur": false,
+   "rtyp": "Zellbestandteile"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "In der Modellkritik beschreibt man die Verkürzungen eines Modells. Was ist damit gemeint?",
+   "optionen": [
+    "Eigenschaften des Originals, die das Modell nicht abbildet",
+    "Die Zeit, die man zum Bauen braucht",
+    "Die Farbe des Modells"
+   ],
+   "richtig": 0,
+   "hilfe1": "Es geht um die Grenzen des Modells.",
+   "spur": false,
+   "rtyp": "Modellkritik"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welcher Bestandteil hat welche Aufgabe?",
+   "personen": [
+    {
+     "name": "Zellwand"
+    },
+    {
+     "name": "Zellmembran"
+    },
+    {
+     "name": "Vakuole"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Speichert Wasser und andere Stoffe",
+     "richtig": 2
+    },
+    {
+     "text": "Regelt den Stoffaustausch",
+     "richtig": 1
+    },
+    {
+     "text": "Gibt der Zelle Stabilität",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Wand liegt außen und ist fest.",
+   "hilfe2": "Die Membran umgibt das Zellplasma.",
+   "spur": true,
+   "rtyp": "Aufgaben der Zellbestandteile"
+  }
+ ]
+}

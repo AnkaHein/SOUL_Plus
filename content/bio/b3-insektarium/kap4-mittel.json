@@ -1,0 +1,133 @@
+{
+ "kap": 4,
+ "stufe": "mittel",
+ "titel": "Verwandlung und Mundwerkzeuge",
+ "auftrag": "Vom Ei zum Insekt und wie es frisst.",
+ "woerter": 30,
+ "material": [
+  {
+   "kopf": "Herr Krabbel berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die vierte Kammer ist die Brutkammer.",
+     "Hier schlüpfen Larven, verpuppen sich und werden zu fertigen Insekten.",
+     "Außerdem hängen Bilder von Mundwerkzeugen an der Wand.",
+     "Das System will alles genau wissen."
+    ]
+   ],
+   "person": "krabbel"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die vollständige Entwicklung eines Schmetterlings in die richtige Reihenfolge.",
+   "items": [
+    "Ei",
+    "Larve (Raupe), die sehr viel frisst",
+    "Puppe",
+    "Fertiges Insekt"
+   ],
+   "hilfe1": "Am Anfang steht das Ei.",
+   "hilfe2": "Aus der Puppe schlüpft das fertige Insekt.",
+   "spur": false,
+   "rtyp": "Entwicklung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was passiert bei der unvollständigen Entwicklung der Heuschrecke?",
+   "optionen": [
+    "Das Jungtier hat noch keine Beine.",
+    "Das Jungtier sieht schon wie das erwachsene Tier aus und häutet sich mehrfach.",
+    "Das Jungtier verpuppt sich in einem Kokon."
+   ],
+   "richtig": 1,
+   "hilfe1": "Es gibt kein Puppenstadium.",
+   "spur": false,
+   "rtyp": "Entwicklung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum müssen sich Insektenlarven häuten?",
+   "optionen": [
+    "Sie wollen ihre Farbe wechseln.",
+    "Sie brauchen frische Luft.",
+    "Ihr Chitinpanzer kann nicht mitwachsen."
+   ],
+   "richtig": 2,
+   "hilfe1": "Der Panzer ist nur begrenzt flexibel.",
+   "spur": false,
+   "rtyp": "Häutung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein Schmetterling saugt Nektar aus tiefen Blüten. Welches Mundwerkzeug hat er?",
+   "optionen": [
+    "Beißzangen",
+    "Einen Saugrüssel",
+    "Einen Stechrüssel"
+   ],
+   "richtig": 1,
+   "hilfe1": "Er kann ihn einrollen.",
+   "spur": false,
+   "rtyp": "Mundwerkzeuge"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welches Mundwerkzeug gehört zu welchem Insekt?",
+   "personen": [
+    {
+     "name": "Beißzangen"
+    },
+    {
+     "name": "Leckrüssel"
+    },
+    {
+     "name": "Saugrüssel"
+    },
+    {
+     "name": "Stechrüssel"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Zitronenfalter",
+     "richtig": 2
+    },
+    {
+     "text": "Kohlweißling",
+     "richtig": 2
+    },
+    {
+     "text": "Honigbiene",
+     "richtig": 1
+    },
+    {
+     "text": "Ameise",
+     "richtig": 0
+    },
+    {
+     "text": "Stechmücke",
+     "richtig": 3
+    },
+    {
+     "text": "Pferdebremse",
+     "richtig": 3
+    },
+    {
+     "text": "Hummel",
+     "richtig": 1
+    },
+    {
+     "text": "Kartoffelkäfer",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Überlege, wie das Tier seine Nahrung aufnimmt.",
+   "hilfe2": "Saugen, lecken, stechen oder beißen.",
+   "spur": true,
+   "rtyp": "Mundwerkzeuge"
+  }
+ ]
+}

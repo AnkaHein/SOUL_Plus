@@ -1,0 +1,116 @@
+{
+ "kap": 3,
+ "stufe": "mittel",
+ "titel": "Das Mikroskop",
+ "auftrag": "Bauteile, Vergrößerung und richtiges Einstellen.",
+ "woerter": 26,
+ "material": [
+  {
+   "kopf": "Prof. Linse erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Der dritte Raum ist die Mikroskop-Werkstatt.",
+     "Wer Okular und Objektive richtig einsetzt, öffnet die Tür.",
+     "Das System fragt nach der Vergrößerung und nach dem richtigen Einstellen."
+    ]
+   ],
+   "person": "linse"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Das Okular vergrößert 10-fach. Du nutzt das 40er Objektiv. Wie stark ist die Gesamtvergrößerung?",
+   "richtig": 400,
+   "einheit": "-fach",
+   "hilfe1": "Okular mal Objektiv.",
+   "hilfe2": "10 mal 40.",
+   "spur": false,
+   "rtyp": "Vergrößerung"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Das Okular vergrößert 10-fach. Du nutzt das 4er Objektiv. Wie stark ist die Gesamtvergrößerung?",
+   "richtig": 40,
+   "einheit": "-fach",
+   "hilfe1": "Okular mal Objektiv.",
+   "hilfe2": "10 mal 4.",
+   "spur": false,
+   "rtyp": "Vergrößerung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wozu dient der Objektrevolver?",
+   "optionen": [
+    "Er schaltet das Licht an.",
+    "Er trägt das ganze Mikroskop.",
+    "Mit ihm wechselt man die Objektive."
+   ],
+   "richtig": 2,
+   "hilfe1": "Er ist drehbar.",
+   "spur": false,
+   "rtyp": "Bauteile"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Bauteile erfüllen welche Aufgabe?",
+   "personen": [
+    {
+     "name": "Vergrößern"
+    },
+    {
+     "name": "Scharf stellen"
+    },
+    {
+     "name": "Halten"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Objekthalter",
+     "richtig": 2
+    },
+    {
+     "text": "Grobtrieb",
+     "richtig": 1
+    },
+    {
+     "text": "Okular",
+     "richtig": 0
+    },
+    {
+     "text": "Objektiv",
+     "richtig": 0
+    },
+    {
+     "text": "Feintrieb",
+     "richtig": 1
+    },
+    {
+     "text": "Objektträger",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Das Okular und die Objektive enthalten Linsen.",
+   "hilfe2": "Die Triebe sind Räder.",
+   "spur": false,
+   "rtyp": "Bauteile des Mikroskops"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe das Einstellen eines Dauerpräparats in die richtige Reihenfolge.",
+   "items": [
+    "Das Präparat auf den Objekttisch legen",
+    "Das Präparat mit den Halteklammern festklemmen",
+    "Das kleinste Objektiv einstellen",
+    "Mit dem Grobtrieb das Objekt sichtbar machen",
+    "Mit dem Feintrieb scharf stellen"
+   ],
+   "hilfe1": "Zuerst muss das Präparat auf den Tisch.",
+   "hilfe2": "Scharf stellst du erst ganz zum Schluss.",
+   "spur": true,
+   "rtyp": "Mikroskopieren"
+  }
+ ]
+}

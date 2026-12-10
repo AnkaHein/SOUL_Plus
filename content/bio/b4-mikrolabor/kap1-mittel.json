@@ -1,0 +1,163 @@
+{
+ "kap": 1,
+ "stufe": "mittel",
+ "titel": "Tiere im System",
+ "auftrag": "Wirbeltiere und Wirbellose richtig einordnen.",
+ "woerter": 27,
+ "material": [
+  {
+   "kopf": "Prof. Linse erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen im Mikro-Labor!",
+     "Der erste Raum ist ein altes Tier-Labor.",
+     "Hier öffnet die Tür nur, wer die Tiere in das System der Wirbeltiere und Wirbellosen einordnen kann."
+    ]
+   ],
+   "person": "linse"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welche Tiere haben Milchdrüsen, mit denen die Weibchen ihre Jungen säugen?",
+   "optionen": [
+    "Die Reptilien",
+    "Die Fische",
+    "Die Säugetiere"
+   ],
+   "richtig": 2,
+   "hilfe1": "Das steckt schon im Namen der Gruppe.",
+   "spur": false,
+   "rtyp": "Wirbeltierklassen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Womit fangen Hohltiere wie Polypen und Quallen ihre Beute?",
+   "optionen": [
+    "Mit Nesselzellen",
+    "Mit einem Schnabel",
+    "Mit Federn"
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Zellen sind nach einer Pflanze benannt.",
+   "spur": false,
+   "rtyp": "Wirbellose"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Tiere haben einen in Segmente gegliederten Körper und ein Strickleiternervensystem?",
+   "optionen": [
+    "Die Weichtiere",
+    "Die Ringelwürmer",
+    "Die Hohltiere"
+   ],
+   "richtig": 1,
+   "hilfe1": "Der Regenwurm gehört dazu.",
+   "spur": false,
+   "rtyp": "Wirbellose"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Zu welcher Wirbeltierklasse gehören diese Tiere?",
+   "personen": [
+    {
+     "name": "Fische"
+    },
+    {
+     "name": "Amphibien"
+    },
+    {
+     "name": "Reptilien"
+    },
+    {
+     "name": "Säugetiere"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Krokodil",
+     "richtig": 2
+    },
+    {
+     "text": "Salamander",
+     "richtig": 1
+    },
+    {
+     "text": "Fledermaus",
+     "richtig": 3
+    },
+    {
+     "text": "Seepferdchen",
+     "richtig": 0
+    },
+    {
+     "text": "Hai",
+     "richtig": 0
+    },
+    {
+     "text": "Wal",
+     "richtig": 3
+    },
+    {
+     "text": "Schildkröte",
+     "richtig": 2
+    },
+    {
+     "text": "Frosch",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Amphibien nennt man auch Lurche.",
+   "hilfe2": "Der Wal ist kein Fisch.",
+   "spur": false,
+   "rtyp": "Wirbeltiere sortieren"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Merkmale gehören zu welcher Gruppe der Gliederfüßer?",
+   "personen": [
+    {
+     "name": "Insekten"
+    },
+    {
+     "name": "Spinnentiere"
+    },
+    {
+     "name": "Krebse"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Zweigliedriger Körper",
+     "richtig": 1
+    },
+    {
+     "text": "Zwei Paar Antennen",
+     "richtig": 2
+    },
+    {
+     "text": "Sechs Beine",
+     "richtig": 0
+    },
+    {
+     "text": "Kräftige Scheren",
+     "richtig": 2
+    },
+    {
+     "text": "Acht Beine",
+     "richtig": 1
+    },
+    {
+     "text": "Dreigliedriger Körper",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Zähle die Körperabschnitte und die Beine.",
+   "hilfe2": "Spinnen haben mehr Beine als Insekten.",
+   "spur": true,
+   "rtyp": "Gliederfüßer"
+  }
+ ]
+}

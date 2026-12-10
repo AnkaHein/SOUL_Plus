@@ -1,0 +1,104 @@
+{
+ "id": "b3-insektarium",
+ "kurz": "b3",
+ "fach": "bio",
+ "sprache": "de",
+ "stufe": "mittel",
+ "klasse": 6,
+ "hinweis": true,
+ "titel": "Insektarium Summ",
+ "untertitel": "Klasse 6 · Wirbellose Tiere: Sechs Kammern im Insektarium",
+ "kachel": "assets/bausteine/b3.webp",
+ "labels": {
+  "kap": "Kammer",
+  "kaps": "Kammern",
+  "spur": "Kammer-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "BIENEN",
+ "einleitung": "Willkommen im Insektarium Summ! Nach Feierabend sind alle Kammern des Hauses verriegelt, und das Sicherheitssystem stellt Fragen. Insektenforscherin Dr. Summ und Hausmeister Herr Krabbel brauchen deine Hilfe. Sechs Kammern müssen geöffnet werden, und hinter jeder warten Rätsel rund um die wirbellosen Tiere. Du kennst dich damit schon aus. Jede Kammer gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "summ": {
+   "name": "Dr. Summ",
+   "rolle": "Insektenforscherin",
+   "img": "assets/figuren/summ.webp"
+  },
+  "krabbel": {
+   "name": "Herr Krabbel",
+   "rolle": "Hausmeister",
+   "img": "assets/figuren/krabbel.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Wurmi",
+  "img": "assets/hilfe/wurmi.webp",
+  "emoji": "🪱",
+  "jubel": [
+   "Wurmi schlängelt sich vor Freude!",
+   "Gut gemacht, Forscher!",
+   "Kammer geöffnet!",
+   "Das war spitze!",
+   "Du bist ein echter Insektenprofi!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Ohne Wirbelsäule",
+   "teaser": "Wirbellose Tiere gibt es in großer Vielfalt.",
+   "begruessung": "Ich bin Wurmi, der Regenwurm. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Die erste Kammer ist offen!",
+   "buchstabe": "B",
+   "bild": "assets/kapitel/b3-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Der Regenwurm",
+   "teaser": "Bau, Bewegung und Sinne des Erdbewohners.",
+   "begruessung": "Ich bin vorn dünn, hinten dick und überall feucht.",
+   "ende": "Wurmi hat die Tür aufgeschoben.",
+   "buchstabe": "I",
+   "bild": "assets/kapitel/b3-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Ordnung im Insektenreich",
+   "teaser": "Fünf Ordnungen und ihre Merkmale.",
+   "begruessung": "Denke an die Tabelle mit den Ordnungen.",
+   "ende": "Alle Insekten sind einsortiert.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/b3-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Verwandlung und Mundwerkzeuge",
+   "teaser": "Vom Ei zum Insekt und wie es frisst.",
+   "begruessung": "Ei, Larve, Puppe: Du kennst den Ablauf.",
+   "ende": "Die Verwandlung ist geschafft.",
+   "buchstabe": "N",
+   "bild": "assets/kapitel/b3-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Flügel, Beine, Atmung",
+   "teaser": "Wie Insekten an das Landleben angepasst sind.",
+   "begruessung": "Insekten atmen ohne Lunge.",
+   "ende": "Die Luftkammer ist offen.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/b3-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Bienenstaat und mehr",
+   "teaser": "Arbeitsbienen, Nutzinsekten und Parasiten.",
+   "begruessung": "Die letzte Kammer wird von Bienen bewacht.",
+   "ende": "Das Insektarium ist wieder offen!",
+   "buchstabe": "N",
+   "bild": "assets/kapitel/b3-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Insektarium Summ: gerettet!",
+  "text": "Alle sechs Kammern sind offen. Das Lösungswort lautet BIENEN. Dr. Summ, Herr Krabbel und Wurmi danken dir für die Rettung!"
+ }
+}

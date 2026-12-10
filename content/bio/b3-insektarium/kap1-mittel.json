@@ -1,0 +1,126 @@
+{
+ "kap": 1,
+ "stufe": "mittel",
+ "titel": "Ohne Wirbelsäule",
+ "auftrag": "Wirbellose Tiere gibt es in großer Vielfalt.",
+ "woerter": 29,
+ "material": [
+  {
+   "kopf": "Dr. Summ erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen im Insektarium Summ!",
+     "Die erste Kammer ist verriegelt.",
+     "Das Sicherheitssystem zeigt Bilder von Tieren und will wissen, ob sie eine Wirbelsäule haben und zu welcher Gruppe sie gehören."
+    ]
+   ],
+   "person": "summ"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welches Merkmal besitzen Wirbeltiere, aber Wirbellose nicht?",
+   "optionen": [
+    "Ein Nervensystem",
+    "Eine Wirbelsäule",
+    "Eine Haut"
+   ],
+   "richtig": 1,
+   "hilfe1": "Der Name verrät das Merkmal.",
+   "spur": false,
+   "rtyp": "Merkmal erkennen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Mit ungefähr 800 000 Arten ist diese Tiergruppe die artenreichste auf der Erde. Welche ist es?",
+   "optionen": [
+    "Die Vögel",
+    "Die Fische",
+    "Die Insekten"
+   ],
+   "richtig": 2,
+   "hilfe1": "Sie bewohnen fast alle Lebensräume.",
+   "hilfe2": "Die Honigbiene gehört dazu.",
+   "spur": false,
+   "rtyp": "Tiergruppe"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Zu welcher Gruppe wirbelloser Tiere gehört der Flusskrebs?",
+   "optionen": [
+    "Zu den Fischen",
+    "Zu den Krebstieren",
+    "Zu den Vögeln"
+   ],
+   "richtig": 1,
+   "hilfe1": "Der Name steckt schon im Tier.",
+   "spur": false,
+   "rtyp": "Tiergruppe"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Zu welcher Gruppe gehört der Regenwurm?",
+   "optionen": [
+    "Zu den Wenigborstern",
+    "Zu den Lurchen",
+    "Zu den Fischen"
+   ],
+   "richtig": 0,
+   "hilfe1": "Er hat nur wenige Borsten an jedem Körperring.",
+   "spur": false,
+   "rtyp": "Tiergruppe"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Wirbeltier oder Wirbelloser? Ordne zu.",
+   "personen": [
+    {
+     "name": "Wirbeltier"
+    },
+    {
+     "name": "Wirbelloses Tier"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Süßwasserpolyp",
+     "richtig": 1
+    },
+    {
+     "text": "Weinbergschnecke",
+     "richtig": 1
+    },
+    {
+     "text": "Hausrind",
+     "richtig": 0
+    },
+    {
+     "text": "Ente",
+     "richtig": 0
+    },
+    {
+     "text": "Honigbiene",
+     "richtig": 1
+    },
+    {
+     "text": "Kreuzspinne",
+     "richtig": 1
+    },
+    {
+     "text": "Grasfrosch",
+     "richtig": 0
+    },
+    {
+     "text": "Karpfen",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Wirbeltiere haben eine Wirbelsäule.",
+   "hilfe2": "Fische, Lurche, Vögel und Säugetiere sind Wirbeltiere.",
+   "spur": true,
+   "rtyp": "Tiere sortieren"
+  }
+ ]
+}

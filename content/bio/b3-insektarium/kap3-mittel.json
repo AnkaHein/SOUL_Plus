@@ -1,0 +1,132 @@
+{
+ "kap": 3,
+ "stufe": "mittel",
+ "titel": "Ordnung im Insektenreich",
+ "auftrag": "Fünf Ordnungen und ihre Merkmale.",
+ "woerter": 25,
+ "material": [
+  {
+   "kopf": "Dr. Summ erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "In der dritten Kammer hängen fünf große Schaukästen.",
+     "Die Insekten sind durcheinandergeraten.",
+     "Nur wenn du die Ordnungen und ihre Merkmale kennst, geht die Tür auf."
+    ]
+   ],
+   "person": "summ"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wie ist der Körper eines Insekts gegliedert?",
+   "optionen": [
+    "In Kopf, Rumpf und Schwanz",
+    "In Kopf und Rumpf",
+    "In Kopf, Brust und Hinterleib"
+   ],
+   "richtig": 2,
+   "hilfe1": "Der Körper hat drei Abschnitte.",
+   "spur": false,
+   "rtyp": "Bau der Insekten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Ordnung ist die größte und hat harte Deckflügel?",
+   "optionen": [
+    "Die Käfer",
+    "Die Zweiflügler",
+    "Die Schmetterlinge"
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Vorderflügel schützen die zarten Hinterflügel.",
+   "spur": false,
+   "rtyp": "Insektenordnung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Bei welcher Ordnung sind die Hinterflügel zu Schwingkölbchen umgebildet?",
+   "optionen": [
+    "Bei den Käfern",
+    "Bei den Heuschrecken",
+    "Bei den Zweiflüglern"
+   ],
+   "richtig": 2,
+   "hilfe1": "Sie haben nur zwei häutige Flügel.",
+   "hilfe2": "Mücken und Fliegen gehören dazu.",
+   "spur": false,
+   "rtyp": "Insektenordnung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Insektenordnung hat kräftige Sprungbeine und eine unvollkommene Verwandlung?",
+   "optionen": [
+    "Die Hautflügler",
+    "Die Heuschrecken",
+    "Die Schmetterlinge"
+   ],
+   "richtig": 1,
+   "hilfe1": "Das Jungtier sieht schon aus wie das erwachsene Tier.",
+   "spur": false,
+   "rtyp": "Insektenordnung"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Zu welcher Ordnung gehören diese Insekten?",
+   "personen": [
+    {
+     "name": "Hautflügler"
+    },
+    {
+     "name": "Käfer"
+    },
+    {
+     "name": "Schmetterlinge"
+    },
+    {
+     "name": "Zweiflügler"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Zitronenfalter",
+     "richtig": 2
+    },
+    {
+     "text": "Kohlweißling",
+     "richtig": 2
+    },
+    {
+     "text": "Marienkäfer",
+     "richtig": 1
+    },
+    {
+     "text": "Ameise",
+     "richtig": 0
+    },
+    {
+     "text": "Mücke",
+     "richtig": 3
+    },
+    {
+     "text": "Bremse",
+     "richtig": 3
+    },
+    {
+     "text": "Hirschkäfer",
+     "richtig": 1
+    },
+    {
+     "text": "Honigbiene",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Denke an die Tabelle mit den Vertretern.",
+   "hilfe2": "Der Name verrät oft das Merkmal.",
+   "spur": true,
+   "rtyp": "Insekten sortieren"
+  }
+ ]
+}

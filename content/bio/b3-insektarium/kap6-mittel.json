@@ -1,0 +1,121 @@
+{
+ "kap": 6,
+ "stufe": "mittel",
+ "titel": "Bienenstaat und mehr",
+ "auftrag": "Arbeitsbienen, Nutzinsekten und Parasiten.",
+ "woerter": 26,
+ "material": [
+  {
+   "kopf": "Herr Krabbel berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das ist die letzte Kammer!",
+     "Sie liegt mitten im Bienenstock.",
+     "Das System fragt nach dem Leben der Arbeitsbiene, nach dem Nutzen der Insekten und nach Parasiten."
+    ]
+   ],
+   "person": "krabbel"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Aufgaben einer Arbeitsbiene im Laufe ihres Lebens in die richtige Reihenfolge.",
+   "items": [
+    "Zellen reinigen",
+    "Larven füttern (Ammenbiene)",
+    "Wachszellen bauen (Baubiene)",
+    "Nektar zu Honig verarbeiten",
+    "Den Stock bewachen",
+    "Nektar und Pollen sammeln"
+   ],
+   "hilfe1": "Direkt nach dem Schlüpfen beginnt die Arbeit im Stock.",
+   "hilfe2": "Die Sammelbiene hat den letzten Abschnitt.",
+   "spur": false,
+   "rtyp": "Lebensuhr"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eine Kundschafterbiene entdeckt eine Futterquelle ganz in der Nähe des Stocks. Welchen Tanz führt sie auf?",
+   "optionen": [
+    "Den Regentanz",
+    "Den Schwänzeltanz",
+    "Den Rundtanz"
+   ],
+   "richtig": 2,
+   "hilfe1": "Bei geringer Entfernung wird der einfachere Tanz getanzt.",
+   "spur": false,
+   "rtyp": "Kommunikation"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Blattläuse frisst ein Marienkäfer am Tag bis zu?",
+   "richtig": 50,
+   "einheit": "Blattläuse",
+   "hilfe1": "Es ist eine runde Zahl.",
+   "hilfe2": "Es sind weniger als hundert.",
+   "spur": false,
+   "rtyp": "Nutzinsekten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Der Bandwurm lebt im Darm des Menschen. Was für ein Parasit ist er?",
+   "optionen": [
+    "Ein Außenparasit",
+    "Ein Innenparasit",
+    "Ein Bestäuber"
+   ],
+   "richtig": 1,
+   "hilfe1": "Er lebt im Inneren des Körpers.",
+   "hilfe2": "Zecken und Flöhe sind das Gegenteil.",
+   "spur": false,
+   "rtyp": "Parasiten"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Wer ist wer im Bienenstaat?",
+   "personen": [
+    {
+     "name": "Bienenkönigin"
+    },
+    {
+     "name": "Arbeitsbiene"
+    },
+    {
+     "name": "Drohne"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Hat zurückgebildete Eierstöcke",
+     "richtig": 1
+    },
+    {
+     "text": "Begattet die Königin",
+     "richtig": 2
+    },
+    {
+     "text": "Wird bis zu vier Jahre alt",
+     "richtig": 0
+    },
+    {
+     "text": "Hat keinen Giftstachel",
+     "richtig": 2
+    },
+    {
+     "text": "Sammelt Nektar und Pollen",
+     "richtig": 1
+    },
+    {
+     "text": "Legt als einzige Eier",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Königin ist die einzige fruchtbare Biene.",
+   "hilfe2": "Die Drohnen sind die Männchen.",
+   "spur": true,
+   "rtyp": "Bienenwesen"
+  }
+ ]
+}

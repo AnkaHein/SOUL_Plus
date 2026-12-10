@@ -1,0 +1,123 @@
+{
+ "kap": 2,
+ "stufe": "mittel",
+ "titel": "Der Regenwurm",
+ "auftrag": "Bau, Bewegung und Sinne des Erdbewohners.",
+ "woerter": 28,
+ "material": [
+  {
+   "kopf": "Herr Krabbel berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Kammer zwei ist die Erdkammer.",
+     "Hinter der Glasscheibe lebt ein Regenwurm.",
+     "Das System fragt nach seinem Körper, seiner Bewegung und seinen Sinnen.",
+     "Du hast ihn ja selbst untersucht!"
+    ]
+   ],
+   "person": "krabbel"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Warum sind Regenwürmer Feuchtlufttiere?",
+   "optionen": [
+    "Sie atmen über ihre feuchte Körperoberfläche.",
+    "Sie brauchen Nebel zum Fliegen.",
+    "Sie trinken nur Regenwasser."
+   ],
+   "richtig": 0,
+   "hilfe1": "Ohne Feuchtigkeit können sie nicht atmen.",
+   "spur": false,
+   "rtyp": "Anpassung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was bewirken Regenwürmer im Boden?",
+   "optionen": [
+    "Sie trocknen den Boden aus.",
+    "Sie machen den Boden hart.",
+    "Sie durchmischen und lockern ihn, das fördert die Humusbildung."
+   ],
+   "richtig": 2,
+   "hilfe1": "Denke an das Glasgefäß mit Sand und Humus.",
+   "spur": false,
+   "rtyp": "Ökologische Bedeutung"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Glieder (Ringe) kann man ungefähr am Körper des Regenwurms zählen?",
+   "richtig": 150,
+   "einheit": "Glieder",
+   "hilfe1": "Es sind mehr als hundert.",
+   "hilfe2": "Es sind weniger als zweihundert.",
+   "spur": false,
+   "rtyp": "Bau"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Fortbewegung des Regenwurms in die richtige Reihenfolge.",
+   "items": [
+    "Die Ringmuskulatur zieht sich zusammen: Der Körper wird dünner und länger",
+    "Die Längsmuskulatur zieht sich zusammen: Der Körper wird kürzer und dicker",
+    "Das Hinterteil wird nachgezogen",
+    "Die Chitinborsten kratzen am Boden: Man hört ein Rascheln"
+   ],
+   "hilfe1": "Zuerst muss sich der Körper strecken.",
+   "hilfe2": "Das Geräusch entsteht erst beim Nachziehen.",
+   "spur": false,
+   "rtyp": "Ablauf"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welcher Körperteil hat welche Eigenschaft? Ordne zu.",
+   "personen": [
+    {
+     "name": "Vorderende"
+    },
+    {
+     "name": "Hinterende"
+    },
+    {
+     "name": "Unterseite"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Viele Sinneszellen",
+     "richtig": 0
+    },
+    {
+     "text": "Oberschlundganglion",
+     "richtig": 0
+    },
+    {
+     "text": "Wenige Sinneszellen",
+     "richtig": 1
+    },
+    {
+     "text": "Chitinborsten",
+     "richtig": 2
+    },
+    {
+     "text": "Fühlt sich trocken an",
+     "richtig": 2
+    },
+    {
+     "text": "Kloake",
+     "richtig": 1
+    },
+    {
+     "text": "Mundöffnung",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Vorn sitzt der Nervenknoten.",
+   "hilfe2": "Die Borsten helfen bei der Fortbewegung.",
+   "spur": true,
+   "rtyp": "Körper des Regenwurms"
+  }
+ ]
+}

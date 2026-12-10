@@ -1,0 +1,104 @@
+{
+ "id": "b4-mikrolabor",
+ "kurz": "b4",
+ "fach": "bio",
+ "sprache": "de",
+ "stufe": "mittel",
+ "klasse": 6,
+ "hinweis": true,
+ "titel": "Mikro-Labor",
+ "untertitel": "Klasse 6 · Das Leben unter der Lupe: Sechs Räume im Zellforschungsinstitut",
+ "kachel": "assets/bausteine/b4.webp",
+ "labels": {
+  "kap": "Raum",
+  "kaps": "Räume",
+  "spur": "Raum-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "ZELLEN",
+ "einleitung": "Willkommen im Mikro-Labor! Das Zellforschungsinstitut ist über Nacht geschrumpft, und alle Türen haben sich verriegelt. Professorin Linse und Laborassistent Herr Tubus brauchen deine Hilfe. Sechs Räume müssen geöffnet werden, und in jedem wartet ein Rätsel aus der Welt der Zellen. Du kennst dich damit schon aus. Jeder Raum gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "linse": {
+   "name": "Prof. Linse",
+   "rolle": "Mikroskopikerin",
+   "img": "assets/figuren/linse.webp"
+  },
+  "tubus": {
+   "name": "Herr Tubus",
+   "rolle": "Laborassistent",
+   "img": "assets/figuren/tubus.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Zelli",
+  "img": "assets/hilfe/zelli.webp",
+  "emoji": "🔬",
+  "jubel": [
+   "Zelli teilt sich vor Freude!",
+   "Gut gemacht, Forscher!",
+   "Raum geöffnet!",
+   "Das war spitze!",
+   "Du bist ein echter Mikroskopiker!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Tiere im System",
+   "teaser": "Wirbeltiere und Wirbellose richtig einordnen.",
+   "begruessung": "Ich bin Zelli, die kleinste lebende Einheit. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Der erste Raum ist offen!",
+   "buchstabe": "Z",
+   "bild": "assets/kapitel/b4-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Lupe und Zelltheorie",
+   "teaser": "Linsen, Forscher und eine große Entdeckung.",
+   "begruessung": "Denke an den Versuch mit der Handlupe.",
+   "ende": "Die Linse hat den Weg gezeigt.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/b4-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Das Mikroskop",
+   "teaser": "Bauteile, Vergrößerung und richtiges Einstellen.",
+   "begruessung": "Okular mal Objektiv: Das ist die Formel.",
+   "ende": "Das Bild ist scharf!",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/b4-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Form und Größe von Zellen",
+   "teaser": "Einzeller, Mehrzeller und viele Zellformen.",
+   "begruessung": "Zellen sehen sehr unterschiedlich aus.",
+   "ende": "Alle Zellformen sind erkannt.",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/b4-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Die Pflanzenzelle",
+   "teaser": "Bestandteile, Aufgaben und das Zellmodell.",
+   "begruessung": "Denke an dein selbstgebautes Zellmodell.",
+   "ende": "Das Modell ist komplett.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/b4-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Präparate und Vergleich",
+   "teaser": "Zwiebelhaut, Zeichnung und Pantoffeltierchen.",
+   "begruessung": "Der letzte Raum fragt nach dem Mikroskopieren.",
+   "ende": "Das Mikro-Labor ist wieder offen!",
+   "buchstabe": "N",
+   "bild": "assets/kapitel/b4-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Mikro-Labor: gerettet!",
+  "text": "Alle sechs Räume sind offen. Das Lösungswort lautet ZELLEN. Prof. Linse, Herr Tubus und Zelli danken dir für die Rettung!"
+ }
+}

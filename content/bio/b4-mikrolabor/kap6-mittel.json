@@ -1,0 +1,117 @@
+{
+ "kap": 6,
+ "stufe": "mittel",
+ "titel": "Präparate und Vergleich",
+ "auftrag": "Zwiebelhaut, Zeichnung und Pantoffeltierchen.",
+ "woerter": 29,
+ "material": [
+  {
+   "kopf": "Herr Tubus berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das ist der letzte Raum!",
+     "Er führt hinaus aus dem Labor.",
+     "Das System fragt nach dem Zeichnen, dem Zwiebelpräparat, dem Pantoffeltierchen und nach dem Unterschied zwischen Pflanzen- und Tierzellen."
+    ]
+   ],
+   "person": "tubus"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Womit zeichnet man mikroskopische Zeichnungen?",
+   "optionen": [
+    "Ausschließlich mit dem Bleistift",
+    "Mit Buntstiften",
+    "Mit einem Filzstift"
+   ],
+   "richtig": 0,
+   "hilfe1": "Dazu gehört auch weißes Papier.",
+   "spur": false,
+   "rtyp": "Mikroskopisch zeichnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Mit welcher Lösung wird beim Zwiebelhautpräparat der Zellkern sichtbar?",
+   "optionen": [
+    "Mit Spülmittel",
+    "Mit Salzwasser",
+    "Mit Iod-Kalium-Iodid-Lösung"
+   ],
+   "richtig": 2,
+   "hilfe1": "Die Lösung färbt den Kern.",
+   "spur": false,
+   "rtyp": "Frischpräparat"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie bewegt sich das Pantoffeltierchen durchs Wasser?",
+   "optionen": [
+    "Mit vielen winzigen Wimpern (Cilien)",
+    "Mit zwei großen Flügeln",
+    "Mit Beinen"
+   ],
+   "richtig": 0,
+   "hilfe1": "Sie schlagen schnell und gleichmäßig.",
+   "spur": false,
+   "rtyp": "Einzeller"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was ist die kleinste lebende Einheit aller Lebewesen?",
+   "optionen": [
+    "Das Organ",
+    "Die Zelle",
+    "Der Zellkern"
+   ],
+   "richtig": 1,
+   "hilfe1": "Sie steckt im Titel dieses Bausteins.",
+   "spur": false,
+   "rtyp": "Organisation"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Wo kommt der Zellbestandteil vor? Ordne zu.",
+   "personen": [
+    {
+     "name": "Nur in Pflanzenzellen"
+    },
+    {
+     "name": "In Pflanzen- und Tierzellen"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Chloroplasten",
+     "richtig": 0
+    },
+    {
+     "text": "Zellkern",
+     "richtig": 1
+    },
+    {
+     "text": "Zellmembran",
+     "richtig": 1
+    },
+    {
+     "text": "Vakuole",
+     "richtig": 0
+    },
+    {
+     "text": "Zellwand",
+     "richtig": 0
+    },
+    {
+     "text": "Mitochondrien",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Tierzellen haben keine feste Wand.",
+   "hilfe2": "Nur Pflanzen betreiben Fotosynthese.",
+   "spur": true,
+   "rtyp": "Pflanzen- und Tierzellen"
+  }
+ ]
+}
