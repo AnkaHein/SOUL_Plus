@@ -1,0 +1,137 @@
+{
+ "kap": 1,
+ "stufe": "leicht",
+ "titel": "Zwei Welten",
+ "auftrag": "Wasser und Land: Wer gehört wohin?",
+ "woerter": 31,
+ "material": [
+  {
+   "kopf": "Frau Dr. Quaak erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen im Terrarienhaus!",
+     "Die erste Tür trägt ein Schloss mit zwei Symbolen: einer Welle und einem Blatt.",
+     "Es öffnet sich nur, wenn du weißt, wer in beiden Welten zu Hause ist."
+    ]
+   ],
+   "person": "quaak"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Das Wort „Amphibie“ kommt aus dem Lateinischen. Was bedeutet es?",
+   "optionen": [
+    "doppellebig",
+    "Nachttier",
+    "Springer"
+   ],
+   "richtig": 0,
+   "hilfe1": "Amphibien leben in zwei Lebensräumen.",
+   "spur": false,
+   "rtyp": "Wortbedeutung"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Froschlurch oder Schwanzlurch? Ordne die Eigenschaften zu.",
+   "personen": [
+    {
+     "name": "Froschlurch"
+    },
+    {
+     "name": "Schwanzlurch"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "hüpfende Fortbewegung",
+     "richtig": 0
+    },
+    {
+     "text": "lang gestreckter Körper",
+     "richtig": 1
+    },
+    {
+     "text": "kurze Beine",
+     "richtig": 1
+    },
+    {
+     "text": "Hinterbeine deutlich länger als Vorderbeine",
+     "richtig": 0
+    },
+    {
+     "text": "haben einen Schwanz",
+     "richtig": 1
+    },
+    {
+     "text": "schlängelnde Fortbewegung",
+     "richtig": 1
+    },
+    {
+     "text": "haben keinen Schwanz",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Frösche hüpfen, Molche laufen und schlängeln.",
+   "hilfe2": "Der Name verrät, ob ein Schwanz da ist.",
+   "spur": false,
+   "rtyp": "Eigenschaften sortieren"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Amphibien legen ihre Eier im Wasser ab. Warum nicht an Land?",
+   "optionen": [
+    "Die Eier würden an Land zu schwer.",
+    "Die Eier haben keine harte Schale und würden austrocknen.",
+    "An Land gibt es keine Insekten."
+   ],
+   "richtig": 1,
+   "hilfe1": "Denke an die Hülle der Eier.",
+   "spur": false,
+   "rtyp": "Fortpflanzung"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Ordne die Tiere zu.",
+   "personen": [
+    {
+     "name": "Froschlurche"
+    },
+    {
+     "name": "Schwanzlurche"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Teichmolch",
+     "richtig": 1
+    },
+    {
+     "text": "Feuersalamander",
+     "richtig": 1
+    },
+    {
+     "text": "Laubfrosch",
+     "richtig": 0
+    },
+    {
+     "text": "Erdkröte",
+     "richtig": 0
+    },
+    {
+     "text": "Kammmolch",
+     "richtig": 1
+    },
+    {
+     "text": "Teichfrosch",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Frösche und Kröten haben keinen Schwanz.",
+   "hilfe2": "Molche und Salamander haben einen langen Schwanz.",
+   "spur": true,
+   "rtyp": "Tiere sortieren"
+  }
+ ]
+}

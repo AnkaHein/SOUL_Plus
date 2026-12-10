@@ -1,0 +1,122 @@
+{
+ "kap": 2,
+ "stufe": "leicht",
+ "titel": "Drei Becken, drei Welten",
+ "auftrag": "Meer, See und Wanderstrecke: Wer lebt wo?",
+ "woerter": 40,
+ "material": [
+  {
+   "kopf": "Käpt’n Kiemen berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "In der Aquarienhalle stehen drei große Becken.",
+     "Das erste ist mit Meerwasser gefüllt, das zweite mit Süßwasser aus Seen und Flüssen.",
+     "Das dritte ist eine lange Wanderstrecke zwischen beiden.",
+     "Die Fische sind durcheinander geraten.",
+     "Hilf mir, sie wieder richtig einzusetzen!"
+    ]
+   ],
+   "person": "kiemen"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Dieser silbrige, schlanke Fisch ist ein typischer Schwarmfisch. Er lebt im Atlantik, in der Nordsee und in der Ostsee. Welcher ist es?",
+   "optionen": [
+    "Hering",
+    "Rotfeder",
+    "Aal",
+    "Hecht"
+   ],
+   "richtig": 0,
+   "hilfe1": "Der Fisch lebt im Salzwasser.",
+   "hilfe2": "Er schwimmt immer in einer großen Gruppe.",
+   "spur": false,
+   "rtyp": "Fisch erkennen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Dieser Süßwasser-Raubfisch wird bis zu 1,5 Meter lang. Er jagt auch Vögel und kleine Säugetiere, die ins Wasser fallen. Welcher ist es?",
+   "optionen": [
+    "Stichling",
+    "Hering",
+    "Hecht",
+    "Rotfeder"
+   ],
+   "richtig": 2,
+   "hilfe1": "Er ist ein großer Raubfisch.",
+   "hilfe2": "Er lebt in Seen und langsam fließenden Gewässern.",
+   "spur": false,
+   "rtyp": "Fisch erkennen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein Lachs wird im Süßwasser geboren. Wie geht sein Leben weiter?",
+   "optionen": [
+    "Er bleibt sein ganzes Leben im Teich.",
+    "Er lebt später im Meer und kehrt zum Laichen in seinen Geburtsfluss zurück.",
+    "Er lebt im Meer und laicht in der Tiefsee."
+   ],
+   "richtig": 1,
+   "hilfe1": "Lachse gehören zu den Wanderfischen.",
+   "hilfe2": "Wanderfische leben im Süß- und im Salzwasser.",
+   "spur": false,
+   "rtyp": "Wanderfisch"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Setze die Fische in das richtige Becken.",
+   "personen": [
+    {
+     "name": "Salzwasserfisch"
+    },
+    {
+     "name": "Süßwasserfisch"
+    },
+    {
+     "name": "Wanderfisch"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Rotfeder",
+     "richtig": 1
+    },
+    {
+     "text": "Hecht",
+     "richtig": 1
+    },
+    {
+     "text": "Hering",
+     "richtig": 0
+    },
+    {
+     "text": "Lachs",
+     "richtig": 2
+    },
+    {
+     "text": "Scholle",
+     "richtig": 0
+    },
+    {
+     "text": "Flussbarsch",
+     "richtig": 1
+    },
+    {
+     "text": "Stör",
+     "richtig": 2
+    },
+    {
+     "text": "Aal",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Wanderfische leben in beiden Wasserarten.",
+   "hilfe2": "Überlege, wo der Fisch hauptsächlich lebt.",
+   "spur": true,
+   "rtyp": "Fische sortieren"
+  }
+ ]
+}

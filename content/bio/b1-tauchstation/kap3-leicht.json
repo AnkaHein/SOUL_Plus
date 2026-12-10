@@ -1,0 +1,113 @@
+{
+ "kap": 3,
+ "stufe": "leicht",
+ "titel": "Der Bauplan",
+ "auftrag": "Außen und innen: Was steckt in einem Fisch?",
+ "woerter": 33,
+ "material": [
+  {
+   "kopf": "Dr. Wellen erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Auf dem Präpariertisch liegt ein Fisch.",
+     "Die dritte Schleuse öffnet sich nur, wenn du den Bauplan kennst.",
+     "Der Computer zeigt Bilder mit Nummern und fragt nach den Namen und den Aufgaben der Körperteile."
+    ]
+   ],
+   "person": "wellen"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Dieses Organ ist ein gasgefüllter Hohlraum im Bauch. Es regelt die Schwimmtiefe des Fisches. Wie heißt es?",
+   "optionen": [
+    "Schwimmblase",
+    "Kiemendeckel",
+    "Barteln"
+   ],
+   "richtig": 0,
+   "hilfe1": "Der Fisch kann damit auf- und absteigen.",
+   "spur": false,
+   "rtyp": "Bauteil erkennen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was nimmt der Fisch mit dem Seitenlinienorgan wahr?",
+   "optionen": [
+    "Sonnenlicht",
+    "Töne aus der Luft",
+    "Wasserbewegungen und Strömungen"
+   ],
+   "richtig": 2,
+   "hilfe1": "Das Organ ist ein Kanal unter der Haut mit kleinen Öffnungen.",
+   "hilfe2": "Es hat mit dem Wasser zu tun, in dem der Fisch schwimmt.",
+   "spur": false,
+   "rtyp": "Bauteil erkennen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Fische sind wechselwarm. Was bedeutet das?",
+   "optionen": [
+    "Ihre Körpertemperatur passt sich der Wassertemperatur an.",
+    "Ihr Körper hat immer genau 37 Grad.",
+    "Sie wechseln im Winter ihre Farbe."
+   ],
+   "richtig": 0,
+   "hilfe1": "Das Wort „wechselnd“ steckt darin.",
+   "spur": false,
+   "rtyp": "Begriff erklären"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Liegt das Körperteil außen oder innen? Ordne zu.",
+   "personen": [
+    {
+     "name": "Außen am Fisch"
+    },
+    {
+     "name": "Innen im Fisch"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Leber",
+     "richtig": 1
+    },
+    {
+     "text": "Schwanzflosse",
+     "richtig": 0
+    },
+    {
+     "text": "Rückenflosse",
+     "richtig": 0
+    },
+    {
+     "text": "Niere",
+     "richtig": 1
+    },
+    {
+     "text": "Bauchflosse",
+     "richtig": 0
+    },
+    {
+     "text": "Kiemendeckel",
+     "richtig": 0
+    },
+    {
+     "text": "Herz",
+     "richtig": 1
+    },
+    {
+     "text": "Schwimmblase",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Flossen und Kiemendeckel sieht man von außen.",
+   "hilfe2": "Für die Organe muss man den Fisch aufschneiden.",
+   "spur": true,
+   "rtyp": "Bauplan sortieren"
+  }
+ ]
+}

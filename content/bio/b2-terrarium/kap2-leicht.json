@@ -1,0 +1,107 @@
+{
+ "kap": 2,
+ "stufe": "leicht",
+ "titel": "Der Teichfrosch",
+ "auftrag": "Skelett, Schwimmhäute und ein großer Sprung.",
+ "woerter": 29,
+ "material": [
+  {
+   "kopf": "Herr Schuppe berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Hinter der zweiten Tür liegt das Teichbecken.",
+     "Im Glaskasten hängt das Skelett eines Teichfrosches.",
+     "Daneben steht ein Hebel.",
+     "Er öffnet die Tür, wenn du die Bewegungen des Frosches kennst."
+    ]
+   ],
+   "person": "schuppe"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wozu dienen die Schwimmhäute zwischen den Zehen des Frosches?",
+   "optionen": [
+    "Sie speichern Nahrung für den Winter.",
+    "Sie helfen ihm beim Atmen.",
+    "Sie vergrößern die Fläche der Füße, sodass der Frosch besser schwimmt."
+   ],
+   "richtig": 2,
+   "hilfe1": "Denke an Flossen.",
+   "spur": false,
+   "rtyp": "Bau des Frosches"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Gliedmaßen sorgen beim Frosch für den kräftigen Absprung?",
+   "optionen": [
+    "Der Schwanz",
+    "Die langen Hinterbeine",
+    "Die kurzen Vorderbeine"
+   ],
+   "richtig": 1,
+   "hilfe1": "Der Frosch drückt sich vom Boden ab.",
+   "hilfe2": "Ein Froschlurch hat keinen Schwanz.",
+   "spur": false,
+   "rtyp": "Bau des Frosches"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welcher Knochen gehört zur Vorder- oder zur Hintergliedmaße?",
+   "personen": [
+    {
+     "name": "Vordergliedmaße"
+    },
+    {
+     "name": "Hintergliedmaße"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Oberarmknochen",
+     "richtig": 0
+    },
+    {
+     "text": "Fußknochen",
+     "richtig": 1
+    },
+    {
+     "text": "Unterarmknochen",
+     "richtig": 0
+    },
+    {
+     "text": "Handknochen",
+     "richtig": 0
+    },
+    {
+     "text": "Oberschenkelknochen",
+     "richtig": 1
+    },
+    {
+     "text": "Unterschenkelknochen",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Arm- und Handknochen sitzen vorn.",
+   "hilfe2": "Schenkel und Fuß gehören zu den Hinterbeinen.",
+   "spur": false,
+   "rtyp": "Skelett sortieren"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe den Sprung des Frosches in die richtige Reihenfolge.",
+   "items": [
+    "Der Frosch sitzt mit angewinkelten Hinterbeinen",
+    "Er stößt sich mit den kräftigen Hinterbeinen vom Boden ab",
+    "In der Luft streckt er die Hinterbeine ganz aus",
+    "Er landet auf den kurzen Vorderbeinen und fängt den Aufprall ab"
+   ],
+   "hilfe1": "Zuerst muss er sitzen und sich bereit machen.",
+   "hilfe2": "Gelandet wird mit den Vorderbeinen.",
+   "spur": true,
+   "rtyp": "Ablauf"
+  }
+ ]
+}

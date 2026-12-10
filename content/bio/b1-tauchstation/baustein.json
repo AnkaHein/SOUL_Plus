@@ -1,0 +1,104 @@
+{
+ "id": "b1-tauchstation",
+ "kurz": "b1",
+ "fach": "bio",
+ "sprache": "de",
+ "stufe": "leicht",
+ "klasse": 5,
+ "hinweis": true,
+ "titel": "Tauchstation Aqua",
+ "untertitel": "Klasse 5 · Fische: Sechs Schleusen unter Wasser",
+ "kachel": "assets/bausteine/b1.webp",
+ "labels": {
+  "kap": "Schleuse",
+  "kaps": "Schleusen",
+  "spur": "Schleusen-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "FLOSSE",
+ "einleitung": "Willkommen in der Tauchstation Aqua! Die Forschungsstation liegt tief unter Wasser, und plötzlich sind alle Türen verriegelt. Meeresbiologin Dr. Wellen und Stationswart Käpt’n Kiemen brauchen deine Hilfe. Sechs Schleusen müssen geöffnet werden, und jede stellt Fragen rund um die Fische. Du kennst dich damit schon aus. Jede Schleuse gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "wellen": {
+   "name": "Dr. Wellen",
+   "rolle": "Meeresbiologin",
+   "img": "assets/figuren/wellen.webp"
+  },
+  "kiemen": {
+   "name": "Käpt’n Kiemen",
+   "rolle": "Stationswart",
+   "img": "assets/figuren/kiemen.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Blubb",
+  "img": "assets/hilfe/blubb.webp",
+  "emoji": "🐠",
+  "jubel": [
+   "Blubb, blubb! Gut gemacht!",
+   "Blubb schlägt mit der Flosse!",
+   "Schleuse geknackt!",
+   "Das war spitze!",
+   "Du bist ein echter Tiefseeforscher!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Lebendig oder nicht?",
+   "teaser": "Das Labortor öffnet sich nur für echte Forscher.",
+   "begruessung": "Ich bin Blubb, der Putzerfisch. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Das Labortor ist offen!",
+   "buchstabe": "F",
+   "bild": "assets/kapitel/b1-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Drei Becken, drei Welten",
+   "teaser": "Meer, See und Wanderstrecke: Wer lebt wo?",
+   "begruessung": "Überlege, wo der Fisch geboren wird und wo er lebt.",
+   "ende": "Alle Fische sind im richtigen Becken.",
+   "buchstabe": "L",
+   "bild": "assets/kapitel/b1-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Der Bauplan",
+   "teaser": "Außen und innen: Was steckt in einem Fisch?",
+   "begruessung": "Denke an den Fisch auf dem Präpariertisch.",
+   "ende": "Der Bauplan ist komplett.",
+   "buchstabe": "O",
+   "bild": "assets/kapitel/b1-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Form und Haut",
+   "teaser": "Warum gleiten Fische so gut durchs Wasser?",
+   "begruessung": "Denke an das Holzkreuz im Wasserbecken.",
+   "ende": "Die Strömung trägt dich weiter.",
+   "buchstabe": "S",
+   "bild": "assets/kapitel/b1-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Atmen unter Wasser",
+   "teaser": "Wie kommt der Sauerstoff ins Blut?",
+   "begruessung": "Maul auf, Maul zu: Du kennst den Takt.",
+   "ende": "Die Luftschleuse atmet wieder.",
+   "buchstabe": "S",
+   "bild": "assets/kapitel/b1-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Leben und Schutz",
+   "teaser": "Vom Ei zum Fisch und wie das Meer geschützt wird.",
+   "begruessung": "Die letzte Schleuse führt nach oben. Du schaffst das!",
+   "ende": "Die Station ist gerettet!",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/b1-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Tauchstation Aqua: gerettet!",
+  "text": "Alle sechs Schleusen sind offen. Das Lösungswort lautet FLOSSE. Dr. Wellen, Käpt’n Kiemen und Blubb winken dir vom Auftauchboot zu!"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "kap": 5,
+ "stufe": "leicht",
+ "titel": "Trockenlufttiere",
+ "auftrag": "Eidechse, Otter, Krokodil und Schildkröte.",
+ "woerter": 29,
+ "material": [
+  {
+   "kopf": "Frau Dr. Quaak erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die fünfte Tür steht im trockenen Teil des Terrarienhauses.",
+     "Auf dem Schloss glänzen kleine Schuppen.",
+     "Hier wohnen Tiere, die kein Wasser brauchen, um zu atmen oder sich zu schützen."
+    ]
+   ],
+   "person": "quaak"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Warum können Reptilien auch in sehr trockenen Gebieten leben?",
+   "optionen": [
+    "Ihre Haut aus Hornschuppen verhindert das Austrocknen.",
+    "Sie legen ihre Eier ins Wasser.",
+    "Sie atmen über die Haut."
+   ],
+   "richtig": 0,
+   "hilfe1": "Ihre Haut ist ganz anders als die der Lurche.",
+   "spur": false,
+   "rtyp": "Anpassung"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Zauneidechse oder Kreuzotter? Ordne zu.",
+   "personen": [
+    {
+     "name": "Zauneidechse"
+    },
+    {
+     "name": "Kreuzotter"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "wird bis zu 25 Zentimeter lang",
+     "richtig": 0
+    },
+    {
+     "text": "tötet die Beute mit einem Giftbiss",
+     "richtig": 1
+    },
+    {
+     "text": "bringt 8 bis 12 Junge zur Welt",
+     "richtig": 1
+    },
+    {
+     "text": "Eier werden von der Sonne ausgebrütet",
+     "richtig": 0
+    },
+    {
+     "text": "hat keine Beine",
+     "richtig": 1
+    },
+    {
+     "text": "wird bis zu 85 Zentimeter lang",
+     "richtig": 1
+    },
+    {
+     "text": "hat vier Beine",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Schlange hat keine Beine und ist länger.",
+   "hilfe2": "Die Eidechse legt Eier, die Otter nicht.",
+   "spur": false,
+   "rtyp": "Tiere vergleichen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Reptilien sind wechselwarm. Wo sind sie deshalb besonders aktiv?",
+   "optionen": [
+    "Im Eiswasser an den Polen",
+    "Tief in dunklen Höhlen",
+    "In warmen Regionen, wo sie die Wärme der Sonne nutzen"
+   ],
+   "richtig": 2,
+   "hilfe1": "Ihre Körpertemperatur hängt von der Umgebung ab.",
+   "spur": false,
+   "rtyp": "Anpassung"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Zu welcher Gruppe der Kriechtiere gehört das Tier?",
+   "personen": [
+    {
+     "name": "Krokodile"
+    },
+    {
+     "name": "Schuppenechsen"
+    },
+    {
+     "name": "Schildkröten"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Grüne Wasserschildkröte",
+     "richtig": 2
+    },
+    {
+     "text": "Komodowaran",
+     "richtig": 1
+    },
+    {
+     "text": "Nilkrokodil",
+     "richtig": 0
+    },
+    {
+     "text": "Mississippi-Alligator",
+     "richtig": 0
+    },
+    {
+     "text": "Brillenschlange",
+     "richtig": 1
+    },
+    {
+     "text": "Chamäleon",
+     "richtig": 1
+    },
+    {
+     "text": "Griechische Landschildkröte",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Schlangen und Echsen gehören zu einer Gruppe.",
+   "hilfe2": "Schildkröten erkennt man am Panzer.",
+   "spur": true,
+   "rtyp": "Gruppen sortieren"
+  }
+ ]
+}

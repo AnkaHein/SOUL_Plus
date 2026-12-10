@@ -1,0 +1,107 @@
+{
+ "kap": 6,
+ "stufe": "leicht",
+ "titel": "Leben und Schutz",
+ "auftrag": "Vom Ei zum Fisch und wie das Meer geschützt wird.",
+ "woerter": 25,
+ "material": [
+  {
+   "kopf": "Käpt’n Kiemen berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das ist die letzte Schleuse!",
+     "Sie führt zum Auftauchboot.",
+     "Der Computer fragt nach dem Leben der Fische und danach, wie wir das Meer schützen können."
+    ]
+   ],
+   "person": "kiemen"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Entwicklung der Bachforelle in die richtige Reihenfolge.",
+   "items": [
+    "Männchen und Weibchen bilden ein Paar",
+    "Das Weibchen legt Eier in eine Mulde im Bachbett",
+    "Das Männchen gibt Samenflüssigkeit über die Eier",
+    "Im Ei wächst der Embryo",
+    "Die Larve mit dem Dottersack schlüpft",
+    "Aus der Larve wird eine kleine Bachforelle"
+   ],
+   "hilfe1": "Ohne Paar gibt es keine Eier.",
+   "hilfe2": "Erst nach der Befruchtung kann sich ein Embryo entwickeln.",
+   "spur": false,
+   "rtyp": "Lebenslauf"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eizellen und Spermienzellen verschmelzen bei Fischen außerhalb des Körpers des Weibchens. Wie heißt das?",
+   "optionen": [
+    "Häutung",
+    "Äußere Befruchtung",
+    "Metamorphose"
+   ],
+   "richtig": 1,
+   "hilfe1": "Das Wort steht für den Ort der Befruchtung.",
+   "spur": false,
+   "rtyp": "Fortpflanzung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eine Nahrungskette im See: Grünalge → Kaulquappe → Haubentaucher. Wer ist hier der Produzent?",
+   "optionen": [
+    "Die Kaulquappe",
+    "Der Haubentaucher",
+    "Die Grünalge"
+   ],
+   "richtig": 2,
+   "hilfe1": "Produzenten sind Pflanzen oder Algen, die ihre Nahrung selbst herstellen.",
+   "spur": false,
+   "rtyp": "Nahrungskette"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Schadet es den Fischen, oder hilft es ihnen?",
+   "personen": [
+    {
+     "name": "Schadet den Fischen"
+    },
+    {
+     "name": "Hilft den Fischen"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Fisch mit MSC-Siegel kaufen",
+     "richtig": 1
+    },
+    {
+     "text": "Schutzgebiete ohne Fischfang",
+     "richtig": 1
+    },
+    {
+     "text": "Schleppnetze über dem Meeresboden",
+     "richtig": 0
+    },
+    {
+     "text": "Überfischung",
+     "richtig": 0
+    },
+    {
+     "text": "Nachhaltige Fangmethoden",
+     "richtig": 1
+    },
+    {
+     "text": "Beifang in den Netzen",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Zu viel Fischfang lässt die Bestände schrumpfen.",
+   "hilfe2": "Das MSC-Siegel steht für nachhaltige Fischerei.",
+   "spur": true,
+   "rtyp": "Schutz der Fische"
+  }
+ ]
+}

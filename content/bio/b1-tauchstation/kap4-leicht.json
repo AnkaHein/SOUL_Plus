@@ -1,0 +1,97 @@
+{
+ "kap": 4,
+ "stufe": "leicht",
+ "titel": "Form und Haut",
+ "auftrag": "Warum gleiten Fische so gut durchs Wasser?",
+ "woerter": 29,
+ "material": [
+  {
+   "kopf": "Käpt’n Kiemen berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im Strömungskanal der Station gleiten Fische ohne Mühe durchs Wasser.",
+     "Die vierte Schleuse fragt nach dem Grund.",
+     "Erinnerst du dich an den Versuch mit der Knetmasse und dem Holzkreuz?"
+    ]
+   ],
+   "person": "kiemen"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Das Holzkreuz schlägt bei einem tropfenförmigen Körper am wenigsten aus. Was zeigt das?",
+   "optionen": [
+    "Die Form des Körpers hat keinen Einfluss.",
+    "Eckige Körper kommen am schnellsten voran.",
+    "Eine stromlinienförmige Form hat im Wasser nur wenig Widerstand."
+   ],
+   "richtig": 2,
+   "hilfe1": "Wenig Ausschlag bedeutet wenig Widerstand.",
+   "spur": false,
+   "rtyp": "Experiment auswerten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie sind die Schuppen auf dem Fischkörper angeordnet?",
+   "optionen": [
+    "Nur am Kopf des Fisches.",
+    "Wie Dachziegel, sie überlappen sich.",
+    "In einer einzigen Reihe am Rücken."
+   ],
+   "richtig": 1,
+   "hilfe1": "Denke an ein Hausdach.",
+   "spur": false,
+   "rtyp": "Haut des Fisches"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Woran kann man bei Fischen das Alter erkennen?",
+   "optionen": [
+    "An der Länge der Barteln",
+    "An der Farbe der Flossen",
+    "An den Jahresringen der Schuppen"
+   ],
+   "richtig": 2,
+   "hilfe1": "Die Ringe entstehen durch das jährliche Wachstum.",
+   "spur": false,
+   "rtyp": "Haut des Fisches"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text über die Fischhaut.",
+   "text": "Die ___ der Oberhaut schützt den Fisch vor Parasiten und verringert den Wasserwiderstand. Die Schuppen sind in der ___ verankert. Sie schützen den Fisch vor Verletzungen und ___.",
+   "luecken": [
+    {
+     "optionen": [
+      "Schleimschicht",
+      "Schwimmblase",
+      "Kiemenschicht"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "Schwimmhaut",
+      "Kiemenhaut",
+      "Lederhaut"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "Müdigkeit",
+      "Krankheiten",
+      "Regen"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Schleim macht die Haut glatt.",
+   "hilfe2": "Die Unterhaut heißt auch Lederhaut.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}

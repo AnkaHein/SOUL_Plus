@@ -1,0 +1,76 @@
+{
+ "kap": 6,
+ "stufe": "leicht",
+ "titel": "Lungen und Beute",
+ "auftrag": "Die letzte Tür führt hinaus in die Nacht.",
+ "woerter": 29,
+ "material": [
+  {
+   "kopf": "Herr Schuppe berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das ist die letzte Tür!",
+     "Sie führt aus dem Terrarienhaus hinaus in die Nacht.",
+     "Das Schloss fragt nach den Lungen der Reptilien, nach dem Chamäleon und nach der Schildkröte."
+    ]
+   ],
+   "person": "schuppe"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welche Lunge hat die größte innere Oberfläche und ist stark gekammert?",
+   "optionen": [
+    "Die Lunge eines Frosches",
+    "Die Lunge eines Molchs",
+    "Die Lunge eines Reptils"
+   ],
+   "richtig": 2,
+   "hilfe1": "Reptilien atmen nur mit der Lunge.",
+   "spur": false,
+   "rtyp": "Atmung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wozu dient die gekammerte Lunge der Reptilien?",
+   "optionen": [
+    "Die innere Oberfläche wird größer, sodass mehr Sauerstoff aufgenommen werden kann.",
+    "Reptilien brauchen deshalb keine Luft.",
+    "Reptilien können damit unter Wasser atmen."
+   ],
+   "richtig": 0,
+   "hilfe1": "Mehr Fläche bedeutet mehr Gasaustausch.",
+   "spur": false,
+   "rtyp": "Atmung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein Chamäleon schnappt blitzschnell mit der Zunge nach einem Käfer. Wofür braucht es seine Zunge?",
+   "optionen": [
+    "Zum Atmen",
+    "Zum Beutefang",
+    "Zum Schwimmen"
+   ],
+   "richtig": 1,
+   "hilfe1": "Das Chamäleon ist ein Jäger.",
+   "spur": false,
+   "rtyp": "Beutefang"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe den Lebenskreislauf der Schildkröte in die richtige Reihenfolge.",
+   "items": [
+    "Die Schildkröte paart sich, die Eier werden im Körper befruchtet",
+    "Das Weibchen legt die Eier an Land in ein Nest",
+    "Die kleinen Schildkröten schlüpfen",
+    "Die jungen Schildkröten laufen zum Wasser"
+   ],
+   "hilfe1": "Reptilien legen ihre Eier an Land.",
+   "hilfe2": "Erst nach dem Schlüpfen geht es zum Wasser.",
+   "spur": true,
+   "rtyp": "Lebenskreislauf"
+  }
+ ]
+}

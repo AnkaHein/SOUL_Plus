@@ -1,0 +1,73 @@
+{
+ "kap": 5,
+ "stufe": "leicht",
+ "titel": "Atmen unter Wasser",
+ "auftrag": "Wie kommt der Sauerstoff ins Blut?",
+ "woerter": 26,
+ "material": [
+  {
+   "kopf": "Dr. Wellen erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die fünfte Schleuse ist eine Luftschleuse.",
+     "Sie atmet wie ein Fisch: ein, aus, ein, aus.",
+     "Nur wenn du den Takt der Kiemenatmung kennst, öffnet sie sich."
+    ]
+   ],
+   "person": "wellen"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welches Gas nimmt der Fisch mit den Kiemen aus dem Wasser auf?",
+   "optionen": [
+    "Wasserstoff",
+    "Sauerstoff",
+    "Kohlendioxid"
+   ],
+   "richtig": 1,
+   "hilfe1": "Das Gas, das Lebewesen zum Atmen brauchen.",
+   "spur": false,
+   "rtyp": "Atmung"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Kiemenbögen hat ein Fisch auf jeder Seite?",
+   "richtig": 4,
+   "einheit": "Kiemenbögen",
+   "hilfe1": "Das ist eine einstellige Zahl.",
+   "hilfe2": "Es sind weniger als fünf.",
+   "spur": false,
+   "rtyp": "Atmung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum liegen die Kiemen unter dem Kiemendeckel?",
+   "optionen": [
+    "So sind sie besser vor Verletzungen geschützt.",
+    "Damit der Fisch Töne machen kann.",
+    "Damit der Fisch besser sehen kann."
+   ],
+   "richtig": 0,
+   "hilfe1": "Kiemen sind sehr empfindlich.",
+   "spur": false,
+   "rtyp": "Atmung"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Kiemenatmung in die richtige Reihenfolge.",
+   "items": [
+    "Maul auf, Kiemendeckel zu: Wasser mit Sauerstoff strömt ein",
+    "Das Wasser fließt an den Kiemenblättchen vorbei, Sauerstoff geht ins Blut",
+    "Maul zu, Kiemendeckel auf: das Wasser wird hinausgedrückt",
+    "Das Wasser enthält jetzt Kohlendioxid und strömt aus"
+   ],
+   "hilfe1": "Zuerst muss Wasser hinein.",
+   "hilfe2": "Der Gasaustausch passiert, bevor das Wasser hinausströmt.",
+   "spur": true,
+   "rtyp": "Ablauf"
+  }
+ ]
+}

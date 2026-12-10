@@ -1,0 +1,136 @@
+{
+ "kap": 1,
+ "stufe": "leicht",
+ "titel": "Lebendig oder nicht?",
+ "auftrag": "Das Labortor öffnet sich nur für echte Forscher.",
+ "woerter": 28,
+ "material": [
+  {
+   "kopf": "Dr. Wellen erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen in der Tauchstation Aqua!",
+     "Die erste Schleuse ist zu.",
+     "Der Computer öffnet sie nur für echte Forscher.",
+     "Er stellt Fragen zum Leben und zur Arbeit der Biologen."
+    ]
+   ],
+   "person": "wellen"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Der Computer zeigt einen Regenwurm, der Erde frisst und Abfall ausscheidet. Welches Kennzeichen des Lebendigen ist das?",
+   "optionen": [
+    "Reizbarkeit",
+    "Fortpflanzung",
+    "Stoffwechsel"
+   ],
+   "richtig": 2,
+   "hilfe1": "Es geht um Nahrung und Abfall.",
+   "hilfe2": "Was nimmt ein Lebewesen auf, und was gibt es wieder ab?",
+   "spur": false,
+   "rtyp": "Kennzeichen erkennen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Lebewesen oder nicht? Ordne zu.",
+   "personen": [
+    {
+     "name": "Lebewesen"
+    },
+    {
+     "name": "Kein Lebewesen"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Fahrrad",
+     "richtig": 1
+    },
+    {
+     "text": "Gänseblümchen",
+     "richtig": 0
+    },
+    {
+     "text": "Auto",
+     "richtig": 1
+    },
+    {
+     "text": "Stein",
+     "richtig": 1
+    },
+    {
+     "text": "Pilz",
+     "richtig": 0
+    },
+    {
+     "text": "Regenwurm",
+     "richtig": 0
+    },
+    {
+     "text": "Staubsaugerroboter",
+     "richtig": 1
+    },
+    {
+     "text": "Schnecke",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Lebewesen haben alle fünf Kennzeichen des Lebendigen.",
+   "hilfe2": "Ein Auto bewegt sich nur mit Motor. Es frisst nicht und wächst nicht.",
+   "spur": false,
+   "rtyp": "Lebewesen sortieren"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eine Sonnenblume wächst nach dem Keimen bis zu drei Meter hoch. Welches Kennzeichen des Lebendigen ist das?",
+   "optionen": [
+    "Wachstum",
+    "Fortpflanzung",
+    "Reizbarkeit"
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Pflanze wird immer größer.",
+   "spur": false,
+   "rtyp": "Kennzeichen erkennen"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text über die Arbeit von Biologen.",
+   "text": "Eine ___ ist eine Vermutung. Mit einem ___ prüft man, ob die Vermutung stimmt. Die Biologie ist eine ___, genau wie Physik und Chemie.",
+   "luecken": [
+    {
+     "optionen": [
+      "Hypothese",
+      "Lupe",
+      "Tafel"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "Hefter",
+      "Kleber",
+      "Experiment"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "Sportart",
+      "Naturwissenschaft",
+      "Bastelarbeit"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Eine Vermutung hat einen besonderen Namen.",
+   "hilfe2": "Mit einem geplanten Versuch prüft man etwas.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}

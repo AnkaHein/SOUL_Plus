@@ -22,7 +22,10 @@
   ]
  },
  "bio": {
-  "bausteine": []
+  "bausteine": [
+   "b1-tauchstation",
+   "b2-terrarium"
+  ]
  },
  "geo": {
   "bausteine": []

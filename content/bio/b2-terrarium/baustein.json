@@ -1,0 +1,104 @@
+{
+ "id": "b2-terrarium",
+ "kurz": "b2",
+ "fach": "bio",
+ "sprache": "de",
+ "stufe": "leicht",
+ "klasse": 5,
+ "hinweis": true,
+ "titel": "Terrarium-Labor",
+ "untertitel": "Klasse 5 · Lurche und Kriechtiere: Sechs Türen im Terrarienhaus",
+ "kachel": "assets/bausteine/b2.webp",
+ "labels": {
+  "kap": "Tür",
+  "kaps": "Türen",
+  "spur": "Schloss-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "FROSCH",
+ "einleitung": "Willkommen im Terrarienhaus des Naturkundemuseums! Es ist Abend geworden, und die Türen haben sich von selbst verriegelt. Terrarien-Leiterin Frau Dr. Quaak und Nachtwächter Herr Schuppe brauchen deine Hilfe. Sechs Türen müssen geöffnet werden, und hinter jeder wartet ein Rätsel zu Lurchen und Kriechtieren. Du kennst dich damit schon aus. Jede Tür gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "quaak": {
+   "name": "Frau Dr. Quaak",
+   "rolle": "Terrarien-Leiterin",
+   "img": "assets/figuren/quaak.webp"
+  },
+  "schuppe": {
+   "name": "Herr Schuppe",
+   "rolle": "Nachtwächter",
+   "img": "assets/figuren/schuppe.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Hoppel",
+  "img": "assets/hilfe/hoppel.webp",
+  "emoji": "🐸",
+  "jubel": [
+   "Quak! Gut gemacht!",
+   "Hoppel hüpft vor Freude!",
+   "Tür geknackt!",
+   "Das war spitze!",
+   "Du bist ein echter Terrarien-Profi!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Zwei Welten",
+   "teaser": "Wasser und Land: Wer gehört wohin?",
+   "begruessung": "Ich bin Hoppel, der Laubfrosch. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Die erste Tür springt auf!",
+   "buchstabe": "F",
+   "bild": "assets/kapitel/b2-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Der Teichfrosch",
+   "teaser": "Skelett, Schwimmhäute und ein großer Sprung.",
+   "begruessung": "Denke an die langen Hinterbeine.",
+   "ende": "Der Sprung ist geglückt.",
+   "buchstabe": "R",
+   "bild": "assets/kapitel/b2-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Atmen mit der Haut",
+   "teaser": "Warum die Haut immer feucht bleiben muss.",
+   "begruessung": "Feucht, feucht, feucht: Das ist das Geheimnis.",
+   "ende": "Die Tür bleibt schön feucht und öffnet sich.",
+   "buchstabe": "O",
+   "bild": "assets/kapitel/b2-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Vom Laich zum Frosch",
+   "teaser": "Ein Lebenslauf mit großer Verwandlung.",
+   "begruessung": "Erst schwimmen, dann hüpfen.",
+   "ende": "Die Verwandlung ist geschafft!",
+   "buchstabe": "S",
+   "bild": "assets/kapitel/b2-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Trockenlufttiere",
+   "teaser": "Eidechse, Otter, Krokodil und Schildkröte.",
+   "begruessung": "Hornschuppen sind der Schlüssel.",
+   "ende": "Die Schuppentür ist offen.",
+   "buchstabe": "C",
+   "bild": "assets/kapitel/b2-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Lungen und Beute",
+   "teaser": "Die letzte Tür führt hinaus in die Nacht.",
+   "begruessung": "Noch eine Tür, dann bist du draußen!",
+   "ende": "Das Terrarienhaus ist wieder offen!",
+   "buchstabe": "H",
+   "bild": "assets/kapitel/b2-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Terrarium-Labor: gerettet!",
+  "text": "Alle sechs Türen sind offen. Das Lösungswort lautet FROSCH. Frau Dr. Quaak, Herr Schuppe und Hoppel danken dir für die Rettung!"
+ }
+}

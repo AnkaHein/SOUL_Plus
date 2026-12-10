@@ -517,3 +517,9 @@ button.mm-dot{cursor:pointer}
 .rh.col{flex-direction:column;align-items:center;justify-content:flex-end;line-height:1.1}
 .rh.row{align-items:center;justify-content:flex-end;white-space:pre;padding-right:6px}
 .rh.corner{background:transparent}
+
+.card.hinweis{font-size:1rem;color:#4a3200;background:#fff4cf;border:2px solid #e0a000;border-left-width:10px;margin:0 0 14px}
+.card.hinweis.kompakt{font-size:.92rem;padding:10px 14px}
+.klassen{margin:.4em 0 .2em;padding-left:1.2em}
+.klassen li{margin:.15em 0}
+.bk .t p.warnzeile{color:#8a5a00;font-weight:700;font-size:.82rem}

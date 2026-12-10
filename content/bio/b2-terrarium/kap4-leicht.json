@@ -1,0 +1,76 @@
+{
+ "kap": 4,
+ "stufe": "leicht",
+ "titel": "Vom Laich zum Frosch",
+ "auftrag": "Ein Lebenslauf mit großer Verwandlung.",
+ "woerter": 22,
+ "material": [
+  {
+   "kopf": "Herr Schuppe berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die vierte Tür liegt hinter einem Aquarium voller Laich und Kaulquappen.",
+     "Das Schloss will wissen, wie aus einem Ei ein Frosch wird."
+    ]
+   ],
+   "person": "schuppe"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Wie nennt man den Gestaltwandel von der Kaulquappe zum Frosch?",
+   "optionen": [
+    "Metamorphose",
+    "Häutung",
+    "Befruchtung"
+   ],
+   "richtig": 0,
+   "hilfe1": "Dabei bilden sich Kiemen zurück und Lungen entstehen.",
+   "spur": false,
+   "rtyp": "Fachbegriff"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Beine wachsen bei der Metamorphose zuerst?",
+   "optionen": [
+    "Die Vorderbeine",
+    "Die Hinterbeine",
+    "Beide gleichzeitig"
+   ],
+   "richtig": 1,
+   "hilfe1": "Denke an die Bilder im Glasmodell.",
+   "spur": false,
+   "rtyp": "Entwicklung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Frösche legen Laich ins Wasser. Wo werden die Eier befruchtet?",
+   "optionen": [
+    "Im Bauch des Weibchens",
+    "In der Lunge des Männchens",
+    "Außerhalb des Körpers des Weibchens, im Wasser"
+   ],
+   "richtig": 2,
+   "hilfe1": "Es ist eine äußere Befruchtung.",
+   "spur": false,
+   "rtyp": "Fortpflanzung"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe den Lebenslauf der Frösche in die richtige Reihenfolge.",
+   "items": [
+    "Zwei Frösche paaren sich im Wasser",
+    "Das Weibchen legt Laich mit vielen Eiern",
+    "Aus den Eiern schlüpfen Kaulquappen mit Außenkiemen",
+    "Die Kaulquappe bekommt erst Hinter-, dann Vorderbeine",
+    "Aus der Kaulquappe wird ein kleiner Frosch"
+   ],
+   "hilfe1": "Am Anfang steht die Paarung.",
+   "hilfe2": "Beine wachsen erst, wenn die Kaulquappe älter wird.",
+   "spur": true,
+   "rtyp": "Lebenslauf"
+  }
+ ]
+}

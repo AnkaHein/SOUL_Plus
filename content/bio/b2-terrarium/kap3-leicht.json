@@ -1,0 +1,96 @@
+{
+ "kap": 3,
+ "stufe": "leicht",
+ "titel": "Atmen mit der Haut",
+ "auftrag": "Warum die Haut immer feucht bleiben muss.",
+ "woerter": 25,
+ "material": [
+  {
+   "kopf": "Frau Dr. Quaak erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die dritte Tür ist feucht und glitschig.",
+     "Ein Schild verrät: Sie öffnet sich nur, wenn die Haut der Lurche kein Geheimnis mehr für dich ist."
+    ]
+   ],
+   "person": "quaak"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welche Schicht hält die Haut der Lurche feucht und schützt sie vor Austrocknung?",
+   "optionen": [
+    "Die Schwimmhaut",
+    "Die Schleimschicht",
+    "Die Hornschuppen"
+   ],
+   "richtig": 1,
+   "hilfe1": "Schleimdrüsen stellen sie her.",
+   "spur": false,
+   "rtyp": "Hautatmung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum atmen Lurche nicht nur mit der Lunge?",
+   "optionen": [
+    "Ihre Haut ist hart und trocken.",
+    "Sie haben gar keine Lunge.",
+    "Ihre Lunge ist nicht so leistungsfähig, deshalb atmen sie zusätzlich über die Haut."
+   ],
+   "richtig": 2,
+   "hilfe1": "Die Lunge der Lurche ist sehr einfach gebaut.",
+   "spur": false,
+   "rtyp": "Hautatmung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Bei Erdkröten übernimmt die Lunge etwa 75 Prozent der Atmung, bei Molchen nur etwa 25 Prozent. Wer ist stärker auf die Hautatmung angewiesen?",
+   "optionen": [
+    "Der Molch",
+    "Die Erdkröte",
+    "Beide gleich stark"
+   ],
+   "richtig": 0,
+   "hilfe1": "Wer weniger mit der Lunge atmet, braucht mehr die Haut.",
+   "spur": false,
+   "rtyp": "Vergleichen"
+  },
+  {
+   "typ": "luecke",
+   "frage": "Ergänze den Text über die Lurche.",
+   "text": "Lurche brauchen eine ___ Haut. Deshalb nennt man sie ___. Die Haut ist von vielen ___ durchzogen, durch die Sauerstoff aufgenommen wird.",
+   "luecken": [
+    {
+     "optionen": [
+      "feuchte",
+      "trockene",
+      "harte"
+     ],
+     "richtig": 0
+    },
+    {
+     "optionen": [
+      "Trockenlufttiere",
+      "Meerestiere",
+      "Feuchtlufttiere"
+     ],
+     "richtig": 2
+    },
+    {
+     "optionen": [
+      "Hornschuppen",
+      "Blutgefäßen",
+      "Haaren"
+     ],
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Trockene Haut kann keinen Sauerstoff aufnehmen.",
+   "hilfe2": "Rote und blaue Linien in der Haut sind Blutgefäße.",
+   "spur": true,
+   "rtyp": "Lückentext"
+  }
+ ]
+}
