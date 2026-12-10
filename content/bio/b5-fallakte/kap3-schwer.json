@@ -1,0 +1,119 @@
+{
+ "kap": 3,
+ "stufe": "schwer",
+ "titel": "Die Kette der Ansteckung",
+ "auftrag": "Vier Zeugenaussagen und ein Fest.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Dr. Serum erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Vier Zeugenaussagen liegen auf dem Tisch.",
+     "Das Schloss will wissen, auf welchen Wegen der Erreger beim Schulfest weitergegeben worden sein könnte."
+    ]
+   ],
+   "person": "serum"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Welcher Übertragungsweg passt zu welchem Hinweis? Ordne zu.",
+   "personen": [
+    {
+     "name": "Tröpfcheninfektion"
+    },
+    {
+     "name": "Schmierinfektion"
+    },
+    {
+     "name": "Lebensmittelinfektion"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Viele husten oder niesen eng beieinander",
+     "richtig": 0
+    },
+    {
+     "text": "Viele berühren dieselben Gegenstände",
+     "richtig": 1
+    },
+    {
+     "text": "Hände wurden nicht immer gewaschen",
+     "richtig": 1
+    },
+    {
+     "text": "Am Grillstand wurde nicht auf Hygiene geachtet",
+     "richtig": 2
+    },
+    {
+     "text": "Speisen standen lange ungekühlt",
+     "richtig": 2
+    },
+    {
+     "text": "Viele Menschen stehen dicht gedrängt",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Beim Husten entstehen winzige Tröpfchen.",
+   "hilfe2": "Bei der Schmierinfektion hilft Händewaschen.",
+   "spur": false,
+   "rtyp": "Übertragungswege"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eine Mutter erwähnt einen Zeckenstich, der Tage zuvor passierte. Wie ist dieser Hinweis einzuordnen?",
+   "optionen": [
+    "Der Zeckenfall hängt nicht mit dem Schulfest zusammen.",
+    "Der Zeckenstich beweist eine Lebensmittelinfektion.",
+    "Der Zeckenstich erklärt alle Fälle auf dem Fest."
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Beschwerden traten erst später auf.",
+   "spur": false,
+   "rtyp": "Hinweise bewerten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was war am Grill- und Essensstand ein Fehler?",
+   "optionen": [
+    "Die Hände wurden mit Seife gewaschen.",
+    "Lebensmittel standen längere Zeit ungekühlt.",
+    "Die Speisen wurden gekühlt gelagert."
+   ],
+   "richtig": 1,
+   "hilfe1": "Es geht um das, was gegen die Hygieneregeln verstößt.",
+   "spur": false,
+   "rtyp": "Hygiene"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Aus wie vielen Gliedern besteht die Infektionskette von den Krankheitserregern bis zur Erkrankung?",
+   "richtig": 6,
+   "einheit": "Glieder",
+   "hilfe1": "Es sind mehr als fünf.",
+   "hilfe2": "Das erste Glied sind die Krankheitserreger, das letzte die Erkrankung.",
+   "spur": false,
+   "rtyp": "Infektionskette"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Infektionskette in die richtige Reihenfolge.",
+   "items": [
+    "Krankheitserreger",
+    "Austritt aus dem Körper",
+    "Übertragung",
+    "Eintritt in den Körper",
+    "Neuer Wirt",
+    "Erkrankung"
+   ],
+   "hilfe1": "Am Anfang stehen die Erreger.",
+   "hilfe2": "Am Ende wird der neue Wirt krank.",
+   "spur": true,
+   "rtyp": "Infektionskette"
+  }
+ ]
+}

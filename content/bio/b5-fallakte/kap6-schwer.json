@@ -1,0 +1,121 @@
+{
+ "kap": 6,
+ "stufe": "schwer",
+ "titel": "Detektive, Gerüchte, Alltag",
+ "auftrag": "Koch, Fleming und der Klassenchat.",
+ "woerter": 24,
+ "material": [
+  {
+   "kopf": "Herr Petri berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das ist die letzte Akte!",
+     "Archivakten von Robert Koch und Alexander Fleming liegen auf dem Tisch.",
+     "Im Klassenchat kursieren außerdem Gerüchte über einen Mitschüler."
+    ]
+   ],
+   "person": "petri"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welche Krankheitserreger konnte Robert Koch als Ursache der Tuberkulose nachweisen?",
+   "optionen": [
+    "Eine Strafe Gottes",
+    "Stäbchenförmige Bakterien",
+    "Giftige Luft"
+   ],
+   "richtig": 1,
+   "hilfe1": "Er untersuchte Bakterien unter dem Mikroskop.",
+   "spur": false,
+   "rtyp": "Robert Koch"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Woher stammt der Stoff Penicillin, den Alexander Fleming entdeckte?",
+   "optionen": [
+    "Von einem Vulkan",
+    "Von einem Fisch",
+    "Von einem Schimmelpilz"
+   ],
+   "richtig": 2,
+   "hilfe1": "Auf seiner Petrischale wuchs etwas Ungewöhnliches.",
+   "spur": false,
+   "rtyp": "Alexander Fleming"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Lena möchte ihr Antibiotikum absetzen, weil sie sich besser fühlt. Wie solltest du handeln?",
+   "optionen": [
+    "Das Antibiotikum bis zum Ende der verordneten Einnahme nehmen",
+    "Es sofort wegwerfen",
+    "Die Dosis verdoppeln"
+   ],
+   "richtig": 0,
+   "hilfe1": "Alle Bakterien müssen bekämpft werden.",
+   "spur": false,
+   "rtyp": "Gesund handeln"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Quelle ist bei Fragen zur Impfung seriös?",
+   "optionen": [
+    "Ein anonymer Kommentar im Netz",
+    "Das Robert Koch-Institut",
+    "Ein Gerücht im Klassenchat"
+   ],
+   "richtig": 1,
+   "hilfe1": "Es ist eine Behörde für Gesundheit.",
+   "hilfe2": "Auch die STIKO ist eine gute Quelle.",
+   "spur": false,
+   "rtyp": "Quellen prüfen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Tatsache, Vermutung oder Meinung? Ordne die Beiträge aus dem Klassenchat zu.",
+   "personen": [
+    {
+     "name": "Überprüfbare Tatsache"
+    },
+    {
+     "name": "Vermutung"
+    },
+    {
+     "name": "Meinung"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Vielleicht hat das ja was damit zu tun.",
+     "richtig": 1
+    },
+    {
+     "text": "Lukas hätte zu Hause bleiben sollen.",
+     "richtig": 2
+    },
+    {
+     "text": "Das Gesundheitsamt teilt mit: kein Zusammenhang mit dem Zeckenstich.",
+     "richtig": 0
+    },
+    {
+     "text": "Ich würde mich von ihm fernhalten.",
+     "richtig": 2
+    },
+    {
+     "text": "Vielleicht wartet das Gesundheitsamt nur noch auf den Beweis.",
+     "richtig": 1
+    },
+    {
+     "text": "Lukas war schon vor dem Schulfest krank.",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Eine Tatsache lässt sich überprüfen.",
+   "hilfe2": "Eine Vermutung hat keinen Beweis.",
+   "spur": true,
+   "rtyp": "Gerüchte prüfen"
+  }
+ ]
+}

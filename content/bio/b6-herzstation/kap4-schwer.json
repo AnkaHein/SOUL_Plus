@@ -1,0 +1,103 @@
+{
+ "kap": 4,
+ "stufe": "schwer",
+ "titel": "Atmung und Sauerstoff",
+ "auftrag": "Vom Atemweg bis in die Lungenbläschen.",
+ "woerter": 23,
+ "material": [
+  {
+   "kopf": "Herr Ventil berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die Lungenabteilung ist ohne Strom.",
+     "Das Schloss will wissen, wie die Luft in den Körper kommt und wie der Sauerstoff ins Blut gelangt."
+    ]
+   ],
+   "person": "ventil"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Was geschieht beim Gasaustausch in den Lungenbläschen? Ordne zu.",
+   "personen": [
+    {
+     "name": "Gelangt ins Blut"
+    },
+    {
+     "name": "Gelangt in die Lungenbläschen"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Kohlenstoffdioxid",
+     "richtig": 1
+    },
+    {
+     "text": "Sauerstoff",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Das Blut nimmt auf, was der Körper braucht.",
+   "hilfe2": "Kohlenstoffdioxid wird ausgeatmet.",
+   "spur": false,
+   "rtyp": "Gasaustausch"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum sind die Lungenbläschen für den Gasaustausch gut geeignet?",
+   "optionen": [
+    "Sie sind sehr dick und fest.",
+    "Sie haben eine große Oberfläche, dünne Wände und ein dichtes Kapillarnetz.",
+    "Sie enthalten viel Magensäure."
+   ],
+   "richtig": 1,
+   "hilfe1": "Eine dünne Wand erleichtert den Austausch.",
+   "spur": false,
+   "rtyp": "Lungenbläschen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was geschieht beim Einatmen mit dem Zwerchfell?",
+   "optionen": [
+    "Es wird nach oben gedrückt und entspannt sich.",
+    "Es bleibt unverändert.",
+    "Es zieht sich zusammen und senkt sich."
+   ],
+   "richtig": 2,
+   "hilfe1": "Der Brustraum wird dadurch größer.",
+   "spur": false,
+   "rtyp": "Einatmung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was geschieht beim Einatmen mit dem Druck im Brustraum?",
+   "optionen": [
+    "Der Druck bleibt gleich.",
+    "Der Druck sinkt, und Luft strömt ein.",
+    "Der Druck steigt, und Luft strömt aus."
+   ],
+   "richtig": 1,
+   "hilfe1": "Luft strömt in Richtung des niedrigeren Drucks.",
+   "spur": false,
+   "rtyp": "Einatmung"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Teile des Atemwegs in die richtige Reihenfolge: von der Nase bis zu den Lungenbläschen.",
+   "items": [
+    "Nasenhöhle",
+    "Rachen",
+    "Kehlkopf",
+    "Luftröhre",
+    "Bronchien",
+    "Lungenbläschen"
+   ],
+   "hilfe1": "Die Luft kommt zuerst durch die Nase.",
+   "hilfe2": "Am Ende sitzen die Lungenbläschen.",
+   "spur": true,
+   "rtyp": "Atemwege"
+  }
+ ]
+}

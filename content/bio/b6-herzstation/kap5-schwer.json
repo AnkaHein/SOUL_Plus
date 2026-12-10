@@ -1,0 +1,118 @@
+{
+ "kap": 5,
+ "stufe": "schwer",
+ "titel": "Körper- und Lungenkreislauf",
+ "auftrag": "Der Doppelkreislauf des Blutes.",
+ "woerter": 15,
+ "material": [
+  {
+   "kopf": "Dr. Takt erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Die Zentrale zeigt den Weg des Blutes.",
+     "Das Schloss will wissen, wie der Doppelkreislauf funktioniert."
+    ]
+   ],
+   "person": "takt"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Welche Farbe zeigt in Kreislaufbildern sauerstoffreiches Blut?",
+   "optionen": [
+    "Grün",
+    "Rot",
+    "Blau"
+   ],
+   "richtig": 1,
+   "hilfe1": "Blau zeigt das Gegenteil.",
+   "spur": false,
+   "rtyp": "Farbcode"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Die Lungenarterie führt sauerstoffarmes Blut. Warum heißt sie trotzdem Arterie?",
+   "optionen": [
+    "Weil sie das Blut vom Herzen wegführt",
+    "Weil sie in der Lunge beginnt und aufhört",
+    "Weil sie sauerstoffreiches Blut führt"
+   ],
+   "richtig": 0,
+   "hilfe1": "Die Flussrichtung entscheidet.",
+   "spur": false,
+   "rtyp": "Arterie"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe den Weg des Blutes im Lungenkreislauf in die richtige Reihenfolge, beginnend in der rechten Herzkammer.",
+   "items": [
+    "Rechte Herzkammer",
+    "Lungenarterie",
+    "Lungenkapillaren",
+    "Lungenvene",
+    "Linker Vorhof"
+   ],
+   "hilfe1": "Der Weg führt vom Herzen zur Lunge und zurück.",
+   "hilfe2": "Am Ende kommt das Blut im linken Vorhof an.",
+   "spur": false,
+   "rtyp": "Lungenkreislauf"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wo findet im Körperkreislauf der Stoffaustausch mit den Organen statt?",
+   "optionen": [
+    "In der Luftröhre",
+    "In den Herzklappen",
+    "In den Kapillaren"
+   ],
+   "richtig": 2,
+   "hilfe1": "Kapillaren sind die dünnsten Gefäße.",
+   "spur": false,
+   "rtyp": "Stoffaustausch"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welcher Kreislauf passt zu welcher Aussage? Ordne zu.",
+   "personen": [
+    {
+     "name": "Lungenkreislauf"
+    },
+    {
+     "name": "Körperkreislauf"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Das Blut nimmt Sauerstoff auf",
+     "richtig": 0
+    },
+    {
+     "text": "Das Blut nimmt Kohlenstoffdioxid auf",
+     "richtig": 1
+    },
+    {
+     "text": "Das Blut gibt Kohlenstoffdioxid ab",
+     "richtig": 0
+    },
+    {
+     "text": "Beginnt in der rechten Herzkammer",
+     "richtig": 0
+    },
+    {
+     "text": "Das Blut versorgt Organe mit Sauerstoff",
+     "richtig": 1
+    },
+    {
+     "text": "Beginnt in der linken Herzkammer",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Der Lungenkreislauf führt durch die Lunge.",
+   "hilfe2": "Der Körperkreislauf versorgt alle Organe.",
+   "spur": true,
+   "rtyp": "Doppelkreislauf"
+  }
+ ]
+}

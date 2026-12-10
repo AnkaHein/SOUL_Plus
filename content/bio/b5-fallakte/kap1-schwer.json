@@ -1,0 +1,111 @@
+{
+ "kap": 1,
+ "stufe": "schwer",
+ "titel": "Der Ausbruch beginnt",
+ "auftrag": "Montagmorgen, 7:12 Uhr: die Eingangsmeldung.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Dr. Serum erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen im Gesundheitsamt!",
+     "Das Archiv ist verriegelt.",
+     "Das Schloss will wissen, was du aus der Eingangsmeldung nach dem Schulfest herausgelesen hast."
+    ]
+   ],
+   "person": "serum"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Wie viele Krankheitsfälle wurden in Fallmaterial A gezählt?",
+   "richtig": 10,
+   "einheit": "Fälle",
+   "hilfe1": "Es sind mehr als acht.",
+   "hilfe2": "Es sind genau zehn.",
+   "spur": false,
+   "rtyp": "Daten auswerten"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viele der Erkrankten waren Schülerinnen und Schüler?",
+   "richtig": 8,
+   "einheit": "Schülerinnen und Schüler",
+   "hilfe1": "Die übrigen Erkrankten waren Lehrkräfte.",
+   "hilfe2": "Es sind weniger als zehn.",
+   "spur": false,
+   "rtyp": "Daten auswerten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Eine Zeugin berichtet: Viele Erkrankte aßen am Grillstand, und die Speisen standen länger bereit. Worauf weist das hin?",
+   "optionen": [
+    "Auf einen Zeckenstich",
+    "Auf einen Sonnenbrand",
+    "Auf eine Ansteckung über Lebensmittel"
+   ],
+   "richtig": 2,
+   "hilfe1": "Es geht um das Essen.",
+   "spur": false,
+   "rtyp": "Hinweise deuten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Ein Schüler berichtet von engem Kontakt im Bühnenbereich und einem hustenden Mitschüler. Worauf weist das hin?",
+   "optionen": [
+    "Auf eine Übertragung von Person zu Person",
+    "Auf eine Vergiftung durch Pilze",
+    "Auf einen Insektenstich"
+   ],
+   "richtig": 0,
+   "hilfe1": "Husten und enger Kontakt gehören zusammen.",
+   "spur": false,
+   "rtyp": "Hinweise deuten"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Beschwerden gehören zu welcher Gruppe? Ordne zu.",
+   "personen": [
+    {
+     "name": "Atemwegsbeschwerden"
+    },
+    {
+     "name": "Magen-Darm-Beschwerden"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Halsschmerzen",
+     "richtig": 0
+    },
+    {
+     "text": "Übelkeit",
+     "richtig": 1
+    },
+    {
+     "text": "Bauchschmerzen",
+     "richtig": 1
+    },
+    {
+     "text": "Fieber",
+     "richtig": 0
+    },
+    {
+     "text": "Husten",
+     "richtig": 0
+    },
+    {
+     "text": "Erbrechen",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Die Atemwege liegen im Hals und in der Brust.",
+   "hilfe2": "Der Magen und der Darm liegen im Bauch.",
+   "spur": true,
+   "rtyp": "Symptomgruppen"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "kap": 5,
+ "stufe": "schwer",
+ "titel": "Warum wird man krank?",
+ "auftrag": "Verlauf, Fieber und Impfschutz.",
+ "woerter": 28,
+ "material": [
+  {
+   "kopf": "Dr. Serum erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Noah ist krank geworden.",
+     "Wie kam es dazu, und wie wurde er wieder gesund?",
+     "Das Schloss fragt nach dem Verlauf, nach Fieber und nach dem Schutz durch Impfung."
+    ]
+   ],
+   "person": "serum"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Ereignisse des Krankheitsverlaufs in die richtige Reihenfolge.",
+   "items": [
+    "Krankheitserreger gelangen in den Körper",
+    "Die Krankheitserreger vermehren sich",
+    "Noah bemerkt erste Beschwerden",
+    "Noah bekommt Fieber",
+    "Die Immunabwehr wird deutlich stärker",
+    "Noah wird wieder gesund"
+   ],
+   "hilfe1": "Zuerst müssen die Erreger in den Körper.",
+   "hilfe2": "Gesund wird er erst am Ende.",
+   "spur": false,
+   "rtyp": "Krankheitsverlauf"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum ist Fieber für den Körper sinnvoll?",
+   "optionen": [
+    "Fieber macht Medikamente überflüssig.",
+    "Fieber färbt das Blut dunkler.",
+    "Viele Erreger vermehren sich dann schlechter, und die Abwehrzellen arbeiten wirksamer."
+   ],
+   "richtig": 2,
+   "hilfe1": "Fieber ist eine natürliche Abwehrreaktion.",
+   "spur": false,
+   "rtyp": "Fieber"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Zellen bilden bei der spezifischen Immunabwehr passende Antikörper?",
+   "optionen": [
+    "Die B-Lymphozyten",
+    "Die Flimmerhärchen",
+    "Die Hautzellen"
+   ],
+   "richtig": 0,
+   "hilfe1": "Sie werden von T-Helferzellen aktiviert.",
+   "spur": false,
+   "rtyp": "Spezifische Abwehr"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum schützt eine Impfung vor einer Krankheit?",
+   "optionen": [
+    "Die Impfung tötet alle Erreger in der Luft.",
+    "Der Körper lernt den Erreger kennen, ohne schwer zu erkranken, und bildet Abwehrstoffe.",
+    "Die Impfung ersetzt das Blut."
+   ],
+   "richtig": 1,
+   "hilfe1": "Das Immunsystem übt im Voraus.",
+   "spur": false,
+   "rtyp": "Impfung"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Unspezifische oder spezifische Immunabwehr? Ordne zu.",
+   "personen": [
+    {
+     "name": "Unspezifische Immunabwehr"
+    },
+    {
+     "name": "Spezifische Immunabwehr"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Haut als Schutzbarriere",
+     "richtig": 0
+    },
+    {
+     "text": "T-Helferzellen",
+     "richtig": 1
+    },
+    {
+     "text": "B-Lymphozyten",
+     "richtig": 1
+    },
+    {
+     "text": "Magensäure",
+     "richtig": 0
+    },
+    {
+     "text": "Makrophagen (Fresszellen)",
+     "richtig": 0
+    },
+    {
+     "text": "Antikörper",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Die unspezifische Abwehr beginnt sofort.",
+   "hilfe2": "Die spezifische Abwehr arbeitet gezielt gegen einen Erreger.",
+   "spur": true,
+   "rtyp": "Immunabwehr"
+  }
+ ]
+}

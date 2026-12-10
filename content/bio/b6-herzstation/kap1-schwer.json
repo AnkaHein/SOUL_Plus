@@ -1,0 +1,128 @@
+{
+ "kap": 1,
+ "stufe": "schwer",
+ "titel": "Blut: Bestandteile und Aufgaben",
+ "auftrag": "Das Transportmedium des Körpers.",
+ "woerter": 21,
+ "material": [
+  {
+   "kopf": "Dr. Takt erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Willkommen auf der Herzstation!",
+     "Die erste Abteilung ist das Blutlabor.",
+     "Das Schloss öffnet sich, wenn du die Bestandteile des Blutes kennst."
+    ]
+   ],
+   "person": "takt"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Aus wie vielen Bestandteilen besteht das Blut?",
+   "richtig": 4,
+   "einheit": "Bestandteile",
+   "hilfe1": "Es sind weniger als fünf.",
+   "hilfe2": "Plasma und drei Arten von Blutzellen.",
+   "spur": false,
+   "rtyp": "Blutbestandteile"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welcher Blutbestandteil hat welche Aufgabe? Ordne zu.",
+   "personen": [
+    {
+     "name": "Erythrozyten"
+    },
+    {
+     "name": "Leukozyten"
+    },
+    {
+     "name": "Thrombozyten"
+    },
+    {
+     "name": "Blutplasma"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Haben einen Zellkern",
+     "richtig": 1
+    },
+    {
+     "text": "Verschließen Wunden",
+     "richtig": 2
+    },
+    {
+     "text": "Sorgen für die Blutgerinnung",
+     "richtig": 2
+    },
+    {
+     "text": "Transportieren Sauerstoff und Kohlenstoffdioxid",
+     "richtig": 0
+    },
+    {
+     "text": "Enthalten Hämoglobin",
+     "richtig": 0
+    },
+    {
+     "text": "Wehren Krankheitserreger ab",
+     "richtig": 1
+    },
+    {
+     "text": "Transportiert Nährstoffe und Hormone",
+     "richtig": 3
+    },
+    {
+     "text": "Besteht überwiegend aus Wasser",
+     "richtig": 3
+    }
+   ],
+   "hilfe1": "Die roten Blutzellen sind die Lastwagen.",
+   "hilfe2": "Die Blutplättchen schließen Wunden.",
+   "spur": false,
+   "rtyp": "Blutbestandteile"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Blutzellen besitzen keinen Zellkern?",
+   "optionen": [
+    "Alle weißen Blutzellen",
+    "Nur die Zellen im Blutplasma",
+    "Rote Blutzellen und Blutplättchen"
+   ],
+   "richtig": 2,
+   "hilfe1": "Weiße Blutzellen haben einen Zellkern.",
+   "spur": false,
+   "rtyp": "Blutzellen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wozu dient das Hämoglobin in den roten Blutzellen?",
+   "optionen": [
+    "Es bindet Sauerstoff.",
+    "Es verschließt Wunden.",
+    "Es bildet Antikörper."
+   ],
+   "richtig": 0,
+   "hilfe1": "Es ist ein roter Farbstoff.",
+   "spur": false,
+   "rtyp": "Hämoglobin"
+  },
+  {
+   "typ": "reihenfolge",
+   "frage": "Bringe die Blutbestandteile in die Reihenfolge vom größten zum kleinsten Anteil am Blutvolumen.",
+   "items": [
+    "Blutplasma",
+    "Rote Blutzellen",
+    "Weiße Blutzellen und Blutplättchen"
+   ],
+   "hilfe1": "Das Plasma macht mehr als die Hälfte aus.",
+   "hilfe2": "Weiße Blutzellen sind sehr selten.",
+   "spur": true,
+   "rtyp": "Anteile"
+  }
+ ]
+}

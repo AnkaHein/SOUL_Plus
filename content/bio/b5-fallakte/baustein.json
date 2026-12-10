@@ -1,0 +1,104 @@
+{
+ "id": "b5-fallakte",
+ "kurz": "b5",
+ "fach": "bio",
+ "sprache": "de",
+ "stufe": "schwer",
+ "klasse": 7,
+ "hinweis": true,
+ "titel": "Fallakte 7",
+ "untertitel": "Klasse 7 · Krankheitserreger und Immunsystem: Sechs Akten im Gesundheitsamt",
+ "kachel": "assets/bausteine/b5.webp",
+ "labels": {
+  "kap": "Akte",
+  "kaps": "Akten",
+  "spur": "Akten-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "ABWEHR",
+ "einleitung": "Willkommen im Gesundheitsamt! Nach dem Schulfest sind viele Menschen krank geworden, und das Archiv ist über Nacht verriegelt. Amtsärztin Dr. Serum und Laborassistent Herr Petri brauchen dein Ermittlerteam. Sechs Akten müssen geöffnet werden, und in jeder wartet ein Rätsel rund um Krankheitserreger und Immunsystem. Du kennst dich damit schon aus. Jede Akte gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "serum": {
+   "name": "Dr. Serum",
+   "rolle": "Amtsärztin",
+   "img": "assets/figuren/serum.webp"
+  },
+  "petri": {
+   "name": "Herr Petri",
+   "rolle": "Laborassistent",
+   "img": "assets/figuren/petri.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Bakti",
+  "img": "assets/hilfe/bakti.webp",
+  "emoji": "🦠",
+  "jubel": [
+   "Bakti macht einen Luftsprung!",
+   "Gut gemacht, Ermittler!",
+   "Akte geöffnet!",
+   "Das war spitze!",
+   "Du bist ein echter Seuchendetektiv!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Der Ausbruch beginnt",
+   "teaser": "Montagmorgen, 7:12 Uhr: die Eingangsmeldung.",
+   "begruessung": "Ich bin Bakti. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Die erste Akte ist offen!",
+   "buchstabe": "A",
+   "bild": "assets/kapitel/b5-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Die unsichtbaren Verdächtigen",
+   "teaser": "Bakterien und Viren im Verhör.",
+   "begruessung": "Beide sind winzig, aber sehr verschieden.",
+   "ende": "Die Verdächtigen sind erfasst.",
+   "buchstabe": "B",
+   "bild": "assets/kapitel/b5-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Die Kette der Ansteckung",
+   "teaser": "Vier Zeugenaussagen und ein Fest.",
+   "begruessung": "Wie kommt der Erreger von A nach B?",
+   "ende": "Die Kette ist geschlossen.",
+   "buchstabe": "W",
+   "bild": "assets/kapitel/b5-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Das Einsatzteam im Blut",
+   "teaser": "Blutzellen und natürliche Schutzbarrieren.",
+   "begruessung": "Das Blut hat ein ganzes Spezialkommando.",
+   "ende": "Das Labor ist frei.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/b5-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Warum wird man krank?",
+   "teaser": "Verlauf, Fieber und Impfschutz.",
+   "begruessung": "Erst vermehren sie sich, dann schlägt die Abwehr zu.",
+   "ende": "Die Abwehr hat gewonnen.",
+   "buchstabe": "H",
+   "bild": "assets/kapitel/b5-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Detektive, Gerüchte, Alltag",
+   "teaser": "Koch, Fleming und der Klassenchat.",
+   "begruessung": "Die letzte Akte! Fakten schlagen Gerüchte.",
+   "ende": "Der Fall ist gelöst!",
+   "buchstabe": "R",
+   "bild": "assets/kapitel/b5-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Fallakte 7: gelöst!",
+  "text": "Alle sechs Akten sind offen. Das Lösungswort lautet ABWEHR. Dr. Serum, Herr Petri und Bakti danken dir für die Ermittlung!"
+ }
+}

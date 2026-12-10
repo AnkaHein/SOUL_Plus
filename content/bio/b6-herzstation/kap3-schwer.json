@@ -1,0 +1,117 @@
+{
+ "kap": 3,
+ "stufe": "schwer",
+ "titel": "Puls und Gefäße",
+ "auftrag": "Wie du dein Herz an der Hand spürst.",
+ "woerter": 25,
+ "material": [
+  {
+   "kopf": "Dr. Takt erklärt",
+   "art": "brief",
+   "saetze": [
+    [
+     "Daniel ist zum Check-up gekommen.",
+     "Sein Puls ist deutlich höher als gewöhnlich.",
+     "Das Schloss will wissen, wie du den Puls misst und was er verrät."
+    ]
+   ],
+   "person": "takt"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Du zählst 18 Pulsschläge in 15 Sekunden. Wie hoch ist die Pulsfrequenz pro Minute?",
+   "richtig": 72,
+   "einheit": "Schläge pro Minute",
+   "hilfe1": "Rechne mal vier.",
+   "hilfe2": "18 mal 4.",
+   "spur": false,
+   "rtyp": "Puls berechnen"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Was spürst du, wenn du deinen Puls am Handgelenk fühlst?",
+   "optionen": [
+    "Das Atmen der Lunge",
+    "Eine Druckwelle in der Arterie",
+    "Das Zusammenziehen der Vene"
+   ],
+   "richtig": 1,
+   "hilfe1": "Das Herz pumpt Blut in die Arterien.",
+   "spur": false,
+   "rtyp": "Puls"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Daniel hat einen Puls von 108 Schlägen pro Minute. Was fällt auf?",
+   "optionen": [
+    "Der Puls ist im Ruhezustand deutlich erhöht.",
+    "Der Puls ist zu niedrig.",
+    "Der Puls ist genau normal."
+   ],
+   "richtig": 0,
+   "hilfe1": "Ein Ruhepuls beträgt etwa 60 bis 80.",
+   "spur": false,
+   "rtyp": "Puls deuten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie wirkt sich Nikotin auf die Gefäße aus?",
+   "optionen": [
+    "Es macht sie dicker.",
+    "Es verengt sie.",
+    "Es weitet sie dauerhaft."
+   ],
+   "richtig": 1,
+   "hilfe1": "Das Herz muss dann stärker pumpen.",
+   "spur": false,
+   "rtyp": "Gesund bleiben"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Arterie, Vene oder Kapillare? Ordne zu.",
+   "personen": [
+    {
+     "name": "Arterie"
+    },
+    {
+     "name": "Vene"
+    },
+    {
+     "name": "Kapillare"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Sehr dünn, eine Zellschicht",
+     "richtig": 2
+    },
+    {
+     "text": "Führt zum Herzen hin",
+     "richtig": 1
+    },
+    {
+     "text": "Führt vom Herzen weg",
+     "richtig": 0
+    },
+    {
+     "text": "Dick, muskulös und elastisch",
+     "richtig": 0
+    },
+    {
+     "text": "Hat Venenklappen",
+     "richtig": 1
+    },
+    {
+     "text": "Hier findet der Stoffaustausch statt",
+     "richtig": 2
+    }
+   ],
+   "hilfe1": "Das Wort Arterie gehört zur Flussrichtung vom Herzen weg.",
+   "hilfe2": "Venenklappen verhindern das Zurückfließen.",
+   "spur": true,
+   "rtyp": "Blutgefäße"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "kap": 2,
+ "stufe": "schwer",
+ "titel": "Die unsichtbaren Verdächtigen",
+ "auftrag": "Bakterien und Viren im Verhör.",
+ "woerter": 17,
+ "material": [
+  {
+   "kopf": "Herr Petri berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das Labor hat zwei Hauptverdächtige gefunden: Bakterien und Viren.",
+     "Das Schloss will wissen, worin sie sich unterscheiden."
+    ]
+   ],
+   "person": "petri"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Bakterium oder Virus? Ordne zu.",
+   "personen": [
+    {
+     "name": "Bakterium"
+    },
+    {
+     "name": "Virus"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Hat einen eigenen Stoffwechsel",
+     "richtig": 0
+    },
+    {
+     "text": "Vermehrt sich nur in einer Wirtszelle",
+     "richtig": 1
+    },
+    {
+     "text": "Beispiel: Masernvirus",
+     "richtig": 1
+    },
+    {
+     "text": "Wird mit Antibiotika behandelt",
+     "richtig": 0
+    },
+    {
+     "text": "Vermehrt sich durch Zellteilung",
+     "richtig": 0
+    },
+    {
+     "text": "Schutz durch Impfungen",
+     "richtig": 1
+    },
+    {
+     "text": "Hat keinen eigenen Stoffwechsel",
+     "richtig": 1
+    },
+    {
+     "text": "Beispiel: Salmonellen",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Viren sind deutlich kleiner.",
+   "hilfe2": "Viren brauchen eine Wirtszelle.",
+   "spur": false,
+   "rtyp": "Bakterien und Viren"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie nennt man die Eiweißkapsel, die das Erbmaterial eines Virus umgibt?",
+   "optionen": [
+    "Capsid",
+    "Zellwand",
+    "Geißel"
+   ],
+   "richtig": 0,
+   "hilfe1": "Der Begriff kommt auf dem Arbeitsblatt A1 vor.",
+   "hilfe2": "Bakterien haben Zellwand und Geißel.",
+   "spur": false,
+   "rtyp": "Bau eines Virus"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Womit werden Infektionen durch Bakterien behandelt?",
+   "optionen": [
+    "Mit Pflastern",
+    "Mit Sonnenlicht",
+    "Mit Antibiotika"
+   ],
+   "richtig": 2,
+   "hilfe1": "Das Medikament heißt so ähnlich wie „gegen Leben“.",
+   "spur": false,
+   "rtyp": "Behandlung"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie groß ist der Teil der Bakterien, der Krankheiten verursacht?",
+   "optionen": [
+    "Alle Bakterien",
+    "Nur ein kleiner Teil",
+    "Kein einziges Bakterium"
+   ],
+   "richtig": 1,
+   "hilfe1": "Viele Bakterien sind harmlos oder nützlich.",
+   "hilfe2": "Manche helfen bei Joghurt und Käse.",
+   "spur": false,
+   "rtyp": "Bakterien"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Bakterienform passt zur Beschreibung? Ordne zu.",
+   "personen": [
+    {
+     "name": "Kokken"
+    },
+    {
+     "name": "Stäbchen"
+    },
+    {
+     "name": "Spirillen"
+    },
+    {
+     "name": "Vibrionen"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Schraubenförmig gewunden",
+     "richtig": 2
+    },
+    {
+     "text": "Kommaförmig gebogen",
+     "richtig": 3
+    },
+    {
+     "text": "Stabförmig",
+     "richtig": 1
+    },
+    {
+     "text": "Kugelförmig",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Namen verraten die Form.",
+   "hilfe2": "Kokken sehen aus wie kleine Kugeln.",
+   "spur": true,
+   "rtyp": "Bakterienformen"
+  }
+ ]
+}

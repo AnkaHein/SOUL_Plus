@@ -1,0 +1,138 @@
+{
+ "kap": 6,
+ "stufe": "schwer",
+ "titel": "Wenn der Kreislauf in Gefahr gerät",
+ "auftrag": "Der Notfall: Daniels Fall.",
+ "woerter": 24,
+ "material": [
+  {
+   "kopf": "Herr Ventil berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das ist die letzte Abteilung: die Notaufnahme.",
+     "Daniel ist mit Beschwerden eingeliefert worden.",
+     "Das Schloss will wissen, was du über Notfälle und Blutgruppen weißt."
+    ]
+   ],
+   "person": "ventil"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "auswahl",
+   "frage": "Was passiert bei einem Herzinfarkt mit dem Herzmuskel?",
+   "optionen": [
+    "Er wird von Krankheitserregern aufgefressen.",
+    "Er bekommt zu wenig Sauerstoff, weil Herzkranzgefäße verengt sind.",
+    "Er bekommt zu viel Sauerstoff."
+   ],
+   "richtig": 1,
+   "hilfe1": "Verengte Gefäße lassen weniger Blut durch.",
+   "spur": false,
+   "rtyp": "Herzinfarkt"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Risikofaktoren hat Daniel?",
+   "optionen": [
+    "Zu viel Schlaf",
+    "Zu viel Obst",
+    "Arbeitsstress und Rauchen"
+   ],
+   "richtig": 2,
+   "hilfe1": "Beides belastet Herz und Gefäße.",
+   "spur": false,
+   "rtyp": "Risikofaktoren"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welcher Wert ist beim Blutdruck der höhere?",
+   "optionen": [
+    "Der Wert beim Zusammenziehen des Herzens (Systole)",
+    "Der Wert beim Entspannen des Herzens (Diastole)",
+    "Beide Werte sind immer gleich."
+   ],
+   "richtig": 0,
+   "hilfe1": "Beim Zusammenziehen drückt das Herz stärker.",
+   "spur": false,
+   "rtyp": "Blutdruck"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Eine Person mit Blutgruppe A braucht eine Blutspende. Welches Spenderblut darf sie bekommen, welches nicht? Ordne zu.",
+   "personen": [
+    {
+     "name": "Darf sie bekommen"
+    },
+    {
+     "name": "Darf sie nicht bekommen"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Blut der Gruppe B",
+     "richtig": 1
+    },
+    {
+     "text": "Blut der Gruppe AB",
+     "richtig": 1
+    },
+    {
+     "text": "Blut der Gruppe 0",
+     "richtig": 0
+    },
+    {
+     "text": "Blut der Gruppe A",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Passende Blutgruppen verklumpen nicht.",
+   "hilfe2": "Gruppe 0 passt zu allen Empfängern.",
+   "spur": false,
+   "rtyp": "Blutgruppen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Warnzeichen gehören zu Daniels Fall? Ordne den Warnzeichen die Aussage zu.",
+   "personen": [
+    {
+     "name": "Typisches Warnzeichen"
+    },
+    {
+     "name": "Gehört nicht dazu"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Juckender Hautausschlag am Bein",
+     "richtig": 1
+    },
+    {
+     "text": "Übelkeit",
+     "richtig": 0
+    },
+    {
+     "text": "Atemnot",
+     "richtig": 0
+    },
+    {
+     "text": "Bauchgrummeln nach dem Essen",
+     "richtig": 1
+    },
+    {
+     "text": "Druck hinter dem Brustbein",
+     "richtig": 0
+    },
+    {
+     "text": "Kalter Schweiß",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Daniels Beschwerden sitzen im Brustraum.",
+   "hilfe2": "Es sind Zeichen eines Herzinfarkts.",
+   "spur": true,
+   "rtyp": "Herzinfarkt erkennen"
+  }
+ ]
+}

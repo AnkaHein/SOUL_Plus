@@ -1,0 +1,171 @@
+{
+ "kap": 4,
+ "stufe": "schwer",
+ "titel": "Das Einsatzteam im Blut",
+ "auftrag": "Blutzellen und natürliche Schutzbarrieren.",
+ "woerter": 28,
+ "material": [
+  {
+   "kopf": "Herr Petri berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Im Labor liegt die Einsatzmeldung zu Noah.",
+     "Er ist krank geworden.",
+     "Das Schloss will wissen, welche Einheiten des Blutes jetzt gebraucht werden und welche Barrieren der Körper hat."
+    ]
+   ],
+   "person": "petri"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zuordnen",
+   "frage": "Welcher Blutbestandteil hat welche Aufgabe? Ordne zu.",
+   "personen": [
+    {
+     "name": "Erythrozyten"
+    },
+    {
+     "name": "Leukozyten"
+    },
+    {
+     "name": "Thrombozyten"
+    },
+    {
+     "name": "Blutplasma"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Transportieren Sauerstoff",
+     "richtig": 0
+    },
+    {
+     "text": "Leiten die Blutgerinnung ein",
+     "richtig": 2
+    },
+    {
+     "text": "Besteht überwiegend aus Wasser",
+     "richtig": 3
+    },
+    {
+     "text": "Bekämpfen Krankheitserreger",
+     "richtig": 1
+    },
+    {
+     "text": "Haben keinen Zellkern und enthalten Hämoglobin",
+     "richtig": 0
+    },
+    {
+     "text": "Transportiert Nährstoffe und Wärme",
+     "richtig": 3
+    },
+    {
+     "text": "Verschließen Verletzungen",
+     "richtig": 2
+    },
+    {
+     "text": "Verlassen die Blutgefäße",
+     "richtig": 1
+    }
+   ],
+   "hilfe1": "Die roten Blutzellen sind die Lastwagen des Körpers.",
+   "hilfe2": "Die weißen Blutzellen sind die Abwehr.",
+   "spur": false,
+   "rtyp": "Blutbestandteile"
+  },
+  {
+   "typ": "zahl",
+   "frage": "Wie viel Prozent des Blutvolumens macht das Blutplasma etwa aus?",
+   "richtig": 55,
+   "einheit": "Prozent",
+   "hilfe1": "Es ist etwas mehr als die Hälfte.",
+   "hilfe2": "Es ist eine Zahl mit zwei gleichen Ziffern.",
+   "spur": false,
+   "rtyp": "Blutplasma"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum ist das Sicherungskommando (Blutplättchen) bei Noahs Infektion eher unwichtig?",
+   "optionen": [
+    "Blutplättchen fressen Krankheitserreger.",
+    "Blutplättchen arbeiten nur nachts.",
+    "Er hat keine Verletzung und keine Blutung."
+   ],
+   "richtig": 2,
+   "hilfe1": "Blutplättchen schließen Wunden.",
+   "spur": false,
+   "rtyp": "Bewerten"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Wie heißt der Vorgang, bei dem Makrophagen Krankheitserreger aufnehmen und zerstören?",
+   "optionen": [
+    "Fotosynthese",
+    "Phagozytose",
+    "Gärung"
+   ],
+   "richtig": 1,
+   "hilfe1": "Makrophagen heißen auch Fresszellen.",
+   "spur": false,
+   "rtyp": "Fresszellen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Welche Schutzbarriere hat welche Aufgabe? Ordne zu.",
+   "personen": [
+    {
+     "name": "Haut"
+    },
+    {
+     "name": "Schleimhäute"
+    },
+    {
+     "name": "Flimmerhärchen"
+    },
+    {
+     "name": "Magensäure"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Transportieren den Schleim Richtung Rachen",
+     "richtig": 2
+    },
+    {
+     "text": "Erreger werden ausgehustet oder geschluckt",
+     "richtig": 2
+    },
+    {
+     "text": "Halten Erreger im Schleim fest",
+     "richtig": 1
+    },
+    {
+     "text": "Verletzungen erleichtern das Eindringen",
+     "richtig": 0
+    },
+    {
+     "text": "Zerstört viele Erreger im Magen",
+     "richtig": 3
+    },
+    {
+     "text": "Verhindert die weitere Ausbreitung",
+     "richtig": 3
+    },
+    {
+     "text": "Kleiden Mund, Nase und Atemwege aus",
+     "richtig": 1
+    },
+    {
+     "text": "Geschlossene, feste Schutzschicht",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Barrieren sind die erste Verteidigungslinie.",
+   "hilfe2": "Die Haut ist von außen sichtbar.",
+   "spur": true,
+   "rtyp": "Schutzbarrieren"
+  }
+ ]
+}

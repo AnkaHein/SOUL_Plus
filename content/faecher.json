@@ -26,7 +26,9 @@
    "b1-tauchstation",
    "b2-terrarium",
    "b3-insektarium",
-   "b4-mikrolabor"
+   "b4-mikrolabor",
+   "b5-fallakte",
+   "b6-herzstation"
   ]
  },
  "geo": {

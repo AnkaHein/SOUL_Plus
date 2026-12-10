@@ -1,0 +1,104 @@
+{
+ "kap": 2,
+ "stufe": "schwer",
+ "titel": "Das Herz",
+ "auftrag": "Vier Räume, vier Klappen, ein Takt.",
+ "woerter": 15,
+ "material": [
+  {
+   "kopf": "Herr Ventil berichtet",
+   "art": "brief",
+   "saetze": [
+    [
+     "Das Herz ist die Pumpe der Station.",
+     "Das Schloss will wissen, wie sie aufgebaut ist."
+    ]
+   ],
+   "person": "ventil"
+  }
+ ],
+ "raetsel": [
+  {
+   "typ": "zahl",
+   "frage": "Aus wie vielen Räumen besteht das Herz?",
+   "richtig": 4,
+   "einheit": "Räume",
+   "hilfe1": "Zwei Vorhöfe und zwei Kammern.",
+   "spur": false,
+   "rtyp": "Bau des Herzens"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Aufgabe haben die Vorhöfe?",
+   "optionen": [
+    "Sie bilden Blutzellen.",
+    "Sie nehmen das Blut auf.",
+    "Sie pumpen das Blut in den ganzen Körper."
+   ],
+   "richtig": 1,
+   "hilfe1": "Die Kammern pumpen weiter.",
+   "spur": false,
+   "rtyp": "Vorhöfe"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Warum hat die linke Herzkammer eine dickere Muskelwand als die rechte?",
+   "optionen": [
+    "Sie bildet mehr Blutzellen.",
+    "Sie wiegt weniger.",
+    "Sie pumpt das Blut mit mehr Kraft durch den ganzen Körper."
+   ],
+   "richtig": 2,
+   "hilfe1": "Der Körperkreislauf ist länger als der Lungenkreislauf.",
+   "spur": false,
+   "rtyp": "Herzkammern"
+  },
+  {
+   "typ": "auswahl",
+   "frage": "Welche Aufgabe haben die Herzklappen?",
+   "optionen": [
+    "Sie bilden den Puls.",
+    "Sie wirken wie Ventile und verhindern, dass das Blut zurückfließt.",
+    "Sie reinigen das Blut."
+   ],
+   "richtig": 1,
+   "hilfe1": "Ein Ventil lässt etwas nur in eine Richtung durch.",
+   "spur": false,
+   "rtyp": "Herzklappen"
+  },
+  {
+   "typ": "zuordnen",
+   "frage": "Segel- oder Taschenklappe? Ordne zu.",
+   "personen": [
+    {
+     "name": "Segelklappe"
+    },
+    {
+     "name": "Taschenklappe"
+    }
+   ],
+   "aussagen": [
+    {
+     "text": "Aortenklappe",
+     "richtig": 1
+    },
+    {
+     "text": "Pulmonalklappe",
+     "richtig": 1
+    },
+    {
+     "text": "Trikuspidalklappe",
+     "richtig": 0
+    },
+    {
+     "text": "Mitralklappe",
+     "richtig": 0
+    }
+   ],
+   "hilfe1": "Die Segelklappen liegen zwischen Vorhof und Kammer.",
+   "hilfe2": "Die Taschenklappen liegen am Ausgang der Kammern.",
+   "spur": true,
+   "rtyp": "Herzklappen"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "b6-herzstation",
+ "kurz": "b6",
+ "fach": "bio",
+ "sprache": "de",
+ "stufe": "schwer",
+ "klasse": 7,
+ "hinweis": true,
+ "titel": "Herzstation PULS",
+ "untertitel": "Klasse 7 · Kreislaufsysteme: Sechs Abteilungen auf der Herzstation",
+ "kachel": "assets/bausteine/b6.webp",
+ "labels": {
+  "kap": "Abteilung",
+  "kaps": "Abteilungen",
+  "spur": "Abteilungs-Code",
+  "rat": "Aufgabe"
+ },
+ "loesungswort": "HERZEN",
+ "einleitung": "Willkommen auf der Herzstation PULS! Mitten in der Nacht ist die Stromversorgung ausgefallen, und alle Abteilungen sind verriegelt. Kardiologin Dr. Takt und Haustechniker Herr Ventil brauchen deine Hilfe. Sechs Abteilungen müssen wieder freigeschaltet werden, und überall warten Rätsel rund um Blut, Herz, Atmung und Kreislauf. Du kennst dich damit schon aus. Jede Abteilung gibt dir einen Buchstaben des Lösungsworts.",
+ "figuren": {
+  "takt": {
+   "name": "Dr. Takt",
+   "rolle": "Kardiologin",
+   "img": "assets/figuren/takt.webp"
+  },
+  "ventil": {
+   "name": "Herr Ventil",
+   "rolle": "Haustechniker",
+   "img": "assets/figuren/ventil.webp"
+  }
+ },
+ "hilfe": {
+  "name": "Pumpi",
+  "img": "assets/hilfe/pumpi.webp",
+  "emoji": "❤️",
+  "jubel": [
+   "Pumpi schlägt vor Freude schneller!",
+   "Gut gemacht, Kreislaufprofi!",
+   "Abteilung freigeschaltet!",
+   "Das war spitze!",
+   "Du bist ein echter Herzforscher!"
+  ]
+ },
+ "kapitel": [
+  {
+   "nr": 1,
+   "titel": "Blut: Bestandteile und Aufgaben",
+   "teaser": "Das Transportmedium des Körpers.",
+   "begruessung": "Ich bin Pumpi. Tippe auf mich, wenn du einen Tipp brauchst.",
+   "ende": "Die erste Abteilung läuft wieder!",
+   "buchstabe": "H",
+   "bild": "assets/kapitel/b6-k1.webp"
+  },
+  {
+   "nr": 2,
+   "titel": "Das Herz",
+   "teaser": "Vier Räume, vier Klappen, ein Takt.",
+   "begruessung": "Ich schlage ein Leben lang.",
+   "ende": "Das Herz schlägt wieder.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/b6-k2.webp"
+  },
+  {
+   "nr": 3,
+   "titel": "Puls und Gefäße",
+   "teaser": "Wie du dein Herz an der Hand spürst.",
+   "begruessung": "Zähle in 15 Sekunden und rechne mal vier.",
+   "ende": "Der Puls ist stabil.",
+   "buchstabe": "R",
+   "bild": "assets/kapitel/b6-k3.webp"
+  },
+  {
+   "nr": 4,
+   "titel": "Atmung und Sauerstoff",
+   "teaser": "Vom Atemweg bis in die Lungenbläschen.",
+   "begruessung": "Atme tief durch, du schaffst das.",
+   "ende": "Die Lungenabteilung ist frei.",
+   "buchstabe": "Z",
+   "bild": "assets/kapitel/b6-k4.webp"
+  },
+  {
+   "nr": 5,
+   "titel": "Körper- und Lungenkreislauf",
+   "teaser": "Der Doppelkreislauf des Blutes.",
+   "begruessung": "Rot ist sauerstoffreich, blau sauerstoffarm.",
+   "ende": "Der Kreislauf ist geschlossen.",
+   "buchstabe": "E",
+   "bild": "assets/kapitel/b6-k5.webp"
+  },
+  {
+   "nr": 6,
+   "titel": "Wenn der Kreislauf in Gefahr gerät",
+   "teaser": "Der Notfall: Daniels Fall.",
+   "begruessung": "Die letzte Abteilung! Gleich ist alles geschafft.",
+   "ende": "Die Herzstation läuft wieder!",
+   "buchstabe": "N",
+   "bild": "assets/kapitel/b6-k6.webp"
+  }
+ ],
+ "abschluss": {
+  "titel": "Herzstation PULS: gerettet!",
+  "text": "Alle sechs Abteilungen laufen wieder. Das Lösungswort lautet HERZEN. Dr. Takt, Herr Ventil und Pumpi danken dir für die Rettung!"
+ }
+}
