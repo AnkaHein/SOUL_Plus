@@ -37,7 +37,7 @@ function fachVars(f) {
 function setBg(name) {
   S.bgName = name || S.bgName;
   const n = S.bgName, fr = document.getElementById('frame');
-  const m = /^([dlembg]\d)-/.exec(n || '');
+  const m = /^([dlembgs]\d)-/.exec(n || '');
   const portrait = innerHeight > innerWidth;
   if (m && fr) {
     fr.classList.add('themed'); document.body.dataset.theme = m[1];
@@ -498,7 +498,7 @@ SCREENS.lounge = function () {
 SCREENS.spiel = function () {
   const g = Punkte.spieleStatus(S.P).find(x => x.id === S.params.id);
   if (!g || !g.offen || typeof Spiele[g.id] !== 'function') return go('lounge');
-  setBg((S.lastB || 'd1') + '-spiel'); fachVars('lern');
+  setBg(({ escape1: 's1', escape2: 's2', murdoku1: 's3' }[g.id] || (S.lastB || 'd1')) + '-spiel'); fachVars('lern');
   const box = h('div', { class: 'spielbox' });
   Spiele[g.id](box);
   return [topbar({ back: () => go('lounge'), noStufe: true }),
